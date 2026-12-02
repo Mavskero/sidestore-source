@@ -34,6 +34,13 @@
     "updated_at": "2026-12-02T18:18:48Z",
     "version": "21.47.6"
   },
+  "RA_kwDOWDhLcM4xFvtQ": {
+    "buildVersion": "1.2.0-mav.2",
+    "bundleIdentifier": "com.google.ios.youtube",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-02T18:48:44Z",
+    "version": "21.47.6"
+  },
   "RA_kwDOWEaUEM4xFUKK": {
     "buildVersion": "7.4.0-mav.1",
     "bundleIdentifier": "com.atebits.Tweetie2",

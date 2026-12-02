@@ -86,6 +86,15 @@
       "versions": [
         {
           "version": "21.47.6",
+          "buildVersion": "1.2.0-mav.2",
+          "date": "2026-12-02T18:48:46Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.2 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.2)。\n\n本机打包；deb 来自 CI run 46943739010。\n\n**Changes**\n- 修复：全屏/窗口切换、转屏时手指恰好按着，侧滑返回会永久失效（识别器卡住），现在新手指按下或回到 App 时自动复位\n- 修复：侧滑退出第二下不退出——退出判定时间改为与提示一致的 3 秒，抬手后再退到后台\n- 看不见的残留弹出页面不再拦截返回；只有真在输入文字时才先收起键盘\n- 调试日志记录每次边缘按下的判定（edge-back）",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.2/YTKACE_1.2.0-mav.2_YouTube_21.47.6.ipa",
+          "size": 143558457,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.47.6",
           "buildVersion": "1.2.0-mav.1",
           "date": "2026-12-02T18:18:50Z",
           "localizedDescription": "YTKACE fork 1.2.0-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.1)。\n\n本机打包（GitHub macOS runner 排队）；deb 来自 CI run 46937397633。\n\n**Changes**\n- 修复：1.1.9-mav.1 所有视频都无法播放（构建号写进 CFBundleVersion 后被 YouTube 当成自身版本上报；现在启动时还原）\n- 侧滑返回：全场景、按安卓顺序逐层返回，箭头跟手，再滑一次退出\n- 首页 Chip 栏固定显示，左右滑切换 Chip，下拉刷新停留在当前 Chip\n- \"全部\"刷新去重：5 轮内不重复\n- 合并上游 1.2.0（Shorts 简介点踩数修复）",
@@ -104,11 +113,11 @@
         }
       ],
       "version": "21.47.6",
-      "buildVersion": "1.2.0-mav.1",
-      "versionDate": "2026-12-02T18:18:50Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.1)。\n\n本机打包（GitHub macOS runner 排队）；deb 来自 CI run 46937397633。\n\n**Changes**\n- 修复：1.1.9-mav.1 所有视频都无法播放（构建号写进 CFBundleVersion 后被 YouTube 当成自身版本上报；现在启动时还原）\n- 侧滑返回：全场景、按安卓顺序逐层返回，箭头跟手，再滑一次退出\n- 首页 Chip 栏固定显示，左右滑切换 Chip，下拉刷新停留在当前 Chip\n- \"全部\"刷新去重：5 轮内不重复\n- 合并上游 1.2.0（Shorts 简介点踩数修复）",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.1/YTKACE_1.2.0-mav.1_YouTube_21.47.6.ipa",
-      "size": 143555215
+      "buildVersion": "1.2.0-mav.2",
+      "versionDate": "2026-12-02T18:48:46Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.2 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.2)。\n\n本机打包；deb 来自 CI run 46943739010。\n\n**Changes**\n- 修复：全屏/窗口切换、转屏时手指恰好按着，侧滑返回会永久失效（识别器卡住），现在新手指按下或回到 App 时自动复位\n- 修复：侧滑退出第二下不退出——退出判定时间改为与提示一致的 3 秒，抬手后再退到后台\n- 看不见的残留弹出页面不再拦截返回；只有真在输入文字时才先收起键盘\n- 调试日志记录每次边缘按下的判定（edge-back）",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.2/YTKACE_1.2.0-mav.2_YouTube_21.47.6.ipa",
+      "size": 143558457
     },
     {
       "name": "NeoFreeBird X (Mav)",
