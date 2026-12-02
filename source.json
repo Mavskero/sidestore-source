@@ -94,6 +94,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.3",
+          "buildVersion": "1.2.0-mav.3",
+          "date": "2026-12-02T19:13:48Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.3 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.3 (1.2.0-mav.3)，YouTube 运行时仍上报 21.47.6。\n\n本机打包；deb 来自 CI run 46948179523。\n\n**Changes**\n- 修复：SideStore 检测不到 fork 更新。SideStore 在版本号都是 x.y.z 时只比较版本号、不看构建号；现在版本号带上 fork 序号（21.47.6.N），之后每次发布都会提示更新\n- 包含 1.2.0-mav.2 的侧滑返回修复（全屏/转屏后失效、第二下侧滑不退出）",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.3/YTKACE_1.2.0-mav.3_YouTube_21.47.6.ipa",
+          "size": 143558258,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6",
           "buildVersion": "1.2.0-mav.2",
           "date": "2026-12-02T18:48:46Z",
@@ -121,12 +130,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6",
-      "buildVersion": "1.2.0-mav.2",
-      "versionDate": "2026-12-02T18:48:46Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.2 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.2)。\n\n本机打包；deb 来自 CI run 46943739010。\n\n**Changes**\n- 修复：全屏/窗口切换、转屏时手指恰好按着，侧滑返回会永久失效（识别器卡住），现在新手指按下或回到 App 时自动复位\n- 修复：侧滑退出第二下不退出——退出判定时间改为与提示一致的 3 秒，抬手后再退到后台\n- 看不见的残留弹出页面不再拦截返回；只有真在输入文字时才先收起键盘\n- 调试日志记录每次边缘按下的判定（edge-back）",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.2/YTKACE_1.2.0-mav.2_YouTube_21.47.6.ipa",
-      "size": 143558457
+      "version": "21.47.6.3",
+      "buildVersion": "1.2.0-mav.3",
+      "versionDate": "2026-12-02T19:13:48Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.3 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.3 (1.2.0-mav.3)，YouTube 运行时仍上报 21.47.6。\n\n本机打包；deb 来自 CI run 46948179523。\n\n**Changes**\n- 修复：SideStore 检测不到 fork 更新。SideStore 在版本号都是 x.y.z 时只比较版本号、不看构建号；现在版本号带上 fork 序号（21.47.6.N），之后每次发布都会提示更新\n- 包含 1.2.0-mav.2 的侧滑返回修复（全屏/转屏后失效、第二下侧滑不退出）",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.3/YTKACE_1.2.0-mav.3_YouTube_21.47.6.ipa",
+      "size": 143558258
     },
     {
       "name": "NeoFreeBird X (Mav)",
