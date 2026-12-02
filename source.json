@@ -159,6 +159,15 @@
       "versions": [
         {
           "version": "12.46.1",
+          "buildVersion": "7.4.0-mav.2",
+          "date": "2026-12-02T20:06:08Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.2 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.2)。\n\n**Changes**\n- 修复 SideStore 安装失败（Failed to set app extension placeholders … CrashReporterExtension）：去掉 X 的 ExtensionKit 崩溃上报扩展 `Extensions/CrashReporterExtension Production.appex`。\n- Android 式侧滑返回（同 mav.1）。\n\nGitHub 的 macOS 构建机连续排不上，这个包在本机用同一个 `repack-ipa.sh` 打出：tweak 是 mav.1 的 CI 构建（tweak 代码未变，提交 7d6e111），设置页版本号改为 mav.2。",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.2/NeoFreeBird-sideloaded-X_7.4.0-mav.2_12.46.1.ipa",
+          "size": 296061353,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "12.46.1",
           "buildVersion": "7.4.0-mav.1",
           "date": "2026-12-02T18:15:05Z",
           "localizedDescription": "NeoFreeBird fork 7.4.0-mav.1 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.1)。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source\n- Add an Android-style back gesture",
@@ -168,11 +177,11 @@
         }
       ],
       "version": "12.46.1",
-      "buildVersion": "7.4.0-mav.1",
-      "versionDate": "2026-12-02T18:15:05Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.1 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.1)。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source\n- Add an Android-style back gesture",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.1/NeoFreeBird-sideloaded-X_7.4.0-mav.1_12.46.1.ipa",
-      "size": 296115532
+      "buildVersion": "7.4.0-mav.2",
+      "versionDate": "2026-12-02T20:06:08Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.2 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.2)。\n\n**Changes**\n- 修复 SideStore 安装失败（Failed to set app extension placeholders … CrashReporterExtension）：去掉 X 的 ExtensionKit 崩溃上报扩展 `Extensions/CrashReporterExtension Production.appex`。\n- Android 式侧滑返回（同 mav.1）。\n\nGitHub 的 macOS 构建机连续排不上，这个包在本机用同一个 `repack-ipa.sh` 打出：tweak 是 mav.1 的 CI 构建（tweak 代码未变，提交 7d6e111），设置页版本号改为 mav.2。",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.2/NeoFreeBird-sideloaded-X_7.4.0-mav.2_12.46.1.ipa",
+      "size": 296061353
     }
   ],
   "news": []
