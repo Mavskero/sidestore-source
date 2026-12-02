@@ -52,6 +52,41 @@ def api(path: str, token: str | None):
         return json.load(r)
 
 
+RELEASES_QUERY = """
+query($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) {
+    releases(first: 30, orderBy: {field: CREATED_AT, direction: DESC}) {
+      nodes {
+        tagName name description isDraft isPrerelease publishedAt
+        releaseAssets(first: 50) { nodes { id name size updatedAt downloadUrl } }
+      }
+    }
+  }
+}"""
+
+
+def list_releases(repo: str, token: str | None) -> list[dict]:
+    """Releases in REST shape. GraphQL first: the REST list endpoint has been seen returning []
+    for a fork whose releases exist (and are visible via /releases/tags/<tag> and GraphQL)."""
+    if token:
+        owner, name = repo.split("/")
+        body = json.dumps({"query": RELEASES_QUERY, "variables": {"owner": owner, "name": name}}).encode()
+        req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
+            "Authorization": f"Bearer {token}", "User-Agent": UA, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.load(r)
+        if "errors" in data:
+            raise RuntimeError(f"GraphQL: {data['errors']}")
+        return [{
+            "tag_name": n["tagName"], "name": n["name"], "body": n["description"],
+            "draft": n["isDraft"], "prerelease": n["isPrerelease"], "published_at": n["publishedAt"],
+            "assets": [{"id": a["id"], "name": a["name"], "size": a["size"],
+                        "updated_at": a["updatedAt"], "browser_download_url": a["downloadUrl"]}
+                       for a in n["releaseAssets"]["nodes"]],
+        } for n in data["data"]["repository"]["releases"]["nodes"]]
+    return api(f"repos/{repo}/releases?per_page=30", token)
+
+
 # --------------------------------------------------------------------------- remote zip reading
 
 def fetch(url: str, start: int, end: int) -> tuple[bytes, int | None]:
@@ -149,7 +184,7 @@ def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[d
     pattern = re.compile(app["assetPattern"])
     # Only fork releases (v<base>-<suffix>.N) by default; apps.json may override with tagPattern.
     suffix_tag = re.compile(app.get("tagPattern") or (r"-" + re.escape(cfg["versionSuffix"]) + r"\.\d+$"))
-    releases = api(f"repos/{app['fork']}/releases?per_page=30", token)
+    releases = list_releases(app["fork"], token)
     releases = [r for r in releases if not r["draft"] and not r["prerelease"] and suffix_tag.search(r["tag_name"])]
     releases.sort(key=lambda r: r["published_at"] or "", reverse=True)
     versions = []
