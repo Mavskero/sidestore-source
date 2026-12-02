@@ -63,6 +63,34 @@
       "versionDescription": "DouDuo (Mav) 2.0.6-mav.1（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- fix(播放): 静音保活仅用于蓝牙输出\n- chore(源): 软件源更新到 v2.0.6\n- release: DouDuo 2.0.6（139）\n- docs(发版): 2.0.6 更新说明\n- fix(评论): 全屏弹页时沿用铰链状态，评论区可正常关闭\n- perf(推荐): 往直播划动时提前连上，回弹即断\n- fix(推荐): 直播卡去掉预截画面，直接出直播\n- fix(关注): 关注请求等签名就绪并在被拒时重发\n- feat(推荐): 列表保鲜——定期剔除已下播直播间 / 失效视频，刷到时快速跳过\n- feat(登录): 登录保活——定期续期凭证、Keychain 备份并自动恢复、补回设备密钥\n- feat(原生): 客户端标识开关与对照探针\n- fix(评论): 恢复身份验证进度与超时提示\n- fix(播放): 视频和直播播放时保持屏幕常亮\n- chore(源): 软件源更新到 v2.0.5\n- release: DouDuo 2.0.5（138）\n- docs(发版): 2.0.5 更新说明\n- feat(私信): 聊天视频上下滑切换同会话的上一个/下一个作品\n- revert(私信): 撤回长按引用回复功能\n- fix(界面): 外屏横屏摄像头在下方时右侧栏同样下移\n- fix(测试): 引用回复与矮屏右侧栏改动后同步脚本测试\n- fix(私信): 长按消息可引用回复并显示引用内容\n- fix(界面): 横屏矮屏时右侧按钮列收紧间距不再顶出屏幕\n- fix(播放): 默认与简洁模式点赞补上轻震动\n- test(直播): 输入框就绪断言改成状态对象并覆盖登录墙\n- fix(直播): 发言改原生签名直发，网页编辑器只做兜底\n- fix(直播): 发言分清登录墙与加载中，未连通时排队自动发送\n- fix(图集): 图文背景音乐可单击暂停，音乐地址为空时用作品音轨\n- fix(面板): 宽屏下视频设置与分享面板水平居中\n- fix(登录): 显示抖音官方二次验证页面\n- fix(分享): 等候迟到的好友列表并丢弃旧作品结果\n- fix(图集): 图文照片与背景音乐提前预取预热\n- fix(分享): 好友列表不再等待联系人缓存扫描\n- chore(源): 软件源更新到 v2.0.4\n- release: DouDuo 2.0.4（137）\n- docs(发版): 2.0.4 发行说明\n- fix(播放): 长视频按实际缓冲补货，清晰度可选，设置加回三个开关\n- chore(源): 软件源更新到 v2.0.3\n- release: DouDuo 2.0.3（136）\n- docs(发版): 2.0.3 发行说明\n- fix(转发): 改为官网按钮真实点击，完整朋友名单与搜索，私信补齐消息类型",
       "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.1/DouDuo-2.0.6-mav.1-unsigned.ipa",
       "size": 24852433
+    },
+    {
+      "name": "YTKACE (Mav)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace · fork by Mavskero",
+      "subtitle": "YouTube 增强 · 个人修改版",
+      "localizedDescription": "YTKACE 的个人 fork（注入 YouTube）：边缘右划返回、首页 Chip 导航、新鲜首页流等修改。显示版本为 YouTube 版本，构建号为 YTKACE fork 版本（例如 21.47.6 (1.1.9-mav.1)）。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/ytkace/main/SafariExtension/Resources/images/icon-512.png",
+      "tintColor": "#FF0033",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "21.47.6",
+          "buildVersion": "1.1.9-mav.1",
+          "date": "2026-12-02T17:11:04Z",
+          "localizedDescription": "YTKACE fork 1.1.9-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.1.9-mav.1)。\n\n本机打包（GitHub macOS runner 排队超时）；deb 来自 CI run 46922884917。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.1.9-mav.1/YTKACE_1.1.9-mav.1_YouTube_21.47.6.ipa",
+          "size": 143518494,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "21.47.6",
+      "buildVersion": "1.1.9-mav.1",
+      "versionDate": "2026-12-02T17:11:04Z",
+      "versionDescription": "YTKACE fork 1.1.9-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.1.9-mav.1)。\n\n本机打包（GitHub macOS runner 排队超时）；deb 来自 CI run 46922884917。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.1.9-mav.1/YTKACE_1.1.9-mav.1_YouTube_21.47.6.ipa",
+      "size": 143518494
     }
   ],
   "news": []
