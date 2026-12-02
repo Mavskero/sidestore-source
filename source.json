@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.3",
+          "buildVersion": "43",
+          "date": "2026-12-02T19:15:11Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.3（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back from the other columns goes home; adjustable, gliding picture paging",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.3/LiLite-1.0.26-mav.3-unsigned.ipa",
+          "size": 23593424,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.2",
           "buildVersion": "43",
           "date": "2026-12-02T18:54:05Z",
@@ -38,12 +47,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.2",
+      "version": "1.0.26-mav.3",
       "buildVersion": "43",
-      "versionDate": "2026-12-02T18:54:05Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.2（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Edge Back first everywhere, Duo inner-screen rotation lock, captions and waterfall fixes",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.2/LiLite-1.0.26-mav.2-unsigned.ipa",
-      "size": 23583949
+      "versionDate": "2026-12-02T19:15:11Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.3（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back from the other columns goes home; adjustable, gliding picture paging",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.3/LiLite-1.0.26-mav.3-unsigned.ipa",
+      "size": 23593424
     },
     {
       "name": "抖音",
