@@ -1,1 +1,9 @@
-{}
+{
+  "RA_kwDOWDCSPs4xDjZP": {
+    "buildVersion": "139",
+    "bundleIdentifier": "me.rrmm.douduo",
+    "minOSVersion": "26.0",
+    "updated_at": "2026-12-02T16:08:28Z",
+    "version": "2.0.6-mav.1"
+  }
+}
