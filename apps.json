@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE 个人修改版",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird 个人修改版",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -20,7 +20,9 @@
       "releaseBranch": "main",
       "upstreamBranch": "main",
       "versionKind": "info-plist",
-      "versionFiles": ["Resources/Info.plist"],
+      "versionFiles": [
+        "Resources/Info.plist"
+      ],
       "build": "local",
       "assetPattern": "^LiLite-.+\\.ipa$",
       "versionSource": "ipa",
@@ -41,7 +43,10 @@
       "releaseBranch": "main",
       "upstreamBranch": "main",
       "versionKind": "xcodegen",
-      "versionFiles": ["project.yml", "DouDuo.xcodeproj/project.pbxproj"],
+      "versionFiles": [
+        "project.yml",
+        "DouDuo.xcodeproj/project.pbxproj"
+      ],
       "build": "local",
       "assetPattern": "^DouDuo-.+\\.ipa$",
       "versionSource": "ipa",
@@ -62,7 +67,9 @@
       "releaseBranch": "main",
       "upstreamBranch": "main",
       "versionKind": "debian-control",
-      "versionFiles": ["control"],
+      "versionFiles": [
+        "control"
+      ],
       "build": "ci",
       "ciWorkflow": "fork-release.yml",
       "assetPattern": "^YTKACE_.+_YouTube_\\d[\\d.]*\\.ipa$",
@@ -75,6 +82,30 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/ytkace/main/SafariExtension/Resources/images/icon-512.png",
       "tintColor": "#FF0033",
       "category": "entertainment"
+    },
+    {
+      "id": "neofreebird",
+      "dir": "forks/NeoFreeBird",
+      "fork": "Mavskero/NeoFreeBird",
+      "upstream": "NeoFreeBird/app",
+      "releaseBranch": "v7",
+      "upstreamBranch": "v7",
+      "versionKind": "debian-control",
+      "versionFiles": [
+        "control"
+      ],
+      "build": "ci",
+      "ciWorkflow": "fork-release.yml",
+      "assetPattern": "^NeoFreeBird-sideloaded-X_.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "NeoFreeBird X (Mav)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird · fork by Mavskero",
+      "subtitle": "X 增强（NeoFreeBird）· 个人修改版",
+      "localizedDescription": "NeoFreeBird-sideloaded-X 的个人 fork：加入安卓式侧滑返回——从屏幕左/右边缘向内滑动，依次收起键盘、关闭侧边菜单/弹出页、返回上一页、回到首页（可选连按两次退出），设置 → General 可调边缘与宽度。基于上游同版本的 sideloaded-X 安装包，只替换 tweak。显示版本为 X 版本，构建号为 fork 版本（例如 12.46.1 (7.4.0-mav.1)）。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/NeoFreeBird/v7/resources/x_icon_rounded.png",
+      "tintColor": "#1D9BF0",
+      "category": "social"
     }
   ]
 }
