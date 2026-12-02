@@ -86,6 +86,15 @@
       "versions": [
         {
           "version": "21.47.6",
+          "buildVersion": "1.2.0-mav.1",
+          "date": "2026-12-02T18:18:50Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.1)。\n\n本机打包（GitHub macOS runner 排队）；deb 来自 CI run 46937397633。\n\n**Changes**\n- 修复：1.1.9-mav.1 所有视频都无法播放（构建号写进 CFBundleVersion 后被 YouTube 当成自身版本上报；现在启动时还原）\n- 侧滑返回：全场景、按安卓顺序逐层返回，箭头跟手，再滑一次退出\n- 首页 Chip 栏固定显示，左右滑切换 Chip，下拉刷新停留在当前 Chip\n- \"全部\"刷新去重：5 轮内不重复\n- 合并上游 1.2.0（Shorts 简介点踩数修复）",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.1/YTKACE_1.2.0-mav.1_YouTube_21.47.6.ipa",
+          "size": 143555215,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.47.6",
           "buildVersion": "1.1.9-mav.1",
           "date": "2026-12-02T17:11:04Z",
           "localizedDescription": "YTKACE fork 1.1.9-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.1.9-mav.1)。\n\n本机打包（GitHub macOS runner 排队超时）；deb 来自 CI run 46922884917。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source",
@@ -95,11 +104,39 @@
         }
       ],
       "version": "21.47.6",
-      "buildVersion": "1.1.9-mav.1",
-      "versionDate": "2026-12-02T17:11:04Z",
-      "versionDescription": "YTKACE fork 1.1.9-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.1.9-mav.1)。\n\n本机打包（GitHub macOS runner 排队超时）；deb 来自 CI run 46922884917。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.1.9-mav.1/YTKACE_1.1.9-mav.1_YouTube_21.47.6.ipa",
-      "size": 143518494
+      "buildVersion": "1.2.0-mav.1",
+      "versionDate": "2026-12-02T18:18:50Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.1)。\n\n本机打包（GitHub macOS runner 排队）；deb 来自 CI run 46937397633。\n\n**Changes**\n- 修复：1.1.9-mav.1 所有视频都无法播放（构建号写进 CFBundleVersion 后被 YouTube 当成自身版本上报；现在启动时还原）\n- 侧滑返回：全场景、按安卓顺序逐层返回，箭头跟手，再滑一次退出\n- 首页 Chip 栏固定显示，左右滑切换 Chip，下拉刷新停留在当前 Chip\n- \"全部\"刷新去重：5 轮内不重复\n- 合并上游 1.2.0（Shorts 简介点踩数修复）",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.1/YTKACE_1.2.0-mav.1_YouTube_21.47.6.ipa",
+      "size": 143555215
+    },
+    {
+      "name": "NeoFreeBird X (Mav)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird · fork by Mavskero",
+      "subtitle": "X 增强（NeoFreeBird）· 个人修改版",
+      "localizedDescription": "NeoFreeBird-sideloaded-X 的个人 fork：加入安卓式侧滑返回——从屏幕左/右边缘向内滑动，依次收起键盘、关闭侧边菜单/弹出页、返回上一页、回到首页（可选连按两次退出），设置 → General 可调边缘与宽度。基于上游同版本的 sideloaded-X 安装包，只替换 tweak。显示版本为 X 版本，构建号为 fork 版本（例如 12.46.1 (7.4.0-mav.1)）。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/NeoFreeBird/v7/resources/x_icon_rounded.png",
+      "tintColor": "#1D9BF0",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "12.46.1",
+          "buildVersion": "7.4.0-mav.1",
+          "date": "2026-12-02T18:15:05Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.1 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.1)。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source\n- Add an Android-style back gesture",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.1/NeoFreeBird-sideloaded-X_7.4.0-mav.1_12.46.1.ipa",
+          "size": 296115532,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "12.46.1",
+      "buildVersion": "7.4.0-mav.1",
+      "versionDate": "2026-12-02T18:15:05Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.1 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.1)。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source\n- Add an Android-style back gesture",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.1/NeoFreeBird-sideloaded-X_7.4.0-mav.1_12.46.1.ipa",
+      "size": 296115532
     }
   ],
   "news": []
