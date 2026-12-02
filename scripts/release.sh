@@ -41,6 +41,9 @@ if [[ $build == ci ]]; then
   exit 0
 fi
 
+# Machine-specific build settings (dependency caches, tool paths): local/<app>.env, not committed.
+if [[ -f "$root/local/$app.env" ]]; then echo "using local/$app.env"; source "$root/local/$app.env"; fi
+
 # Build with the newest installed Xcode (xcode-select may point at an older beta); DEVELOPER_DIR overrides.
 if [[ -z ${DEVELOPER_DIR:-} ]]; then
   newest=$(mdfind 'kMDItemCFBundleIdentifier == "com.apple.dt.Xcode"' | while read -r x; do
@@ -55,7 +58,7 @@ ipa="$out/$(basename "$dir")-$version-unsigned.ipa"
 rm -f "$ipa"
 case $app in
   lilite)
-    ./build.sh --release
+    bash ./build.sh --release
     cp dist/PiliNative-release-unsigned.ipa "$ipa"
     ;;
   douduo)
