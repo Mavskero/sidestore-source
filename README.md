@@ -40,8 +40,10 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   DouDuo `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
-- YTKACE 注入的是 YouTube，`CFBundleShortVersionString` 必须保持 YouTube 版本（会上报给 YouTube 服务器），
-  所以 fork 版本写在 `CFBundleVersion`：SideStore 显示为 `21.47.6 (1.1.9-mav.1)`，只改 tweak 也能检测到更新。
+- YTKACE 注入的是 YouTube。SideStore 在两边版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，所以 fork 序号
+  必须进版本号：`CFBundleShortVersionString` = `<YouTube 版本>.N`，`CFBundleVersion` = fork 版本，
+  SideStore 显示为 `21.47.6.3 (1.2.0-mav.3)`（四段不是 semver，SideStore 改为逐字比对版本号 + 构建号，每次发布都提示更新）。
+  YouTube 会把这两个值上报服务器，所以真实版本另存在 `YTKACEYouTubeVersion`，tweak 启动时在内存里还原。
 - NeoFreeBird 同理（注入 X）：显示为 X 版本，构建号为 fork 版本，例如 `12.46.1 (7.4.0-mav.1)`。
 
 ```bash

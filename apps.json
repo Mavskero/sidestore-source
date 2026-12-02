@@ -78,7 +78,7 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace · fork by Mavskero",
       "subtitle": "YouTube 增强 · 个人修改版",
-      "localizedDescription": "YTKACE 的个人 fork（注入 YouTube）：边缘右划返回、首页 Chip 导航、新鲜首页流等修改。显示版本为 YouTube 版本，构建号为 YTKACE fork 版本（例如 21.47.6 (1.1.9-mav.1)）。",
+      "localizedDescription": "YTKACE 的个人 fork（注入 YouTube）：边缘右划返回、首页 Chip 导航、新鲜首页流等修改。版本号为 YouTube 版本加 fork 序号，构建号为 YTKACE fork 版本（例如 21.47.6.3 (1.2.0-mav.3)）；App 内上报给 YouTube 的仍是原版本。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/youtube.png",
       "tintColor": "#FF0033",
       "category": "entertainment"
