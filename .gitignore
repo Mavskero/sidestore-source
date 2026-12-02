@@ -1,0 +1,5 @@
+# Fork checkouts are their own git repositories (Mavskero/LiLite, DouDuo, ytkace).
+/forks/
+/dist/
+__pycache__/
+.DS_Store

@@ -1,0 +1,44 @@
+# Regenerates source.json from the forks' GitHub releases and commits it when it changes.
+# Local fork releases (scripts/release.sh) trigger it directly; CI fork releases (ytkace) are
+# picked up by the schedule.
+name: Update source
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [fork-release]
+  push:
+    branches: [main]
+    paths: [apps.json, scripts/generate_source.py]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Generate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_source.py
+      - name: Commit
+        run: |
+          git add source.json cache/ipa-meta.json
+          if git diff --cached --quiet; then
+            echo "source.json unchanged"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "chore(source): update source.json"
+          git push

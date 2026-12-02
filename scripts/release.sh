@@ -1,0 +1,104 @@
+#!/usr/bin/env bash
+# Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
+# sidestore-source workflow to refresh source.json.
+#
+#   scripts/release.sh <lilite|douduo|ytkace> [--no-publish]
+#
+# Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
+# is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
+# has no release yet. ytkace builds in the fork's GitHub Actions (fork-release.yml) instead.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+app=${1:?usage: release.sh <app> [--no-publish]}
+publish=1; [[ ${2:-} == --no-publish ]] && publish=0
+source_repo=${SOURCE_REPO:-Mavskero/sidestore-source}
+
+cfg() { python3 -c 'import json,sys; a=next(a for a in json.load(open(sys.argv[1]))["apps"] if a["id"]==sys.argv[2]); print(a.get(sys.argv[3],""))' "$root/apps.json" "$app" "$1"; }
+dir="$root/$(cfg dir)"; fork=$(cfg fork); branch=$(cfg releaseBranch); build=$(cfg build); bundle=$(cfg bundleIdentifier)
+[[ -d $dir ]] || { echo "unknown app or missing checkout: $app" >&2; exit 2; }
+
+version=$(python3 "$root/scripts/fork_version.py" get "$app")
+tag="v$version"
+[[ $version == *-mav.* ]] || { echo "$app is at $version; run: scripts/fork_version.py bump $app --commit" >&2; exit 1; }
+if gh release view "$tag" -R "$fork" >/dev/null 2>&1; then
+  echo "$fork $tag is already released; bump first: scripts/fork_version.py bump $app --commit" >&2; exit 1
+fi
+
+cd "$dir"
+current=$(git branch --show-current)
+[[ $current == "$branch" ]] || { echo "$app: checkout is on '$current', release branch is '$branch'" >&2; exit 1; }
+[[ -z $(git status --porcelain --untracked-files=no) ]] || { echo "$app: uncommitted changes" >&2; git status --short --untracked-files=no >&2; exit 1; }
+git fetch -q origin "$branch"
+if [[ $publish == 1 && $(git rev-parse HEAD) != $(git rev-parse "origin/$branch") ]]; then
+  echo "$app: HEAD is not pushed to origin/$branch (git push origin $branch)" >&2; exit 1
+fi
+
+if [[ $build == ci ]]; then
+  workflow=$(cfg ciWorkflow)
+  echo "$app builds in CI: running $workflow on $fork@$branch"
+  gh workflow run "$workflow" -R "$fork" --ref "$branch"
+  echo "Follow it with: gh run watch -R $fork \$(gh run list -R $fork -w $workflow -L1 --json databaseId -q '.[0].databaseId')"
+  exit 0
+fi
+
+# Build with the newest installed Xcode (xcode-select may point at an older beta); DEVELOPER_DIR overrides.
+if [[ -z ${DEVELOPER_DIR:-} ]]; then
+  newest=$(mdfind 'kMDItemCFBundleIdentifier == "com.apple.dt.Xcode"' | while read -r x; do
+    printf '%s\t%s\n' "$(defaults read "$x/Contents/version" ProductBuildVersion 2>/dev/null)" "$x"; done \
+    | sort -V | tail -1 | cut -f2)
+  [[ -n $newest ]] && export DEVELOPER_DIR="$newest/Contents/Developer"
+fi
+echo "Xcode: $(xcodebuild -version | tr '\n' ' ')"
+
+out="$root/dist/$app"; mkdir -p "$out"
+ipa="$out/$(basename "$dir")-$version-unsigned.ipa"
+rm -f "$ipa"
+case $app in
+  lilite)
+    ./build.sh --release
+    cp dist/PiliNative-release-unsigned.ipa "$ipa"
+    ;;
+  douduo)
+    derived="$dir/build/fork-release"
+    xcodebuild -project DouDuo.xcodeproj -scheme DouDuo -configuration Release \
+      -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    python3 scripts/package_unsigned.py "$derived/Build/Products/Release-iphoneos/DouDuo.app" "$staging"
+    mv "$staging"/DouDuo-*-unsigned.ipa "$ipa"
+    rm -rf "$staging"
+    ;;
+  *) echo "no local build recipe for $app" >&2; exit 2 ;;
+esac
+
+# The IPA must carry exactly the version the source will advertise.
+read -r got_bundle got_version got_build < <(python3 - "$ipa" <<'PY'
+import plistlib, re, sys, zipfile
+with zipfile.ZipFile(sys.argv[1]) as z:
+    name = next(n for n in z.namelist() if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", n))
+    info = plistlib.loads(z.read(name))
+print(info["CFBundleIdentifier"], info["CFBundleShortVersionString"], info["CFBundleVersion"])
+PY
+)
+[[ $got_bundle == "$bundle" && $got_version == "$version" ]] || {
+  echo "IPA mismatch: $got_bundle $got_version, expected $bundle $version" >&2; exit 1; }
+echo "built $ipa ($got_version build $got_build, $(du -h "$ipa" | cut -f1))"
+[[ $publish == 1 ]] || exit 0
+
+previous=$(git tag --list 'v*-mav.*' --sort=-v:refname | head -1)
+notes=$(mktemp)
+{
+  echo "$(cfg name) $version（build $got_build）"
+  echo
+  echo "基于上游 $(cfg upstream) $(python3 -c 'import re,sys; print(re.sub(r"-mav\.\d+$","",sys.argv[1]))' "$version")。"
+  echo
+  echo "**Changes**"
+  git log --no-merges --pretty='- %s' "${previous:+$previous..}HEAD" | grep -v 'chore(version)' | head -40 || true
+} > "$notes"
+gh release create "$tag" "$ipa" -R "$fork" --target "$(git rev-parse HEAD)" --title "$(cfg name) $version" --notes-file "$notes"
+git fetch -q origin --tags
+rm -f "$notes"
+gh workflow run update-source.yml -R "$source_repo" >/dev/null 2>&1 \
+  && echo "triggered $source_repo update-source" \
+  || echo "note: could not trigger $source_repo update-source (it also runs on a schedule)"
