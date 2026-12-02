@@ -1,4 +1,4 @@
-# Fork checkouts are their own git repositories (Mavskero/LiLite, DouDuo, ytkace).
+# Fork checkouts are their own git repositories (Mavskero/LiLite, DouDuo, ytkace, NeoFreeBird).
 /forks/
 /dist/
 __pycache__/

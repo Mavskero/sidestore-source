@@ -1,12 +1,13 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发三个个人 fork 的修改版：
+SideStore / AltStore 软件源，分发四个个人 fork 的修改版：
 
 | App | Fork | 上游 | 构建方式 |
 | --- | --- | --- | --- |
 | 轻哩 LiLite | [Mavskero/LiLite](https://github.com/Mavskero/LiLite) | liuliuya2333/LiLite | 本机 `scripts/release.sh lilite` |
 | DouDuo | [Mavskero/DouDuo](https://github.com/Mavskero/DouDuo) | 81199000/DouDuo | 本机 `scripts/release.sh douduo` |
 | YTKACE | [Mavskero/ytkace](https://github.com/Mavskero/ytkace) | itzzace/ytkace | fork 的 GitHub Actions（`fork-release.yml`） |
+| NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
@@ -26,7 +27,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   用 HTTP Range 只读取 IPA 里的 `Info.plist`，所以 `version` / `buildVersion` / `minOSVersion`
   与安装包完全一致（SideStore 安装时会核对，不一致会拒绝安装）。结果按 asset 缓存在 `cache/ipa-meta.json`。
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
-- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`），
+- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
 - 思路参考了 [osy/altstore-github](https://github.com/osy/altstore-github)、[altgen](https://pypi.org/project/altgen/)
   这类「从 GitHub Releases 生成源」的工具；这里自己实现是为了处理 fork 后缀版本和 YTKACE 的构建号。
@@ -36,11 +37,12 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 `<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
-  DouDuo `project.yml` + `project.pbxproj`、YTKACE `control`）。
+  DouDuo `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
 - YTKACE 注入的是 YouTube，`CFBundleShortVersionString` 必须保持 YouTube 版本（会上报给 YouTube 服务器），
   所以 fork 版本写在 `CFBundleVersion`：SideStore 显示为 `21.47.6 (1.1.9-mav.1)`，只改 tweak 也能检测到更新。
+- NeoFreeBird 同理（注入 X）：显示为 X 版本，构建号为 fork 版本，例如 `12.46.1 (7.4.0-mav.1)`。
 
 ```bash
 scripts/fork_version.py status            # 各 fork：上游版本 / 当前版本 / 是否已发布 / 下一个版本
@@ -59,6 +61,11 @@ scripts/release.sh douduo                   # 构建 → 校验 IPA 版本 → �
 YTKACE：`bump ytkace --commit` 后 push 到 main，`control` 改动会触发 fork 的 `Fork Release` 工作流，
 构建好的 Release 由定时任务在 15 分钟内收进源。
 
+NeoFreeBird：同样 `bump neofreebird --commit` 后 push 到 `v7`。fork 的 `Fork Release` 只编译 tweak
+（`make SIDELOADED=1`，与上游 v7 Tests 的构建步骤相同），再把 `BHTwitter.dylib` 和 `BHTwitter.bundle`
+换进上游同版本 Release 里的 `NeoFreeBird-sideloaded-X_*.ipa`（`.github/fork/repack-ipa.sh`），
+所以不需要自己准备解密的 X 安装包。合并上游新版本时，要等上游对应的 `v<版本>` Release 发布后再 bump。
+
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 
 ## 目录
@@ -69,5 +76,5 @@ scripts/fork_version.py         版本号维护
 scripts/generate_source.py      生成 source.json
 scripts/release.sh              本机构建 + 发布
 .github/workflows/update-source.yml
-forks/                          三个 fork 的本地仓库（git 忽略，各自独立）
+forks/                          各 fork 的本地仓库（git 忽略，各自独立）
 ```
