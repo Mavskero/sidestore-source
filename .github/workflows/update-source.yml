@@ -11,7 +11,7 @@ on:
     types: [fork-release]
   push:
     branches: [main]
-    paths: [apps.json, scripts/generate_source.py]
+    paths: [apps.json, scripts/generate_source.py, .github/workflows/update-source.yml]
 
 permissions:
   contents: write
@@ -41,4 +41,9 @@ jobs:
           fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "chore(source): update source.json"
-          git push
+          # Someone may push to main meanwhile (a fork release, a script change): rebase and retry.
+          for attempt in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
