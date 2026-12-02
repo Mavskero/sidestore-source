@@ -9,6 +9,34 @@
   "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
   "apps": [
     {
+      "name": "轻哩 LiLite (Mav)",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333 · fork by Mavskero",
+      "subtitle": "第三方哔哩哔哩客户端 · 个人修改版",
+      "localizedDescription": "轻哩 LiLite 的个人 fork：自定义导航与播放手势、旋转与滑动设置，针对 iPhone Duo 适配。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.26-mav.1",
+          "buildVersion": "43",
+          "date": "2026-12-02T16:41:59Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.1（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Player rotation lock, control auto-hide and swipe-back priority settings\n- Customize LiLite navigation and playback gestures\n- 优化轻哩 GitHub 首页的中英文搜索信息\n- 移除刚添加的贡献者署名\n- 在 README 中添加贡献者署名\n- 发布 1.0.26\n- iPad 与 Duo 适配完善、系统音量、动态重做、看图返回与黑屏修复\n- 发布 1.0.25\n- 全界面右划返回、一镜到底适配 iPad 与 Duo、合集面板重做、长按倍速与卡顿修复\n- 直播赛事中心、听视频 CDN 身份修复、播放器内存释放\n- 视频简介与全屏更多面板按官方客户端重做、一镜到底完善、性能与稳定性修复\n- 改用 Xcode 原生构建：LiLite.xcodeproj、iOS 模拟器支持，移除 xtool\n- 发布 1.0.24\n- 头像大会员角标改为原版尺寸：列表 14pt，空间 20pt\n- 发布 1.0.23\n- 一镜到底、官方图标按钮、装扮卡片与追番追剧页重做、底栏与列表选中态修复\n- 发布 1.0.22\n- 直播间重写、全屏卡死、剧集弹幕闪烁、界面缩放与首页无限加载\n- 复用全屏控件收起后的系统投屏按钮\n- 跳过内容相同的搜索历史写入\n- 复用 UP 主空间栏目并减少滚动状态更新\n- 在转换评论数据时识别网页链接\n- 在后台解析直播线路和查询解码能力\n- 将 mpv 初始化移到播放器串行队列\n- 复用换行按钮的测量结果和行末位置\n- 跳过无法触发下拉刷新的滚动回调\n- 优化首页封面预取和缩略图缓存查询\n- 发布 1.0.21\n- 播放器：竖屏照官方单行控件和简介区，全屏锁定键原位切换、提示改透明玻璃；修复全屏卡顿和底栏返回闪现\n- 登录与首页推荐：修复安全验证白屏，推荐改用官方客户端的请求\n- 发布 1.0.20\n- 播放器：修复 iOS 17/18 点不动与自动息屏，手势和控件显隐照官方，全屏按 Rex 校正\n- 发布 1.0.19\n- 预加载与首次绘制优化：封面预解码、按下即预取详情、提前翻页、启动预热\n- 减少首页、视频页、动态和标签切换的掉帧；观看记录移到快捷按钮下，详情页延伸到底边\n- 重做播放器与番剧页，首页顶栏毛玻璃，后台被回收后恢复视频页\n- 发布 1.0.18\n- 重做搜索页，评论详情下拉收起，修复历史页轻滑抖动，详情页字号对齐官方\n- 兼容性说明改回 iOS 17+\n- 兼容性说明统一为支持 iOS 17–27",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.1/LiLite-1.0.26-mav.1-unsigned.ipa",
+          "size": 23573183,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.26-mav.1",
+      "buildVersion": "43",
+      "versionDate": "2026-12-02T16:41:59Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.1（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Player rotation lock, control auto-hide and swipe-back priority settings\n- Customize LiLite navigation and playback gestures\n- 优化轻哩 GitHub 首页的中英文搜索信息\n- 移除刚添加的贡献者署名\n- 在 README 中添加贡献者署名\n- 发布 1.0.26\n- iPad 与 Duo 适配完善、系统音量、动态重做、看图返回与黑屏修复\n- 发布 1.0.25\n- 全界面右划返回、一镜到底适配 iPad 与 Duo、合集面板重做、长按倍速与卡顿修复\n- 直播赛事中心、听视频 CDN 身份修复、播放器内存释放\n- 视频简介与全屏更多面板按官方客户端重做、一镜到底完善、性能与稳定性修复\n- 改用 Xcode 原生构建：LiLite.xcodeproj、iOS 模拟器支持，移除 xtool\n- 发布 1.0.24\n- 头像大会员角标改为原版尺寸：列表 14pt，空间 20pt\n- 发布 1.0.23\n- 一镜到底、官方图标按钮、装扮卡片与追番追剧页重做、底栏与列表选中态修复\n- 发布 1.0.22\n- 直播间重写、全屏卡死、剧集弹幕闪烁、界面缩放与首页无限加载\n- 复用全屏控件收起后的系统投屏按钮\n- 跳过内容相同的搜索历史写入\n- 复用 UP 主空间栏目并减少滚动状态更新\n- 在转换评论数据时识别网页链接\n- 在后台解析直播线路和查询解码能力\n- 将 mpv 初始化移到播放器串行队列\n- 复用换行按钮的测量结果和行末位置\n- 跳过无法触发下拉刷新的滚动回调\n- 优化首页封面预取和缩略图缓存查询\n- 发布 1.0.21\n- 播放器：竖屏照官方单行控件和简介区，全屏锁定键原位切换、提示改透明玻璃；修复全屏卡顿和底栏返回闪现\n- 登录与首页推荐：修复安全验证白屏，推荐改用官方客户端的请求\n- 发布 1.0.20\n- 播放器：修复 iOS 17/18 点不动与自动息屏，手势和控件显隐照官方，全屏按 Rex 校正\n- 发布 1.0.19\n- 预加载与首次绘制优化：封面预解码、按下即预取详情、提前翻页、启动预热\n- 减少首页、视频页、动态和标签切换的掉帧；观看记录移到快捷按钮下，详情页延伸到底边\n- 重做播放器与番剧页，首页顶栏毛玻璃，后台被回收后恢复视频页\n- 发布 1.0.18\n- 重做搜索页，评论详情下拉收起，修复历史页轻滑抖动，详情页字号对齐官方\n- 兼容性说明改回 iOS 17+\n- 兼容性说明统一为支持 iOS 17–27",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.1/LiLite-1.0.26-mav.1-unsigned.ipa",
+      "size": 23573183
+    },
+    {
       "name": "DouDuo (Mav)",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000 · fork by Mavskero",
