@@ -236,6 +236,34 @@
       "versionDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
       "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
       "size": 296067376
+    },
+    {
+      "name": "TiebaPure (Mav)",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p · fork by Mavskero",
+      "subtitle": "第三方贴吧客户端 · iPhone Duo 适配版",
+      "localizedDescription": "TiebaPure 的个人 fork：iPhone Duo 内屏沿用 iPad 双栏阅读，并按折痕分栏——书本姿态左列表右正文，桌面姿态上正文下列表，平放左右分栏；外屏保持单栏，开合时正在看的帖子跟着走。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#3478F6",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.4.15-mav.1",
+          "buildVersion": "59",
+          "date": "2026-12-03T12:19:48Z",
+          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.1（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(duo): iPhone Duo inner-screen reader follows the fold\n- chore: bump release to v1.4.15 (#86)\n- fix: stabilize home tab refresh (#80)\n- feat: refresh blue app icons\n- fix: allow custom font selection\n- feat: refresh app icons\n- Stabilize iPad layout CI\n- Release v1.4.14\n- Harden local storage and navigation stability\n- chore: sync generated Xcode project\n- feat: improve stability and offline library\n- feat: add local thread snapshots\n- fix: log out expired sessions automatically\n- chore: release v1.4.13\n- fix: restore client TBS refresh for replies\n- fix: avoid text selection layout loop\n- fix: resolve media and subpost regressions\n- fix: restore subpost presentation animation\n- fix: keep thread main posts visible\n- Refine search and reply control layout\n- fix: stabilize nested navigation on iOS 18\n- Fix home interactions and navigation hierarchy\n- Harden content submission risk handling\n- Restore iPad split column width\n- Add iOS 16.4 compatibility paths\n- Add secure iOS 16 persistence backends\n- Prepare persistence for iOS 16 compatibility\n- Improve iPad split reader layout (#33)\n- Fix video audio session playback\n- Fix composer emoticon tray stability\n- Stabilize composer and UI performance checks\n- Fix session safety and media lifecycle regressions\n- feat: open the picture when a list image is tapped in a forum\n- test: give the composer emoticon panel time on a busy machine\n- docs: drop the hub tiles line\n- docs: list account collections, forum check-in and the hub tiles\n- chore: bump build number for the hub tiles change\n- chore: bump build number for the link tap fix\n- fix: resolve forum IDs over https so the forum page stops erroring\n- feat: keep thread collections on the Baidu account only",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.1/TiebaPure-1.4.15-mav.1-unsigned.ipa",
+          "size": 9222623,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.4.15-mav.1",
+      "buildVersion": "59",
+      "versionDate": "2026-12-03T12:19:48Z",
+      "versionDescription": "TiebaPure (Mav) 1.4.15-mav.1（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(duo): iPhone Duo inner-screen reader follows the fold\n- chore: bump release to v1.4.15 (#86)\n- fix: stabilize home tab refresh (#80)\n- feat: refresh blue app icons\n- fix: allow custom font selection\n- feat: refresh app icons\n- Stabilize iPad layout CI\n- Release v1.4.14\n- Harden local storage and navigation stability\n- chore: sync generated Xcode project\n- feat: improve stability and offline library\n- feat: add local thread snapshots\n- fix: log out expired sessions automatically\n- chore: release v1.4.13\n- fix: restore client TBS refresh for replies\n- fix: avoid text selection layout loop\n- fix: resolve media and subpost regressions\n- fix: restore subpost presentation animation\n- fix: keep thread main posts visible\n- Refine search and reply control layout\n- fix: stabilize nested navigation on iOS 18\n- Fix home interactions and navigation hierarchy\n- Harden content submission risk handling\n- Restore iPad split column width\n- Add iOS 16.4 compatibility paths\n- Add secure iOS 16 persistence backends\n- Prepare persistence for iOS 16 compatibility\n- Improve iPad split reader layout (#33)\n- Fix video audio session playback\n- Fix composer emoticon tray stability\n- Stabilize composer and UI performance checks\n- Fix session safety and media lifecycle regressions\n- feat: open the picture when a list image is tapped in a forum\n- test: give the composer emoticon panel time on a busy machine\n- docs: drop the hub tiles line\n- docs: list account collections, forum check-in and the hub tiles\n- chore: bump build number for the hub tiles change\n- chore: bump build number for the link tap fix\n- fix: resolve forum IDs over https so the forum page stops erroring\n- feat: keep thread collections on the Baidu account only",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.1/TiebaPure-1.4.15-mav.1-unsigned.ipa",
+      "size": 9222623
     }
   ],
   "news": []

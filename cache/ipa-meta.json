@@ -124,5 +124,12 @@
     "minOSVersion": "15.0",
     "updated_at": "2026-12-03T07:26:36Z",
     "version": "12.46.1.5"
+  },
+  "RA_kwDOWFaiMc4xTASp": {
+    "buildVersion": "59",
+    "bundleIdentifier": "dev.infinityf4p.tiebapure",
+    "minOSVersion": "16.4",
+    "updated_at": "2026-12-03T12:19:47Z",
+    "version": "1.4.15-mav.1"
   }
 }
