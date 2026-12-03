@@ -112,6 +112,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.4",
+          "buildVersion": "1.2.0-mav.4",
+          "date": "2026-12-03T07:14:02Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.4 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.4 (1.2.0-mav.4)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Clear the back swipe when the finger it follows is gone, and log why a swipe is refused",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.4/YTKACE_1.2.0-mav.4_YouTube_21.47.6.ipa",
+          "size": 143558508,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.3",
           "buildVersion": "1.2.0-mav.3",
           "date": "2026-12-02T19:13:48Z",
@@ -148,12 +157,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.3",
-      "buildVersion": "1.2.0-mav.3",
-      "versionDate": "2026-12-02T19:13:48Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.3 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.3 (1.2.0-mav.3)，YouTube 运行时仍上报 21.47.6。\n\n本机打包；deb 来自 CI run 46948179523。\n\n**Changes**\n- 修复：SideStore 检测不到 fork 更新。SideStore 在版本号都是 x.y.z 时只比较版本号、不看构建号；现在版本号带上 fork 序号（21.47.6.N），之后每次发布都会提示更新\n- 包含 1.2.0-mav.2 的侧滑返回修复（全屏/转屏后失效、第二下侧滑不退出）",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.3/YTKACE_1.2.0-mav.3_YouTube_21.47.6.ipa",
-      "size": 143558258
+      "version": "21.47.6.4",
+      "buildVersion": "1.2.0-mav.4",
+      "versionDate": "2026-12-03T07:14:02Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.4 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.4 (1.2.0-mav.4)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Clear the back swipe when the finger it follows is gone, and log why a swipe is refused",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.4/YTKACE_1.2.0-mav.4_YouTube_21.47.6.ipa",
+      "size": 143558508
     },
     {
       "name": "NeoFreeBird X (Mav)",
