@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.5",
+          "buildVersion": "43",
+          "date": "2026-12-03T07:17:32Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.5（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Haptic pulse when pull-to-refresh or edge Back reaches its trigger point; adjustable refresh trigger distance",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.5/LiLite-1.0.26-mav.5-unsigned.ipa",
+          "size": 23601745,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.4",
           "buildVersion": "43",
           "date": "2026-12-03T00:51:04Z",
@@ -56,12 +65,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.4",
+      "version": "1.0.26-mav.5",
       "buildVersion": "43",
-      "versionDate": "2026-12-03T00:51:04Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.4（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Landscape-only inner screen turns between both landscapes; Back by side beside the comments",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.4/LiLite-1.0.26-mav.4-unsigned.ipa",
-      "size": 23598906
+      "versionDate": "2026-12-03T07:17:32Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.5（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Haptic pulse when pull-to-refresh or edge Back reaches its trigger point; adjustable refresh trigger distance",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.5/LiLite-1.0.26-mav.5-unsigned.ipa",
+      "size": 23601745
     },
     {
       "name": "抖音",
