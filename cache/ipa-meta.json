@@ -41,6 +41,13 @@
     "updated_at": "2026-12-03T08:07:30Z",
     "version": "1.0.26-mav.6"
   },
+  "RA_kwDOWC-5WM4xcnSh": {
+    "buildVersion": "43",
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-03T23:39:30Z",
+    "version": "1.0.26-mav.7"
+  },
   "RA_kwDOWDCSPs4xDjZP": {
     "buildVersion": "139",
     "bundleIdentifier": "me.rrmm.douduo",

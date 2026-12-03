@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.7",
+          "buildVersion": "43",
+          "date": "2026-12-03T23:39:31Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.7（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Quick edge-swipe Back no longer freezes the stack",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.7/LiLite-1.0.26-mav.7-unsigned.ipa",
+          "size": 23607493,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.6",
           "buildVersion": "43",
           "date": "2026-12-03T08:07:32Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.3/LiLite-1.0.26-mav.3-unsigned.ipa",
           "size": 23593424,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.2",
-          "buildVersion": "43",
-          "date": "2026-12-02T18:54:05Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.2（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Edge Back first everywhere, Duo inner-screen rotation lock, captions and waterfall fixes",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.2/LiLite-1.0.26-mav.2-unsigned.ipa",
-          "size": 23583949,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.6",
+      "version": "1.0.26-mav.7",
       "buildVersion": "43",
-      "versionDate": "2026-12-03T08:07:32Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.6（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Landscape-only inner screen turns between its landscapes with a half-turn animation",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.6/LiLite-1.0.26-mav.6-unsigned.ipa",
-      "size": 23604056
+      "versionDate": "2026-12-03T23:39:31Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.7（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Quick edge-swipe Back no longer freezes the stack",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.7/LiLite-1.0.26-mav.7-unsigned.ipa",
+      "size": 23607493
     },
     {
       "name": "抖音",
