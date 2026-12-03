@@ -152,5 +152,12 @@
     "minOSVersion": "16.4",
     "updated_at": "2026-12-03T13:59:53Z",
     "version": "1.4.15-mav.4"
+  },
+  "RA_kwDOWFaiMc4xUeiA": {
+    "buildVersion": "59",
+    "bundleIdentifier": "io.github.mavskero.tiebapure",
+    "minOSVersion": "16.4",
+    "updated_at": "2026-12-03T14:03:07Z",
+    "version": "1.4.15-mav.5"
   }
 }

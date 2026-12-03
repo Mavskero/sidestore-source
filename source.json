@@ -249,6 +249,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.5",
+          "buildVersion": "59",
+          "date": "2026-12-03T14:03:08Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.5（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(brand): PureTieba name and pinned-note icon",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.5/TiebaPure-1.4.15-mav.5-unsigned.ipa",
+          "size": 5248115,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.4",
           "buildVersion": "59",
           "date": "2026-12-03T13:59:54Z",
@@ -276,12 +285,12 @@
           "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.4",
+      "version": "1.4.15-mav.5",
       "buildVersion": "59",
-      "versionDate": "2026-12-03T13:59:54Z",
-      "versionDescription": "TiebaPure (Mav) 1.4.15-mav.4（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat: Android-style edge Back; Duo inner screen is single column in portrait",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.4/TiebaPure-1.4.15-mav.4-unsigned.ipa",
-      "size": 9245534
+      "versionDate": "2026-12-03T14:03:08Z",
+      "versionDescription": "PureTieba 1.4.15-mav.5（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(brand): PureTieba name and pinned-note icon",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.5/TiebaPure-1.4.15-mav.5-unsigned.ipa",
+      "size": 5248115
     }
   ],
   "news": []
