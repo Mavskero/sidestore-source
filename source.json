@@ -249,6 +249,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.6",
+          "buildVersion": "59",
+          "date": "2026-12-03T23:40:40Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.6（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(back): refresh 首页 at the root, swipe again to leave; swipes never tap",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.6/TiebaPure-1.4.15-mav.6-unsigned.ipa",
+          "size": 5256542,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.5",
           "buildVersion": "59",
           "date": "2026-12-03T14:03:08Z",
@@ -285,12 +294,12 @@
           "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.5",
+      "version": "1.4.15-mav.6",
       "buildVersion": "59",
-      "versionDate": "2026-12-03T14:03:08Z",
-      "versionDescription": "PureTieba 1.4.15-mav.5（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(brand): PureTieba name and pinned-note icon",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.5/TiebaPure-1.4.15-mav.5-unsigned.ipa",
-      "size": 5248115
+      "versionDate": "2026-12-03T23:40:40Z",
+      "versionDescription": "PureTieba 1.4.15-mav.6（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(back): refresh 首页 at the root, swipe again to leave; swipes never tap",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.6/TiebaPure-1.4.15-mav.6-unsigned.ipa",
+      "size": 5256542
     }
   ],
   "news": []
