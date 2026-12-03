@@ -8,7 +8,7 @@ SideStore / AltStore 软件源，分发五个个人 fork 的修改版：
 | DouDuo | [Mavskero/DouDuo](https://github.com/Mavskero/DouDuo) | 81199000/DouDuo | 本机 `scripts/release.sh douduo` |
 | YTKACE | [Mavskero/ytkace](https://github.com/Mavskero/ytkace) | itzzace/ytkace | fork 的 GitHub Actions（`fork-release.yml`） |
 | NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
-| TiebaPure | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
+| PureTieba | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
