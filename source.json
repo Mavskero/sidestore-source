@@ -185,6 +185,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.5",
+          "buildVersion": "7.4.0-mav.5",
+          "date": "2026-12-03T07:26:37Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
+          "size": 296067376,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.4",
           "buildVersion": "7.4.0-mav.4",
           "date": "2026-12-03T00:53:12Z",
@@ -221,12 +230,12 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.4",
-      "buildVersion": "7.4.0-mav.4",
-      "versionDate": "2026-12-03T00:53:12Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.4 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.4 (7.4.0-mav.4)，X 运行时仍上报 ��\n\n**Changes**\n- Make SideStore offer every fork release as an update",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.4/NeoFreeBird-sideloaded-X_7.4.0-mav.4_12.46.1.ipa",
-      "size": 296063796
+      "version": "12.46.1.5",
+      "buildVersion": "7.4.0-mav.5",
+      "versionDate": "2026-12-03T07:26:37Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
+      "size": 296067376
     }
   ],
   "news": []

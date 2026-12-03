@@ -110,5 +110,12 @@
     "minOSVersion": "15.0",
     "updated_at": "2026-12-03T00:53:11Z",
     "version": "12.46.1.4"
+  },
+  "RA_kwDOWEaUEM4xPLwz": {
+    "buildVersion": "7.4.0-mav.5",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-03T07:26:36Z",
+    "version": "12.46.1.5"
   }
 }
