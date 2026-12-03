@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.4",
+          "buildVersion": "43",
+          "date": "2026-12-03T00:51:04Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.4（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Landscape-only inner screen turns between both landscapes; Back by side beside the comments",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.4/LiLite-1.0.26-mav.4-unsigned.ipa",
+          "size": 23598906,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.3",
           "buildVersion": "43",
           "date": "2026-12-02T19:15:11Z",
@@ -47,12 +56,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.3",
+      "version": "1.0.26-mav.4",
       "buildVersion": "43",
-      "versionDate": "2026-12-02T19:15:11Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.3（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back from the other columns goes home; adjustable, gliding picture paging",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.3/LiLite-1.0.26-mav.3-unsigned.ipa",
-      "size": 23593424
+      "versionDate": "2026-12-03T00:51:04Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.4（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Landscape-only inner screen turns between both landscapes; Back by side beside the comments",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.4/LiLite-1.0.26-mav.4-unsigned.ipa",
+      "size": 23598906
     },
     {
       "name": "抖音",
