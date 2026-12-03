@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|ytkace> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -71,6 +71,14 @@ case $app in
     python3 scripts/package_unsigned.py "$derived/Build/Products/Release-iphoneos/DouDuo.app" "$staging"
     mv "$staging"/DouDuo-*-unsigned.ipa "$ipa"
     rm -rf "$staging"
+    ;;
+  tiebapure)
+    # Upstream's own packaging script (Release archive, signature stripped). Its xcodegen
+    # consistency gate needs xcodegen; without it, skip the gate like upstream allows.
+    command -v xcodegen >/dev/null 2>&1 || export TIEBAPURE_SKIP_XCODEGEN_CHECK=1
+    TIEBAPURE_DERIVED_DATA="$dir/build/fork-release" bash scripts/package-unsigned-ipa.sh > "$out/package.log" 2>&1 \
+      || { grep -E ': error:' "$out/package.log" | sort -u | head -20 >&2; tail -20 "$out/package.log" >&2; echo "build failed, log: $out/package.log" >&2; exit 1; }
+    cp build/TiebaPure-unsigned.ipa "$ipa"
     ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac

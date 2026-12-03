@@ -1,6 +1,6 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发四个个人 fork 的修改版：
+SideStore / AltStore 软件源，分发五个个人 fork 的修改版：
 
 | App | Fork | 上游 | 构建方式 |
 | --- | --- | --- | --- |
@@ -8,6 +8,7 @@ SideStore / AltStore 软件源，分发四个个人 fork 的修改版：
 | DouDuo | [Mavskero/DouDuo](https://github.com/Mavskero/DouDuo) | 81199000/DouDuo | 本机 `scripts/release.sh douduo` |
 | YTKACE | [Mavskero/ytkace](https://github.com/Mavskero/ytkace) | itzzace/ytkace | fork 的 GitHub Actions（`fork-release.yml`） |
 | NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
+| TiebaPure | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
@@ -27,7 +28,8 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   用 HTTP Range 只读取 IPA 里的 `Info.plist`，所以 `version` / `buildVersion` / `minOSVersion`
   与安装包完全一致（SideStore 安装时会核对，不一致会拒绝安装）。结果按 asset 缓存在 `cache/ipa-meta.json`。
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
-- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`），
+- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、
+  `dev.infinityf4p.tiebapure`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
 - 思路参考了 [osy/altstore-github](https://github.com/osy/altstore-github)、[altgen](https://pypi.org/project/altgen/)
   这类「从 GitHub Releases 生成源」的工具；这里自己实现是为了处理 fork 后缀版本和 YTKACE 的构建号。
@@ -38,7 +40,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 都必须和这个 App 之前所有发布不同。** SideStore 在新旧版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，
 只改 `CFBundleVersion` 不会提示更新（NeoFreeBird 7.4.0-mav.2 / mav.3 都是 `12.46.1`，就没有提示）。
 
-- 有自己版本号的 App（LiLite、DouDuo）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
+- 有自己版本号的 App（LiLite、DouDuo、TiebaPure）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
 - 注入别人 App 的 tweak（YTKACE、NeoFreeBird）：版本号 = `<原 App 版本>.N`，构建号 = fork 版本；
   原 App 的版本号/构建号另存在 Info.plist 的自定义键里，tweak 启动时在内存里还原，App 上报给服务器的仍是原版本。
 - `generate_source.py` 发现某个 App 最新发布的版本号和旧发布重复时，会在 Actions 里报警告。
@@ -46,7 +48,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 fork 版本：`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
-  DouDuo `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
+  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
 - YTKACE 注入的是 YouTube。SideStore 在两边版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，所以 fork 序号
@@ -77,6 +79,11 @@ NeoFreeBird：同样 `bump neofreebird --commit` 后 push 到 `v7`。fork 的 `F
 （`make SIDELOADED=1`，与上游 v7 Tests 的构建步骤相同），再把 `BHTwitter.dylib` 和 `BHTwitter.bundle`
 换进上游同版本 Release 里的 `NeoFreeBird-sideloaded-X_*.ipa`（`.github/fork/repack-ipa.sh`），
 所以不需要自己准备解密的 X 安装包。合并上游新版本时，要等上游对应的 `v<版本>` Release 发布后再 bump。
+
+TiebaPure：和 DouDuo 一样本机构建，`release.sh` 调用上游的 `scripts/package-unsigned-ipa.sh`。
+没装 xcodegen 时会跳过它的「xcodeproj 与 project.yml 一致」检查（fork 新增文件是手动登记进 pbxproj 的）。
+Duo 适配说明：内屏系统本来就报 regular 尺寸类，会走上游的 iPad 双栏；fork 把双栏改成按折痕分栏
+（`TiebaPure/Core/UI/DuoLayout.swift`），外屏和其他设备不变。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 
