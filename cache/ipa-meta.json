@@ -125,6 +125,13 @@
     "updated_at": "2026-12-03T07:26:36Z",
     "version": "12.46.1.5"
   },
+  "RA_kwDOWEaUEM4xU2Uv": {
+    "buildVersion": "7.4.0-mav.6",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-03T14:27:41Z",
+    "version": "12.46.1.6"
+  },
   "RA_kwDOWFaiMc4xTASp": {
     "buildVersion": "59",
     "bundleIdentifier": "dev.infinityf4p.tiebapure",

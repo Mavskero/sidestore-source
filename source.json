@@ -185,6 +185,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.6",
+          "buildVersion": "7.4.0-mav.6",
+          "date": "2026-12-03T14:27:42Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.6 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.6 (7.4.0-mav.6)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: split column, top-and-refresh on Home, then exit",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.6/NeoFreeBird-sideloaded-X_7.4.0-mav.6_12.46.1.ipa",
+          "size": 296073701,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.5",
           "buildVersion": "7.4.0-mav.5",
           "date": "2026-12-03T07:26:37Z",
@@ -219,23 +228,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.2/NeoFreeBird-sideloaded-X_7.4.0-mav.2_12.46.1.ipa",
           "size": 296061353,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1",
-          "buildVersion": "7.4.0-mav.1",
-          "date": "2026-12-02T18:15:05Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.1 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.1)。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source\n- Add an Android-style back gesture",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.1/NeoFreeBird-sideloaded-X_7.4.0-mav.1_12.46.1.ipa",
-          "size": 296115532,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.5",
-      "buildVersion": "7.4.0-mav.5",
-      "versionDate": "2026-12-03T07:26:37Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
-      "size": 296067376
+      "version": "12.46.1.6",
+      "buildVersion": "7.4.0-mav.6",
+      "versionDate": "2026-12-03T14:27:42Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.6 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.6 (7.4.0-mav.6)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: split column, top-and-refresh on Home, then exit",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.6/NeoFreeBird-sideloaded-X_7.4.0-mav.6_12.46.1.ipa",
+      "size": 296073701
     },
     {
       "name": "PureTieba",
