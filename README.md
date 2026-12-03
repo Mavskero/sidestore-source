@@ -30,8 +30,10 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
 - bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
-  例外是 TiebaPure：上游的 `dev.infinityf4p.*` 在 Apple 那边不能被别的团队注册（即使 SideStore 加了团队 ID 后缀也报
-  「Bundle identifier unavailable」），所以 fork 改用 `io.github.mavskero.tiebapure`，与上游官方包是两个 App。
+  例外是 TiebaPure：fork 用自己的 `io.github.mavskero.tiebapure`，可以和上游官方包同时安装。
+- **扩展 / App 的显示名要有 ASCII 版本**：SideStore 用「App 名 + 扩展名」给扩展注册 App ID，旧版 SideStore 不转写中文，
+  名字里有中文 Apple 会拒绝，安装报「Bundle identifier unavailable」（TiebaPure 的「用 TiebaPure 打开」就踩过）。
+  Info.plist 里写英文名，中文放 `zh-Hans.lproj/InfoPlist.strings`。
 - 思路参考了 [osy/altstore-github](https://github.com/osy/altstore-github)、[altgen](https://pypi.org/project/altgen/)
   这类「从 GitHub Releases 生成源」的工具；这里自己实现是为了处理 fork 后缀版本和 YTKACE 的构建号。
 
