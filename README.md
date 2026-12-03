@@ -85,8 +85,9 @@ NeoFreeBird：同样 `bump neofreebird --commit` 后 push 到 `v7`。fork 的 `F
 
 TiebaPure：和 DouDuo 一样本机构建，`release.sh` 调用上游的 `scripts/package-unsigned-ipa.sh`。
 没装 xcodegen 时会跳过它的「xcodeproj 与 project.yml 一致」检查（fork 新增文件是手动登记进 pbxproj 的）。
-Duo 适配说明：内屏系统本来就报 regular 尺寸类，会走上游的 iPad 双栏；fork 把双栏改成按折痕分栏
-（`TiebaPure/Core/UI/DuoLayout.swift`），外屏和其他设备不变。
+Duo 适配说明：内屏系统本来就报 regular 尺寸类，会走上游的 iPad 双栏；fork 在内屏横屏把双栏改成按折痕分栏，
+内屏竖屏改回单栏（与普通 iPhone 相同），见 `TiebaPure/Core/UI/DuoLayout.swift`；外屏和其他设备不变。
+安卓式侧滑返回在 `TiebaPure/Core/UI/EdgeBack.swift`，行为与 LiLite / NeoFreeBird 一致（左右边缘都能返回）。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 
