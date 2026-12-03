@@ -236,6 +236,34 @@
       "versionDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
       "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
       "size": 296067376
+    },
+    {
+      "name": "TiebaPure (Mav)",
+      "bundleIdentifier": "io.github.mavskero.tiebapure",
+      "developerName": "infinityf4p · fork by Mavskero",
+      "subtitle": "第三方贴吧客户端 · iPhone Duo 适配版",
+      "localizedDescription": "TiebaPure 的个人 fork：iPhone Duo 内屏沿用 iPad 双栏阅读，并按折痕分栏——书本姿态左列表右正文，桌面姿态上正文下列表，平放左右分栏；外屏保持单栏，开合时正在看的帖子跟着走。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#3478F6",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.4.15-mav.2",
+          "buildVersion": "59",
+          "date": "2026-12-03T12:32:48Z",
+          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.2（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- fix(sideload): own bundle ID so SideStore can register it",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.2/TiebaPure-1.4.15-mav.2-unsigned.ipa",
+          "size": 9222648,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.4.15-mav.2",
+      "buildVersion": "59",
+      "versionDate": "2026-12-03T12:32:48Z",
+      "versionDescription": "TiebaPure (Mav) 1.4.15-mav.2（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- fix(sideload): own bundle ID so SideStore can register it",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.2/TiebaPure-1.4.15-mav.2-unsigned.ipa",
+      "size": 9222648
     }
   ],
   "news": []
