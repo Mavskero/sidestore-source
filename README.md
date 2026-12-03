@@ -34,7 +34,16 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 
 ## 版本号规则
 
-`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
+**硬性规则（所有项目，包括以后新加的）：每次发布的 IPA，`CFBundleShortVersionString`（SideStore 里的“版本”）
+都必须和这个 App 之前所有发布不同。** SideStore 在新旧版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，
+只改 `CFBundleVersion` 不会提示更新（NeoFreeBird 7.4.0-mav.2 / mav.3 都是 `12.46.1`，就没有提示）。
+
+- 有自己版本号的 App（LiLite、DouDuo）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
+- 注入别人 App 的 tweak（YTKACE、NeoFreeBird）：版本号 = `<原 App 版本>.N`，构建号 = fork 版本；
+  原 App 的版本号/构建号另存在 Info.plist 的自定义键里，tweak 启动时在内存里还原，App 上报给服务器的仍是原版本。
+- `generate_source.py` 发现某个 App 最新发布的版本号和旧发布重复时，会在 Actions 里报警告。
+
+fork 版本：`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
   DouDuo `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
@@ -44,7 +53,8 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   必须进版本号：`CFBundleShortVersionString` = `<YouTube 版本>.N`，`CFBundleVersion` = fork 版本，
   SideStore 显示为 `21.47.6.3 (1.2.0-mav.3)`（四段不是 semver，SideStore 改为逐字比对版本号 + 构建号，每次发布都提示更新）。
   YouTube 会把这两个值上报服务器，所以真实版本另存在 `YTKACEYouTubeVersion`，tweak 启动时在内存里还原。
-- NeoFreeBird 同理（注入 X）：显示为 X 版本，构建号为 fork 版本，例如 `12.46.1 (7.4.0-mav.1)`。
+- NeoFreeBird 同理（注入 X）：显示为 `12.46.1.4 (7.4.0-mav.4)`；X 原来的版本/构建号存在 `NFBXVersion` / `NFBXBuildVersion`，
+  由 `.github/fork/repack-ipa.sh` 写入，`src/Core/NFBAppVersion.m` 启动时还原。
 
 ```bash
 scripts/fork_version.py status            # 各 fork：上游版本 / 当前版本 / 是否已发布 / 下一个版本

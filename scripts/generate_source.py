@@ -236,6 +236,14 @@ def build_source(cfg: dict, token: str | None, cache: dict) -> dict:
         entry["screenshots"] = app.get("screenshots", [])
         entry["versions"] = versions
         latest = versions[0]
+        # Every release must carry a new CFBundleShortVersionString: SideStore ignores the build
+        # number when both versions are plain x.y.z, so a repeat is never offered as an update.
+        repeat = next((v for v in versions[1:] if v["version"] == latest["version"]), None)
+        if repeat:
+            print(f"::warning title={app['id']} version not bumped::{latest['version']} ({latest['buildVersion']}) "
+                  f"has the same version as {repeat['version']} ({repeat['buildVersion']}); SideStore will not "
+                  f"offer it as an update. Put the fork number in CFBundleShortVersionString (README: 版本号规则).",
+                  flush=True)
         # Legacy (AltStore 1.x / older SideStore) fields mirror the latest version.
         entry.update({
             "version": latest["version"],
