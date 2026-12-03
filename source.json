@@ -159,6 +159,15 @@
       "versions": [
         {
           "version": "12.46.1",
+          "buildVersion": "7.4.0-mav.3",
+          "date": "2026-12-03T00:36:43Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.3 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.3)。\n\n**Changes**\n- fix(login): open Google/Apple sign-in popups and stop repeated characters",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.3/NeoFreeBird-sideloaded-X_7.4.0-mav.3_12.46.1.ipa",
+          "size": 296063489,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "12.46.1",
           "buildVersion": "7.4.0-mav.2",
           "date": "2026-12-02T20:06:08Z",
           "localizedDescription": "NeoFreeBird fork 7.4.0-mav.2 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.2)。\n\n**Changes**\n- 修复 SideStore 安装失败（Failed to set app extension placeholders … CrashReporterExtension）：去掉 X 的 ExtensionKit 崩溃上报扩展 `Extensions/CrashReporterExtension Production.appex`。\n- Android 式侧滑返回（同 mav.1）。\n\nGitHub 的 macOS 构建机连续排不上，这个包在本机用同一个 `repack-ipa.sh` 打出：tweak 是 mav.1 的 CI 构建（tweak 代码未变，提交 7d6e111），设置页版本号改为 mav.2。",
@@ -177,11 +186,11 @@
         }
       ],
       "version": "12.46.1",
-      "buildVersion": "7.4.0-mav.2",
-      "versionDate": "2026-12-02T20:06:08Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.2 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.2)。\n\n**Changes**\n- 修复 SideStore 安装失败（Failed to set app extension placeholders … CrashReporterExtension）：去掉 X 的 ExtensionKit 崩溃上报扩展 `Extensions/CrashReporterExtension Production.appex`。\n- Android 式侧滑返回（同 mav.1）。\n\nGitHub 的 macOS 构建机连续排不上，这个包在本机用同一个 `repack-ipa.sh` 打出：tweak 是 mav.1 的 CI 构建（tweak 代码未变，提交 7d6e111），设置页版本号改为 mav.2。",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.2/NeoFreeBird-sideloaded-X_7.4.0-mav.2_12.46.1.ipa",
-      "size": 296061353
+      "buildVersion": "7.4.0-mav.3",
+      "versionDate": "2026-12-03T00:36:43Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.3 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.3)。\n\n**Changes**\n- fix(login): open Google/Apple sign-in popups and stop repeated characters",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.3/NeoFreeBird-sideloaded-X_7.4.0-mav.3_12.46.1.ipa",
+      "size": 296063489
     }
   ],
   "news": []
