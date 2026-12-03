@@ -123,7 +123,7 @@
       "assetPattern": "^TiebaPure-.+\\.ipa$",
       "versionSource": "ipa",
       "name": "TiebaPure (Mav)",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "bundleIdentifier": "io.github.mavskero.tiebapure",
       "developerName": "infinityf4p · fork by Mavskero",
       "subtitle": "第三方贴吧客户端 · iPhone Duo 适配版",
       "localizedDescription": "TiebaPure 的个人 fork：iPhone Duo 内屏沿用 iPad 双栏阅读，并按折痕分栏——书本姿态左列表右正文，桌面姿态上正文下列表，平放左右分栏；外屏保持单栏，开合时正在看的帖子跟着走。基于上游主分支，版本号带 -mav.N 后缀。",
