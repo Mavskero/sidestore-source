@@ -249,6 +249,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.4",
+          "buildVersion": "59",
+          "date": "2026-12-03T13:59:54Z",
+          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.4（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat: Android-style edge Back; Duo inner screen is single column in portrait",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.4/TiebaPure-1.4.15-mav.4-unsigned.ipa",
+          "size": 9245534,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.3",
           "buildVersion": "59",
           "date": "2026-12-03T12:36:59Z",
@@ -267,12 +276,12 @@
           "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.3",
+      "version": "1.4.15-mav.4",
       "buildVersion": "59",
-      "versionDate": "2026-12-03T12:36:59Z",
-      "versionDescription": "TiebaPure (Mav) 1.4.15-mav.3（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- fix(sideload): ASCII name for the Safari extension",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.3/TiebaPure-1.4.15-mav.3-unsigned.ipa",
-      "size": 9223258
+      "versionDate": "2026-12-03T13:59:54Z",
+      "versionDescription": "TiebaPure (Mav) 1.4.15-mav.4（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat: Android-style edge Back; Duo inner screen is single column in portrait",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.4/TiebaPure-1.4.15-mav.4-unsigned.ipa",
+      "size": 9245534
     }
   ],
   "news": []
