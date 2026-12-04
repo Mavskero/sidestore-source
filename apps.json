@@ -148,8 +148,8 @@
       "name": "SnapSwitch",
       "bundleIdentifier": "com.kylewhirl.SnapSwitch",
       "developerName": "kylewhirl · fork by Mavskero",
-      "subtitle": "相机控制键一键运行快捷指令",
-      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻运行你设定的快捷指令。在 App 里填写快捷指令名称（可选输入文本），再到 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
+      "subtitle": "相机控制键直接打开 App / 运行快捷指令",
+      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻跳转。两种模式：URL Scheme 直接打开任意 App 链接（例如 weixin://scanqrcode 微信扫一扫），不经过快捷指令；或者像上游一样运行你设定的快捷指令。跳转时只闪一下空白页，不显示设置界面。在 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
       "tintColor": "#3B82F6",
       "category": "utilities"
