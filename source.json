@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.10",
+          "buildVersion": "43",
+          "date": "2026-12-04T13:13:41Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.10（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.10/LiLite-1.0.26-mav.10-unsigned.ipa",
+          "size": 23627355,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.9",
           "buildVersion": "43",
           "date": "2026-12-04T08:05:08Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.6/LiLite-1.0.26-mav.6-unsigned.ipa",
           "size": 23604056,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.5",
-          "buildVersion": "43",
-          "date": "2026-12-03T07:17:32Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.5（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Haptic pulse when pull-to-refresh or edge Back reaches its trigger point; adjustable refresh trigger distance",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.5/LiLite-1.0.26-mav.5-unsigned.ipa",
-          "size": 23601745,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.9",
+      "version": "1.0.26-mav.10",
       "buildVersion": "43",
-      "versionDate": "2026-12-04T08:05:08Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.9（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Swipe Back works while a page is still growing out of its card",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.9/LiLite-1.0.26-mav.9-unsigned.ipa",
-      "size": 23611384
+      "versionDate": "2026-12-04T13:13:41Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.10（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.10/LiLite-1.0.26-mav.10-unsigned.ipa",
+      "size": 23627355
     },
     {
       "name": "抖音",
