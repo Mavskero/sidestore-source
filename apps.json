@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch 个人修改版",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX 个人修改版",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -153,6 +153,29 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
       "tintColor": "#3B82F6",
       "category": "utilities"
+    },
+    {
+      "id": "hupux",
+      "dir": "forks/hupuX",
+      "fork": "Mavskero/hupuX",
+      "upstream": "bidabrain/hupuX",
+      "releaseBranch": "main",
+      "upstreamBranch": "main",
+      "versionKind": "xcodegen",
+      "versionFiles": [
+        "ios/HupuX/HupuX.xcodeproj/project.pbxproj"
+      ],
+      "build": "local",
+      "assetPattern": "^hupuX-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "hupuX (Mav)",
+      "bundleIdentifier": "com.hupux.HupuX",
+      "developerName": "bidabrain · fork by Mavskero",
+      "subtitle": "第三方虎扑客户端 · Duo 适配 + 安卓式侧滑",
+      "localizedDescription": "hupuX（基于虎扑移动版的第三方论坛客户端）的个人 fork：安卓式侧滑返回——从屏幕左/右边缘向内滑，依次收起键盘、关闭图片和弹出页、收起侧栏、返回上一页；在发现/评分/搜索/我的回到首页；在首页最上级回到顶部并刷新，3 秒内再滑一次退出（设置 → 侧滑返回 可选边缘、按内外屏分别调宽度、触发距离和震动）；任何滑动都不会被当成点击。iPhone Duo：内屏横屏三栏（侧栏 + 列表 + 详情，左边缘直接关闭详情、右边缘在详情里逐级返回），内屏竖屏两列 + 抽屉侧栏，外屏与普通 iPhone 相同；另有完整比赛详情页与球员投篮图、可自定义的评分侧栏分区。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/hupux.png",
+      "tintColor": "#EA0E20",
+      "category": "social"
     }
   ]
 }

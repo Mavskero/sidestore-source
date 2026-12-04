@@ -1,7 +1,7 @@
 {
   "name": "Mavskero Forks",
   "identifier": "io.github.mavskero.forks",
-  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch 个人修改版",
+  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX 个人修改版",
   "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
   "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
   "website": "https://github.com/Mavskero/sidestore-source",
@@ -373,6 +373,34 @@
       "versionDescription": "SnapSwitch 1.0-mav.3（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- feat: URL scheme mode, open the target app without Shortcuts",
       "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.3/SnapSwitch-1.0-mav.3-unsigned.ipa",
       "size": 4355229
+    },
+    {
+      "name": "hupuX (Mav)",
+      "bundleIdentifier": "com.hupux.HupuX",
+      "developerName": "bidabrain · fork by Mavskero",
+      "subtitle": "第三方虎扑客户端 · Duo 适配 + 安卓式侧滑",
+      "localizedDescription": "hupuX（基于虎扑移动版的第三方论坛客户端）的个人 fork：安卓式侧滑返回——从屏幕左/右边缘向内滑，依次收起键盘、关闭图片和弹出页、收起侧栏、返回上一页；在发现/评分/搜索/我的回到首页；在首页最上级回到顶部并刷新，3 秒内再滑一次退出（设置 → 侧滑返回 可选边缘、按内外屏分别调宽度、触发距离和震动）；任何滑动都不会被当成点击。iPhone Duo：内屏横屏三栏（侧栏 + 列表 + 详情，左边缘直接关闭详情、右边缘在详情里逐级返回），内屏竖屏两列 + 抽屉侧栏，外屏与普通 iPhone 相同；另有完整比赛详情页与球员投篮图、可自定义的评分侧栏分区。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/hupux.png",
+      "tintColor": "#EA0E20",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.8.19-mav.1",
+          "buildVersion": "32",
+          "date": "2026-12-04T15:22:10Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.1（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Android-style back swipe from either screen edge\n- Match detail, player shot charts and score sidebar settings\n- Polish Duo chrome: status contrast, drawer, selection, banner\n- Reveal adaptive lists after sidebar section selection\n- Keep home feeds aligned when restoring scroll position\n- Enable ProMotion frame rates on iPhone\n- Refine native Duo chrome and image gesture composition\n- Unify back gestures for sheets and full-screen images\n- Adapt Duo layouts to folding and inner portrait\n- Centralize tab navigation and push settings and sub-replies\n- chore: 版本号升至 1.8.19 [skip ci]\n- 专区帖子支持按发布时间排序\n- chore: 版本号升至 1.8.18 [skip ci]\n- README 同步：iOS 功能矩阵、发现页徽标、英雄联盟、用户主页与收藏\n- iOS 补齐安卓功能：评分、今日比分、我的收藏、用户主页、全屏看图\n- 发现页关注徽标改为只突出已关注\n- 发现页补回英雄联盟专区\n- chore: 版本号升至 1.8.17 [skip ci]\n- 修帖子正文一直在闪\n- chore: 版本号升至 1.8.16 [skip ci]\n- CI：上传制品不再重复压缩，减少 CreateArtifact 超时\n- 修键盘弹出时输入框被挡住\n- chore: 版本号升至 1.8.15 [skip ci]\n- 顶栏毛玻璃：再铺 8 个自绘顶栏的页面\n- chore: 版本号升至 1.8.14 [skip ci]\n- 修「我的回帖 / 我的发帖」改毛玻璃时改坏了\n- 顶栏毛玻璃：先改 7 个用 HupuTopBar 的页面\n- chore: 版本号升至 1.8.13 [skip ci]\n- 底部导航栏改为毛玻璃（Haze）\n- chore: 版本号升至 1.8.12 [skip ci]\n- chore: 版本号升至 1.8.11 [skip ci]\n- 修正文里的 GIF 不会动\n- 修评论表情显示异常、战报帖显示成 JSON；今日比分改为回前台刷新\n- chore: 版本号升至 1.8.10 [skip ci]\n- 修帖子正文下方出现大片空白\n- chore: 版本号升至 1.8.9 [skip ci]\n- 评分赛程进来定位到今天，不再停在几个月前\n- docs: 换成新版 UI 的三张截图（首页 / 发现 / 评分）\n- chore: 版本号升至 1.8.8 [skip ci]\n- 评分支持打分与评论；修首页今日比分抓不到",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.1/hupuX-1.8.19-mav.1-unsigned.ipa",
+          "size": 5992154,
+          "minOSVersion": "26.5"
+        }
+      ],
+      "version": "1.8.19-mav.1",
+      "buildVersion": "32",
+      "versionDate": "2026-12-04T15:22:10Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.1（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Android-style back swipe from either screen edge\n- Match detail, player shot charts and score sidebar settings\n- Polish Duo chrome: status contrast, drawer, selection, banner\n- Reveal adaptive lists after sidebar section selection\n- Keep home feeds aligned when restoring scroll position\n- Enable ProMotion frame rates on iPhone\n- Refine native Duo chrome and image gesture composition\n- Unify back gestures for sheets and full-screen images\n- Adapt Duo layouts to folding and inner portrait\n- Centralize tab navigation and push settings and sub-replies\n- chore: 版本号升至 1.8.19 [skip ci]\n- 专区帖子支持按发布时间排序\n- chore: 版本号升至 1.8.18 [skip ci]\n- README 同步：iOS 功能矩阵、发现页徽标、英雄联盟、用户主页与收藏\n- iOS 补齐安卓功能：评分、今日比分、我的收藏、用户主页、全屏看图\n- 发现页关注徽标改为只突出已关注\n- 发现页补回英雄联盟专区\n- chore: 版本号升至 1.8.17 [skip ci]\n- 修帖子正文一直在闪\n- chore: 版本号升至 1.8.16 [skip ci]\n- CI：上传制品不再重复压缩，减少 CreateArtifact 超时\n- 修键盘弹出时输入框被挡住\n- chore: 版本号升至 1.8.15 [skip ci]\n- 顶栏毛玻璃：再铺 8 个自绘顶栏的页面\n- chore: 版本号升至 1.8.14 [skip ci]\n- 修「我的回帖 / 我的发帖」改毛玻璃时改坏了\n- 顶栏毛玻璃：先改 7 个用 HupuTopBar 的页面\n- chore: 版本号升至 1.8.13 [skip ci]\n- 底部导航栏改为毛玻璃（Haze）\n- chore: 版本号升至 1.8.12 [skip ci]\n- chore: 版本号升至 1.8.11 [skip ci]\n- 修正文里的 GIF 不会动\n- 修评论表情显示异常、战报帖显示成 JSON；今日比分改为回前台刷新\n- chore: 版本号升至 1.8.10 [skip ci]\n- 修帖子正文下方出现大片空白\n- chore: 版本号升至 1.8.9 [skip ci]\n- 评分赛程进来定位到今天，不再停在几个月前\n- docs: 换成新版 UI 的三张截图（首页 / 发现 / 评分）\n- chore: 版本号升至 1.8.8 [skip ci]\n- 评分支持打分与评论；修首页今日比分抓不到",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.1/hupuX-1.8.19-mav.1-unsigned.ipa",
+      "size": 5992154
     }
   ],
   "news": []

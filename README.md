@@ -1,6 +1,6 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发六个个人 fork 的修改版：
+SideStore / AltStore 软件源，分发七个个人 fork 的修改版：
 
 | App | Fork | 上游 | 构建方式 |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ SideStore / AltStore 软件源，分发六个个人 fork 的修改版：
 | NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
 | PureTieba | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
 | SnapSwitch | [Mavskero/SnapSwitch](https://github.com/Mavskero/SnapSwitch) | kylewhirl/SnapSwitch | 本机 `scripts/release.sh snapswitch` |
+| hupuX | [Mavskero/hupuX](https://github.com/Mavskero/hupuX) | bidabrain/hupuX | 本机 `scripts/release.sh hupux` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
@@ -34,7 +35,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   用 HTTP Range 只读取 IPA 里的 `Info.plist`，所以 `version` / `buildVersion` / `minOSVersion`
   与安装包完全一致（SideStore 安装时会核对，不一致会拒绝安装）。结果按 asset 缓存在 `cache/ipa-meta.json`。
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
-- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`），
+- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`、`com.hupux.HupuX`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
   例外是 TiebaPure：fork 用自己的 `io.github.mavskero.tiebapure`，可以和上游官方包同时安装。
 - **扩展 / App 的显示名要有 ASCII 版本**：SideStore 用「App 名 + 扩展名」给扩展注册 App ID，旧版 SideStore 不转写中文，
@@ -49,7 +50,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 都必须和这个 App 之前所有发布不同。** SideStore 在新旧版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，
 只改 `CFBundleVersion` 不会提示更新（NeoFreeBird 7.4.0-mav.2 / mav.3 都是 `12.46.1`，就没有提示）。
 
-- 有自己版本号的 App（LiLite、DouDuo、TiebaPure、SnapSwitch）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
+- 有自己版本号的 App（LiLite、DouDuo、TiebaPure、SnapSwitch、hupuX）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
 - 注入别人 App 的 tweak（YTKACE、NeoFreeBird）：版本号 = `<原 App 版本>.N`，构建号 = fork 版本；
   原 App 的版本号/构建号另存在 Info.plist 的自定义键里，tweak 启动时在内存里还原，App 上报给服务器的仍是原版本。
 - `generate_source.py` 发现某个 App 最新发布的版本号和旧发布重复时，会在 Actions 里报警告。
@@ -57,7 +58,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 fork 版本：`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
-  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、SnapSwitch `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
+  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、SnapSwitch / hupuX `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
 - YTKACE 注入的是 YouTube。SideStore 在两边版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，所以 fork 序号
@@ -103,6 +104,14 @@ SnapSwitch：本机用最新 Xcode 构建（与上游 `release.yml` 相同的无
 `com.kylewhirl.SnapSwitch.<团队ID>`，这个扩展还是 `com.kylewhirl.SnapSwitch.CaptureExtension`，安装报
 「Failed to set app extension placeholders」。所以 `release.sh` 打包时把它预先改成 `com.kylewhirl.SnapSwitch.<团队ID>.CaptureExtension`，
 团队 ID 写在不提交的 `local/snapswitch.env`（`SNAPSWITCH_SIDESTORE_TEAM`）。换 Apple ID / 团队后要改这里重新发布；别人的团队装不上这个包。
+
+hupuX：上游是 Kotlin Multiplatform 工程（安卓 / 桌面 / iOS 共用 `shared` 模块），iOS 工程在 `ios/HupuX`，
+构建时 Xcode 的脚本阶段会先跑 Gradle 生成 `shared` 框架，需要 JDK 17。本机没有系统 Java，`local/hupux.env`（不提交）
+把 `JAVA_HOME` 指向 Codex 工作目录里的 JDK 17。`release.sh` 的构建参数与上游 `build.yml` 的 iOS 任务相同（无签名 Release）。
+fork 的本地仓库在 Codex 的工作目录（`~/Documents/Codex/2026-11-30/os-app/work/hupuX`），`forks/hupuX` 是指向它的软链接；
+远端 `origin` = Mavskero/hupuX，`upstream` = bidabrain/hupuX。版本文件只有 `ios/HupuX/HupuX.xcodeproj/project.pbxproj`
+（上游的 `MARKETING_VERSION` 与安卓版本号同步）。App 内「检查更新」看的是上游 Release：`1.8.19-mav.N` 比 `1.8.19` 新，
+上游出 1.8.20 时才会提示。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 

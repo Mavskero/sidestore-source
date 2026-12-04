@@ -15,7 +15,11 @@
   - ObjC 版（YTKACE、NeoFreeBird）：滑过触发距离 `d`；或至少 `min(24, d)` 且速度 > 900；松手时往回甩（< -300）且没超过 1.5d 则取消。箭头进度 = 距离 / d。
   - DouDuo：滑过 `d`，或预测落点超过 `2d`。
 - 判定为侧滑：横向为主且朝内，`dx * 方向 > 1.75 * |dy|`。贴着边缘竖着滑（亮度、音量）不算。
-- 侧滑**优先于**边缘处的其他手势：滚动、分页、轮播、系统自带的左缘返回都让给它（识别器挂在 window 上，`canBePrevented(by:)` 返回 NO，并要求 window 内的其他手势等它失败）。
+- 侧滑**优先于**边缘处的其他手势：滚动、分页、轮播、系统自带的左缘返回都让给它（识别器挂在 window 上，`canBePrevented(by:)` 返回 NO，并要求 window 内的其他**拖动**手势（`UIPanGestureRecognizer`，含滚动视图和系统返回）等它失败）。
+- **感应带里的点击照常生效**（2026-12-04 加入，hupuX 先做）：内屏侧栏按钮正好落在左侧感应带里，点了没反应。两处原因都要避开：
+  - 只让拖动手势等侧滑失败；SwiftUI 自己的 `UIKitResponderGestureRecognizer`（按钮、点击）、滚动视图的 `UIScrollViewDelayedTouchesBeganGestureRecognizer`、window 的 `_UISystemGestureGateGestureRecognizer` 都不能等，否则点击被吞。
+  - 「这一下返回做什么」（`EdgeBackStep.resolve`，会向响应链问第一响应者）放到 `gestureRecognizerShouldBegin`（手指真的开始滑）再算，不要在按下时（`shouldReceive`）算——在按下时算也会吃掉感应带里的点击。
+  - 侧滑开始后仍会取消这次触摸，`SwipeTapGuard` 保证滑动不变成点击。
 - 窄的窗格（分屏、浮窗）每侧最多占宽度的 1/4。
 - 横屏时刘海一侧安全区很宽：感应带从内容开始处算起，`max(设置宽度, 安全区 + 8)`（tweak 里这样做）。
 - 震动有独立开关，默认开。
@@ -58,6 +62,7 @@
   | App | 原来 | 默认 | 范围 |
   | --- | --- | --- | --- |
   | PureTieba / LiLite | 100（窄窗格 宽/4） | 75（窄窗格 宽 × 0.1875） | 30–200 |
+  | hupuX（新接入） | — | 75（同 PureTieba） | 30–200 |
   | YTKACE / NeoFreeBird | 64 | 48 | 20–160 |
   | DouDuo | 70（甩动预测 140） | 52.5（甩动预测 105） | 30–160 |
 
@@ -84,7 +89,7 @@
 
 ## 各 App 的实现位置
 
-触发距离的键：PureTieba `edgeBack.trigger`，LiLite `gesture.backTrigger`（已加进备份与设置搜索），DouDuo `douyin_edge_back_trigger`，
+触发距离的键：PureTieba / hupuX `edgeBack.trigger`，LiLite `gesture.backTrigger`（已加进备份与设置搜索），DouDuo `douyin_edge_back_trigger`，
 YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDistance()`），NeoFreeBird `android_back_gesture_trigger`（`NFBBackGestureTriggerDistance()`）。
 
 | App | 手势 | 宽度 / 预览 | 设置界面 | 宽度键 | 基数 |
@@ -94,14 +99,15 @@ YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDist
 | DouDuo | `DouDuo/DYEdgeBack.swift`（`DYEdgeBackStrip`，仅左缘）；私信页 `DYEdgeSwipeBack` 用「宽度 + 8」 | 同文件：`DYEdgeBackWidth` + 共享块 | `DYSettingsScreen.swift` →「侧滑返回」 | `douyin_edge_back_width_<outer\|inner>_left` | 22 |
 | YTKACE | `Tweak/Features/Gestures/EdgeBackGesture.mm` | `Tweak/Features/Gestures/EdgeBackWidth.mm` | `Tweak/Settings/YTKACESettingsPages.mm` → 手势 →「返回手势」 | `YTKACE.Preference.Gestures.EdgeBackWidth.<Outer\|Inner>.<Left\|Right>` | `…EdgeBackWidth`，24 |
 | NeoFreeBird | `src/Hooks/BackGesture/BackGesture.m` | `src/Hooks/BackGesture/BackGestureWidth.{h,m}` | `src/Settings/Pages/GeneralSettingsViewController.m`（`ModernSettingsSliderCell`），注册表在 `src/Core/BHTSettings.m` | `android_back_gesture_width_<outer\|inner>_<left\|right>` | `android_back_gesture_width`，24 |
+| hupuX | `ios/HupuX/HupuX/Navigation/EdgeBack.swift`（`WindowEdgeBack`、`EdgeBackPolicy`；根部动作在 `RootView.swift` 的 `updateEdgeBackRoot`，首页刷新在 `HomeView.refreshSelectedFeed`） | 同文件（与 PureTieba 共享块相同）；`EdgeBackScroll` 滚回顶部 | `SettingsView.swift` →「侧滑返回」卡片 | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
 
-Swift 三个 App 的共享块（`EdgeBackScreen` / `EdgeBackSide` / `EdgeBackWidths` / `EdgeWidthPreview` / `EdgeWidthSlider`）内容一致，可以直接从 PureTieba 的 `EdgeBack.swift` 末尾复制。ObjC 两个 tweak 的 `EdgeBackWidth.mm` / `BackGestureWidth.m` 也是同一份逻辑。
+Swift 四个 App（PureTieba / LiLite / DouDuo / hupuX）的共享块（`EdgeBackScreen` / `EdgeBackSide` / `EdgeBackWidths` / `EdgeWidthPreview` / `EdgeWidthSlider`）内容一致，可以直接从 PureTieba 的 `EdgeBack.swift` 末尾复制。ObjC 两个 tweak 的 `EdgeBackWidth.mm` / `BackGestureWidth.m` 也是同一份逻辑。
 
 文案：tweak 要把新字符串加进所有语言的 `Localizable.strings`（中文写中文，其余语言先放英文），NeoFreeBird 用 `check_localization.py` 检查。
 
 ## 新 App 接入清单
 
-1. 在 window 上挂一个 pan 识别器，按第 1 节的判定开始，`canBePrevented` 返回 NO，window 内其他手势要求它先失败。
+1. 在 window 上挂一个 pan 识别器，按第 1 节的判定开始，`canBePrevented` 返回 NO，window 内其他**拖动**手势要求它先失败；点击类手势不要等它，返回步骤在滑动开始时才算（第 1 节「感应带里的点击照常生效」），并在感应带里试一下按钮能不能点。
 2. 按第 2 节实现返回顺序；App 有分栏就做第 4 步的按栏规则。
 3. 箭头指示 + 到位轻震 + 首页刷新重震 + 3 秒内再滑退出 + toast。
 4. 设置：总开关、边缘（两侧 / 仅左 / 仅右）、四个宽度滑杆（带实时预览）、触发距离滑杆（默认取该 App 原有距离 × 0.75，新 App 参考 48–75pt）、恢复默认宽度和距离、震动开关、（可选）再滑一次退出开关。
@@ -117,3 +123,5 @@ Swift 三个 App 的共享块（`EdgeBackScreen` / `EdgeBackSide` / `EdgeBackWid
 - 2026-12-04：「滑动永远不会变成点击」（`SwipeTapGuard`）推广到所有 fork。
 - 2026-12-04：侧滑区域宽度改为左右、内外屏分开设置，内屏左默认宽 40%，拖动滑杆时显示半透明预览；本文档建立。
 - 2026-12-04：新增「触发距离」设置，所有 App 默认改为原来触发距离的 0.75 倍。
+- 2026-12-04：hupuX 接入（从 PureTieba 的 `EdgeBack.swift` 复制）。返回顺序加了 hupuX 自己的两步：内屏竖屏的抽屉侧栏先收起；内屏横屏分栏里左边缘直接关闭右侧详情、右边缘在详情里逐级返回。带草稿的弹出页侧滑时走它的「放弃编辑？」确认。首页刷新前先清掉列表记住的滚动位置（`scrollPosition(id:)`），否则刷新后又跳回旧帖子。
+- 2026-12-04：修复感应带里的按钮点不动（见第 1 节「感应带里的点击照常生效」），目前只在 hupuX 里改了；PureTieba / LiLite / DouDuo 用的是同一份代码，要同步。

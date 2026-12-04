@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -102,6 +102,20 @@ case $app in
     capture="$staging/Payload/SnapSwitch.app/Extensions/SnapSwitchCaptureExtension.appex/Info.plist"
     plutil -replace CFBundleIdentifier -string "$bundle.$SNAPSWITCH_SIDESTORE_TEAM.CaptureExtension" "$capture"
     echo "capture extension: $(plutil -extract CFBundleIdentifier raw "$capture")"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
+    ;;
+  hupux)
+    # Same unsigned device build as upstream's build.yml (iOS job). Its build phase runs Gradle for
+    # the Kotlin shared framework, which needs JDK 17: JAVA_HOME/PATH come from local/hupux.env.
+    derived="$dir/ios/HupuX/build/fork-release"
+    (cd ios/HupuX && xcodebuild -project HupuX.xcodeproj -scheme HupuX -configuration Release \
+      -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build) > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/HupuX.app" "$staging/Payload/HupuX.app"
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;
