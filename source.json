@@ -121,6 +121,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.5",
+          "buildVersion": "1.2.0-mav.5",
+          "date": "2026-12-04T00:40:55Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.5 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.5 (1.2.0-mav.5)，YouTube 运行时仍上报 ��\n\n**Changes**\n- iPhone Duo: stacked watch page when unfolded sideways; back swipe works while a video loads",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.5/YTKACE_1.2.0-mav.5_YouTube_21.47.6.ipa",
+          "size": 143560709,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.4",
           "buildVersion": "1.2.0-mav.4",
           "date": "2026-12-03T07:14:02Z",
@@ -155,23 +164,14 @@
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.1/YTKACE_1.2.0-mav.1_YouTube_21.47.6.ipa",
           "size": 143555215,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6",
-          "buildVersion": "1.1.9-mav.1",
-          "date": "2026-12-02T17:11:04Z",
-          "localizedDescription": "YTKACE fork 1.1.9-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.1.9-mav.1)。\n\n本机打包（GitHub macOS runner 排队超时）；deb 来自 CI run 46922884917。\n\n**Changes**\n- ci(fork): release fork IPAs for the SideStore source",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.1.9-mav.1/YTKACE_1.1.9-mav.1_YouTube_21.47.6.ipa",
-          "size": 143518494,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.4",
-      "buildVersion": "1.2.0-mav.4",
-      "versionDate": "2026-12-03T07:14:02Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.4 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.4 (1.2.0-mav.4)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Clear the back swipe when the finger it follows is gone, and log why a swipe is refused",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.4/YTKACE_1.2.0-mav.4_YouTube_21.47.6.ipa",
-      "size": 143558508
+      "version": "21.47.6.5",
+      "buildVersion": "1.2.0-mav.5",
+      "versionDate": "2026-12-04T00:40:55Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.5 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.5 (1.2.0-mav.5)，YouTube 运行时仍上报 ��\n\n**Changes**\n- iPhone Duo: stacked watch page when unfolded sideways; back swipe works while a video loads",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.5/YTKACE_1.2.0-mav.5_YouTube_21.47.6.ipa",
+      "size": 143560709
     },
     {
       "name": "NeoFreeBird X (Mav)",
@@ -305,13 +305,22 @@
       "name": "SnapSwitch",
       "bundleIdentifier": "com.kylewhirl.SnapSwitch",
       "developerName": "kylewhirl · fork by Mavskero",
-      "subtitle": "相机控制键一键运行快捷指令",
-      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻运行你设定的快捷指令。在 App 里填写快捷指令名称（可选输入文本），再到 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
+      "subtitle": "相机控制键直接打开 App / 运行快捷指令",
+      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻跳转。两种模式：URL Scheme 直接打开任意 App 链接（例如 weixin://scanqrcode 微信扫一扫），不经过快捷指令；或者像上游一样运行你设定的快捷指令。跳转时只闪一下空白页，不显示设置界面。在 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
       "tintColor": "#3B82F6",
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.0-mav.3",
+          "buildVersion": "1",
+          "date": "2026-12-04T00:43:01Z",
+          "localizedDescription": "SnapSwitch 1.0-mav.3（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- feat: URL scheme mode, open the target app without Shortcuts",
+          "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.3/SnapSwitch-1.0-mav.3-unsigned.ipa",
+          "size": 4355229,
+          "minOSVersion": "18.2"
+        },
         {
           "version": "1.0-mav.2",
           "buildVersion": "1",
@@ -331,12 +340,12 @@
           "minOSVersion": "18.2"
         }
       ],
-      "version": "1.0-mav.2",
+      "version": "1.0-mav.3",
       "buildVersion": "1",
-      "versionDate": "2026-12-04T00:27:42Z",
-      "versionDescription": "SnapSwitch 1.0-mav.2（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**",
-      "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.2/SnapSwitch-1.0-mav.2-unsigned.ipa",
-      "size": 4339230
+      "versionDate": "2026-12-04T00:43:01Z",
+      "versionDescription": "SnapSwitch 1.0-mav.3（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- feat: URL scheme mode, open the target app without Shortcuts",
+      "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.3/SnapSwitch-1.0-mav.3-unsigned.ipa",
+      "size": 4355229
     }
   ],
   "news": []
