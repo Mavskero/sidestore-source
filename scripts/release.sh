@@ -139,7 +139,7 @@ echo "built $ipa ($got_version build $got_build, $(du -h "$ipa" | cut -f1))"
 previous=$(git tag --list 'v*-mav.*' --sort=-v:refname | head -1)
 notes=$(mktemp)
 {
-  echo "$(cfg name) $version（build $got_build）"
+  echo "$(cfg name) ${version}（build ${got_build}）"
   echo
   echo "基于上游 $(cfg upstream) $(python3 -c 'import re,sys; print(re.sub(r"-mav\.\d+$","",sys.argv[1]))' "$version")。"
   echo
