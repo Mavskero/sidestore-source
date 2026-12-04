@@ -84,6 +84,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.0.6-mav.4",
+          "buildVersion": "139",
+          "date": "2026-12-04T04:22:28Z",
+          "localizedDescription": "抖音 2.0.6-mav.4（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
+          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.4/DouDuo-2.0.6-mav.4-unsigned.ipa",
+          "size": 23018350,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.0.6-mav.3",
           "buildVersion": "139",
           "date": "2026-12-04T01:45:18Z",
@@ -111,12 +120,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.6-mav.3",
+      "version": "2.0.6-mav.4",
       "buildVersion": "139",
-      "versionDate": "2026-12-04T01:45:18Z",
-      "versionDescription": "抖音 2.0.6-mav.3（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- 滑动不会在松手时变成一次点击",
-      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.3/DouDuo-2.0.6-mav.3-unsigned.ipa",
-      "size": 23019469
+      "versionDate": "2026-12-04T04:22:28Z",
+      "versionDescription": "抖音 2.0.6-mav.4（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
+      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.4/DouDuo-2.0.6-mav.4-unsigned.ipa",
+      "size": 23018350
     },
     {
       "name": "YouTube",
