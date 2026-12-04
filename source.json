@@ -249,6 +249,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.7",
+          "buildVersion": "59",
+          "date": "2026-12-04T00:57:21Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.7（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(home): PureTieba wordmark in the Home bar",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.7/TiebaPure-1.4.15-mav.7-unsigned.ipa",
+          "size": 5271583,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.6",
           "buildVersion": "59",
           "date": "2026-12-03T23:40:40Z",
@@ -283,23 +292,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.3/TiebaPure-1.4.15-mav.3-unsigned.ipa",
           "size": 9223258,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.2",
-          "buildVersion": "59",
-          "date": "2026-12-03T12:32:48Z",
-          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.2（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- fix(sideload): own bundle ID so SideStore can register it",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.2/TiebaPure-1.4.15-mav.2-unsigned.ipa",
-          "size": 9222648,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.6",
+      "version": "1.4.15-mav.7",
       "buildVersion": "59",
-      "versionDate": "2026-12-03T23:40:40Z",
-      "versionDescription": "PureTieba 1.4.15-mav.6（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(back): refresh 首页 at the root, swipe again to leave; swipes never tap",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.6/TiebaPure-1.4.15-mav.6-unsigned.ipa",
-      "size": 5256542
+      "versionDate": "2026-12-04T00:57:21Z",
+      "versionDescription": "PureTieba 1.4.15-mav.7（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(home): PureTieba wordmark in the Home bar",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.7/TiebaPure-1.4.15-mav.7-unsigned.ipa",
+      "size": 5271583
     },
     {
       "name": "SnapSwitch",
