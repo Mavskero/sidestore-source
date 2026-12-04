@@ -187,5 +187,12 @@
     "minOSVersion": "18.2",
     "updated_at": "2026-12-04T00:15:49Z",
     "version": "1.0-mav.1"
+  },
+  "RA_kwDOWGIhzc4xdMUy": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.kylewhirl.SnapSwitch",
+    "minOSVersion": "18.2",
+    "updated_at": "2026-12-04T00:27:41Z",
+    "version": "1.0-mav.2"
   }
 }

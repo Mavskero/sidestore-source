@@ -313,6 +313,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.2",
+          "buildVersion": "1",
+          "date": "2026-12-04T00:27:42Z",
+          "localizedDescription": "SnapSwitch 1.0-mav.2（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**",
+          "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.2/SnapSwitch-1.0-mav.2-unsigned.ipa",
+          "size": 4339230,
+          "minOSVersion": "18.2"
+        },
+        {
           "version": "1.0-mav.1",
           "buildVersion": "1",
           "date": "2026-12-04T00:15:50Z",
@@ -322,12 +331,12 @@
           "minOSVersion": "18.2"
         }
       ],
-      "version": "1.0-mav.1",
+      "version": "1.0-mav.2",
       "buildVersion": "1",
-      "versionDate": "2026-12-04T00:15:50Z",
-      "versionDescription": "SnapSwitch 1.0-mav.1（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- Add MIT license and preserve Feather icon attribution\n- Add SnapSwitch privacy policy for App Store release\n- Rewrite README with project overview and setup\n- Fix CI IPA build by using AppIcon in GitHub runner\n- Initial SnapSwitch app with camera control extensions and release workflow\n- Initial Commit",
-      "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.1/SnapSwitch-1.0-mav.1-unsigned.ipa",
-      "size": 4339221
+      "versionDate": "2026-12-04T00:27:42Z",
+      "versionDescription": "SnapSwitch 1.0-mav.2（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**",
+      "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.2/SnapSwitch-1.0-mav.2-unsigned.ipa",
+      "size": 4339230
     }
   ],
   "news": []
