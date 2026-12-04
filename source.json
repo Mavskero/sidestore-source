@@ -267,6 +267,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.10",
+          "buildVersion": "59",
+          "date": "2026-12-04T13:04:58Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.10（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.10/TiebaPure-1.4.15-mav.10-unsigned.ipa",
+          "size": 5285238,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.9",
           "buildVersion": "59",
           "date": "2026-12-04T04:20:24Z",
@@ -301,23 +310,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.6/TiebaPure-1.4.15-mav.6-unsigned.ipa",
           "size": 5256542,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.5",
-          "buildVersion": "59",
-          "date": "2026-12-03T14:03:08Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.5（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(brand): PureTieba name and pinned-note icon",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.5/TiebaPure-1.4.15-mav.5-unsigned.ipa",
-          "size": 5248115,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.9",
+      "version": "1.4.15-mav.10",
       "buildVersion": "59",
-      "versionDate": "2026-12-04T04:20:24Z",
-      "versionDescription": "PureTieba 1.4.15-mav.9（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.9/TiebaPure-1.4.15-mav.9-unsigned.ipa",
-      "size": 5271679
+      "versionDate": "2026-12-04T13:04:58Z",
+      "versionDescription": "PureTieba 1.4.15-mav.10（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.10/TiebaPure-1.4.15-mav.10-unsigned.ipa",
+      "size": 5285238
     },
     {
       "name": "SnapSwitch",
