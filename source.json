@@ -249,6 +249,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.8",
+          "buildVersion": "59",
+          "date": "2026-12-04T01:41:00Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.8（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: also call off SwiftUI taps in lists",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.8/TiebaPure-1.4.15-mav.8-unsigned.ipa",
+          "size": 5271634,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.7",
           "buildVersion": "59",
           "date": "2026-12-04T00:57:21Z",
@@ -283,23 +292,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.4/TiebaPure-1.4.15-mav.4-unsigned.ipa",
           "size": 9245534,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.3",
-          "buildVersion": "59",
-          "date": "2026-12-03T12:36:59Z",
-          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.3（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- fix(sideload): ASCII name for the Safari extension",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.3/TiebaPure-1.4.15-mav.3-unsigned.ipa",
-          "size": 9223258,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.7",
+      "version": "1.4.15-mav.8",
       "buildVersion": "59",
-      "versionDate": "2026-12-04T00:57:21Z",
-      "versionDescription": "PureTieba 1.4.15-mav.7（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(home): PureTieba wordmark in the Home bar",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.7/TiebaPure-1.4.15-mav.7-unsigned.ipa",
-      "size": 5271583
+      "versionDate": "2026-12-04T01:41:00Z",
+      "versionDescription": "PureTieba 1.4.15-mav.8（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: also call off SwiftUI taps in lists",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.8/TiebaPure-1.4.15-mav.8-unsigned.ipa",
+      "size": 5271634
     },
     {
       "name": "SnapSwitch",
