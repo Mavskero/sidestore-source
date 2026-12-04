@@ -84,6 +84,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.0.6-mav.3",
+          "buildVersion": "139",
+          "date": "2026-12-04T01:45:18Z",
+          "localizedDescription": "抖音 2.0.6-mav.3（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- 滑动不会在松手时变成一次点击",
+          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.3/DouDuo-2.0.6-mav.3-unsigned.ipa",
+          "size": 23019469,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.0.6-mav.2",
           "buildVersion": "139",
           "date": "2026-12-02T17:57:29Z",
@@ -102,12 +111,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.6-mav.2",
+      "version": "2.0.6-mav.3",
       "buildVersion": "139",
-      "versionDate": "2026-12-02T17:57:29Z",
-      "versionDescription": "DouDuo 的个人 fork，基于上游 [2.0.6](https://github.com/81199000/DouDuo)（build 139）。\n\n- iOS 主屏幕显示「抖音」，图标使用 [App Store 原图](https://apps.apple.com/cn/app/id1142110895)。",
-      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.2/DouDuo-2.0.6-mav.2-unsigned.ipa",
-      "size": 23006031
+      "versionDate": "2026-12-04T01:45:18Z",
+      "versionDescription": "抖音 2.0.6-mav.3（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- 滑动不会在松手时变成一次点击",
+      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.3/DouDuo-2.0.6-mav.3-unsigned.ipa",
+      "size": 23019469
     },
     {
       "name": "YouTube",
