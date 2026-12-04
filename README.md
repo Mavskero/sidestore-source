@@ -93,6 +93,11 @@ Duo 适配说明：内屏系统本来就报 regular 尺寸类，会走上游的 
 SnapSwitch：本机用最新 Xcode 构建（与上游 `release.yml` 相同的无签名 `xcodebuild`，含小组件和锁屏相机扩展），
 上游 CI 用 Xcode 16.2 编不了 Icon Composer 图标（`icon.icon`），本机 Xcode 27 可以。源里的图标
 `icons/snapswitch.png` 是用 Xcode 自带的 `ictool` 从 `icon.icon` 导出的。版本文件只有 `project.pbxproj`（三个 target 一起改）。
+**SideStore 不处理 `Extensions/` 里的扩展**：锁屏相机扩展（Locked Camera Capture，相机控制键靠它）是 ExtensionKit 扩展，
+只能放在 `Extensions/`（放进 `PlugIns/` installd 直接拒装）。SideStore 只改名、签名 `PlugIns/*.appex`，App 变成
+`com.kylewhirl.SnapSwitch.<团队ID>`，这个扩展还是 `com.kylewhirl.SnapSwitch.CaptureExtension`，安装报
+「Failed to set app extension placeholders」。所以 `release.sh` 打包时把它预先改成 `com.kylewhirl.SnapSwitch.<团队ID>.CaptureExtension`，
+团队 ID 写在不提交的 `local/snapswitch.env`（`SNAPSWITCH_SIDESTORE_TEAM`）。换 Apple ID / 团队后要改这里重新发布；别人的团队装不上这个包。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 

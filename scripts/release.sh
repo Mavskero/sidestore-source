@@ -92,6 +92,16 @@ case $app in
     staging=$(mktemp -d)
     mkdir "$staging/Payload"
     ditto "$derived/Build/Products/Release-iphoneos/SnapSwitch.app" "$staging/Payload/SnapSwitch.app"
+    # The Locked Camera Capture extension is an ExtensionKit extension, so it lives in Extensions/,
+    # not PlugIns/. SideStore only renames (and provisions) PlugIns/*.appex: it turns the app into
+    # <id>.<team> but leaves the capture extension at <id>.CaptureExtension, and installd refuses
+    # ("Failed to set app extension placeholders"). installd also refuses ExtensionKit extensions in
+    # PlugIns/. So pre-rename it to the ID SideStore will give its parent: <id>.<team>.CaptureExtension.
+    # (ldid still signs it, with the app's certificate and no entitlements.)
+    [[ -n ${SNAPSWITCH_SIDESTORE_TEAM:-} ]] || { echo "set SNAPSWITCH_SIDESTORE_TEAM in local/snapswitch.env (SideStore team ID)" >&2; exit 1; }
+    capture="$staging/Payload/SnapSwitch.app/Extensions/SnapSwitchCaptureExtension.appex/Info.plist"
+    plutil -replace CFBundleIdentifier -string "$bundle.$SNAPSWITCH_SIDESTORE_TEAM.CaptureExtension" "$capture"
+    echo "capture extension: $(plutil -extract CFBundleIdentifier raw "$capture")"
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;
