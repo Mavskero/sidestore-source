@@ -130,6 +130,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.6",
+          "buildVersion": "1.2.0-mav.6",
+          "date": "2026-12-04T02:00:44Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.6 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.6 (1.2.0-mav.6)，YouTube 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.6/YTKACE_1.2.0-mav.6_YouTube_21.47.6.ipa",
+          "size": 143562019,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.5",
           "buildVersion": "1.2.0-mav.5",
           "date": "2026-12-04T00:40:55Z",
@@ -164,23 +173,14 @@
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.2/YTKACE_1.2.0-mav.2_YouTube_21.47.6.ipa",
           "size": 143558457,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6",
-          "buildVersion": "1.2.0-mav.1",
-          "date": "2026-12-02T18:18:50Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6 (1.2.0-mav.1)。\n\n本机打包（GitHub macOS runner 排队）；deb 来自 CI run 46937397633。\n\n**Changes**\n- 修复：1.1.9-mav.1 所有视频都无法播放（构建号写进 CFBundleVersion 后被 YouTube 当成自身版本上报；现在启动时还原）\n- 侧滑返回：全场景、按安卓顺序逐层返回，箭头跟手，再滑一次退出\n- 首页 Chip 栏固定显示，左右滑切换 Chip，下拉刷新停留在当前 Chip\n- \"全部\"刷新去重：5 轮内不重复\n- 合并上游 1.2.0（Shorts 简介点踩数修复）",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.1/YTKACE_1.2.0-mav.1_YouTube_21.47.6.ipa",
-          "size": 143555215,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.5",
-      "buildVersion": "1.2.0-mav.5",
-      "versionDate": "2026-12-04T00:40:55Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.5 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.5 (1.2.0-mav.5)，YouTube 运行时仍上报 ��\n\n**Changes**\n- iPhone Duo: stacked watch page when unfolded sideways; back swipe works while a video loads",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.5/YTKACE_1.2.0-mav.5_YouTube_21.47.6.ipa",
-      "size": 143560709
+      "version": "21.47.6.6",
+      "buildVersion": "1.2.0-mav.6",
+      "versionDate": "2026-12-04T02:00:44Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.6 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.6 (1.2.0-mav.6)，YouTube 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.6/YTKACE_1.2.0-mav.6_YouTube_21.47.6.ipa",
+      "size": 143562019
     },
     {
       "name": "NeoFreeBird X (Mav)",
@@ -193,6 +193,15 @@
       "category": "social",
       "screenshots": [],
       "versions": [
+        {
+          "version": "12.46.1.7",
+          "buildVersion": "7.4.0-mav.7",
+          "date": "2026-12-04T01:57:59Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.7 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.7 (7.4.0-mav.7)，X 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.7/NeoFreeBird-sideloaded-X_7.4.0-mav.7_12.46.1.ipa",
+          "size": 296075647,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "12.46.1.6",
           "buildVersion": "7.4.0-mav.6",
@@ -228,23 +237,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.3/NeoFreeBird-sideloaded-X_7.4.0-mav.3_12.46.1.ipa",
           "size": 296063489,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1",
-          "buildVersion": "7.4.0-mav.2",
-          "date": "2026-12-02T20:06:08Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.2 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1 (7.4.0-mav.2)。\n\n**Changes**\n- 修复 SideStore 安装失败（Failed to set app extension placeholders … CrashReporterExtension）：去掉 X 的 ExtensionKit 崩溃上报扩展 `Extensions/CrashReporterExtension Production.appex`。\n- Android 式侧滑返回（同 mav.1）。\n\nGitHub 的 macOS 构建机连续排不上，这个包在本机用同一个 `repack-ipa.sh` 打出：tweak 是 mav.1 的 CI 构建（tweak 代码未变，提交 7d6e111），设置页版本号改为 mav.2。",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.2/NeoFreeBird-sideloaded-X_7.4.0-mav.2_12.46.1.ipa",
-          "size": 296061353,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.6",
-      "buildVersion": "7.4.0-mav.6",
-      "versionDate": "2026-12-03T14:27:42Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.6 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.6 (7.4.0-mav.6)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: split column, top-and-refresh on Home, then exit",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.6/NeoFreeBird-sideloaded-X_7.4.0-mav.6_12.46.1.ipa",
-      "size": 296073701
+      "version": "12.46.1.7",
+      "buildVersion": "7.4.0-mav.7",
+      "versionDate": "2026-12-04T01:57:59Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.7 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.7 (7.4.0-mav.7)，X 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.7/NeoFreeBird-sideloaded-X_7.4.0-mav.7_12.46.1.ipa",
+      "size": 296075647
     },
     {
       "name": "PureTieba",
@@ -257,6 +257,15 @@
       "category": "social",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.4.15-mav.9",
+          "buildVersion": "59",
+          "date": "2026-12-04T04:20:24Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.9（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.9/TiebaPure-1.4.15-mav.9-unsigned.ipa",
+          "size": 5271679,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.4.15-mav.8",
           "buildVersion": "59",
@@ -292,23 +301,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.5/TiebaPure-1.4.15-mav.5-unsigned.ipa",
           "size": 5248115,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.4",
-          "buildVersion": "59",
-          "date": "2026-12-03T13:59:54Z",
-          "localizedDescription": "TiebaPure (Mav) 1.4.15-mav.4（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat: Android-style edge Back; Duo inner screen is single column in portrait",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.4/TiebaPure-1.4.15-mav.4-unsigned.ipa",
-          "size": 9245534,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.8",
+      "version": "1.4.15-mav.9",
       "buildVersion": "59",
-      "versionDate": "2026-12-04T01:41:00Z",
-      "versionDescription": "PureTieba 1.4.15-mav.8（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: also call off SwiftUI taps in lists",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.8/TiebaPure-1.4.15-mav.8-unsigned.ipa",
-      "size": 5271634
+      "versionDate": "2026-12-04T04:20:24Z",
+      "versionDescription": "PureTieba 1.4.15-mav.9（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.9/TiebaPure-1.4.15-mav.9-unsigned.ipa",
+      "size": 5271679
     },
     {
       "name": "SnapSwitch",

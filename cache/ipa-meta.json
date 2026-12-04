@@ -111,6 +111,13 @@
     "updated_at": "2026-12-04T00:40:54Z",
     "version": "21.47.6.5"
   },
+  "RA_kwDOWDhLcM4xeQO0": {
+    "buildVersion": "1.2.0-mav.6",
+    "bundleIdentifier": "com.google.ios.youtube",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-04T02:00:43Z",
+    "version": "21.47.6.6"
+  },
   "RA_kwDOWEaUEM4xFUKK": {
     "buildVersion": "7.4.0-mav.1",
     "bundleIdentifier": "com.atebits.Tweetie2",
@@ -152,6 +159,13 @@
     "minOSVersion": "15.0",
     "updated_at": "2026-12-03T14:27:41Z",
     "version": "12.46.1.6"
+  },
+  "RA_kwDOWEaUEM4xeOFS": {
+    "buildVersion": "7.4.0-mav.7",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-04T01:57:58Z",
+    "version": "12.46.1.7"
   },
   "RA_kwDOWFaiMc4xTASp": {
     "buildVersion": "59",
@@ -208,6 +222,13 @@
     "minOSVersion": "16.4",
     "updated_at": "2026-12-04T01:40:59Z",
     "version": "1.4.15-mav.8"
+  },
+  "RA_kwDOWFaiMc4xf0e2": {
+    "buildVersion": "59",
+    "bundleIdentifier": "io.github.mavskero.tiebapure",
+    "minOSVersion": "16.4",
+    "updated_at": "2026-12-04T04:20:23Z",
+    "version": "1.4.15-mav.9"
   },
   "RA_kwDOWGIhzc4xdC20": {
     "buildVersion": "1",
