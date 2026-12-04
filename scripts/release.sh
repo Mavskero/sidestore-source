@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -79,6 +79,21 @@ case $app in
     TIEBAPURE_DERIVED_DATA="$dir/build/fork-release" bash scripts/package-unsigned-ipa.sh > "$out/package.log" 2>&1 \
       || { grep -E ': error:' "$out/package.log" | sort -u | head -20 >&2; tail -20 "$out/package.log" >&2; echo "build failed, log: $out/package.log" >&2; exit 1; }
     cp build/TiebaPure-unsigned.ipa "$ipa"
+    ;;
+  snapswitch)
+    # Same unsigned build as upstream's release.yml (app + widget + capture extension), but with
+    # the newest Xcode so the Icon Composer icon (icon.icon) compiles; upstream's CI on Xcode 16.2
+    # has to fall back to the empty AppIcon set.
+    derived="$dir/build/fork-release"
+    xcodebuild -project SnapSwitch.xcodeproj -scheme SnapSwitch -configuration Release \
+      -destination 'generic/platform=iOS' -sdk iphoneos -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/SnapSwitch.app" "$staging/Payload/SnapSwitch.app"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
     ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac

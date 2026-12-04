@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure 个人修改版",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch 个人修改版",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -130,6 +130,29 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#3478F6",
       "category": "social"
+    },
+    {
+      "id": "snapswitch",
+      "dir": "forks/SnapSwitch",
+      "fork": "Mavskero/SnapSwitch",
+      "upstream": "kylewhirl/SnapSwitch",
+      "releaseBranch": "main",
+      "upstreamBranch": "main",
+      "versionKind": "xcodegen",
+      "versionFiles": [
+        "SnapSwitch.xcodeproj/project.pbxproj"
+      ],
+      "build": "local",
+      "assetPattern": "^SnapSwitch-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "SnapSwitch",
+      "bundleIdentifier": "com.kylewhirl.SnapSwitch",
+      "developerName": "kylewhirl · fork by Mavskero",
+      "subtitle": "相机控制键一键运行快捷指令",
+      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻运行你设定的快捷指令。在 App 里填写快捷指令名称（可选输入文本），再到 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
+      "tintColor": "#3B82F6",
+      "category": "utilities"
     }
   ]
 }

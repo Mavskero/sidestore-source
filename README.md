@@ -1,6 +1,6 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发五个个人 fork 的修改版：
+SideStore / AltStore 软件源，分发六个个人 fork 的修改版：
 
 | App | Fork | 上游 | 构建方式 |
 | --- | --- | --- | --- |
@@ -9,6 +9,7 @@ SideStore / AltStore 软件源，分发五个个人 fork 的修改版：
 | YTKACE | [Mavskero/ytkace](https://github.com/Mavskero/ytkace) | itzzace/ytkace | fork 的 GitHub Actions（`fork-release.yml`） |
 | NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
 | PureTieba | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
+| SnapSwitch | [Mavskero/SnapSwitch](https://github.com/Mavskero/SnapSwitch) | kylewhirl/SnapSwitch | 本机 `scripts/release.sh snapswitch` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
@@ -28,7 +29,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   用 HTTP Range 只读取 IPA 里的 `Info.plist`，所以 `version` / `buildVersion` / `minOSVersion`
   与安装包完全一致（SideStore 安装时会核对，不一致会拒绝安装）。结果按 asset 缓存在 `cache/ipa-meta.json`。
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
-- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`），
+- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
   例外是 TiebaPure：fork 用自己的 `io.github.mavskero.tiebapure`，可以和上游官方包同时安装。
 - **扩展 / App 的显示名要有 ASCII 版本**：SideStore 用「App 名 + 扩展名」给扩展注册 App ID，旧版 SideStore 不转写中文，
@@ -43,7 +44,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 都必须和这个 App 之前所有发布不同。** SideStore 在新旧版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，
 只改 `CFBundleVersion` 不会提示更新（NeoFreeBird 7.4.0-mav.2 / mav.3 都是 `12.46.1`，就没有提示）。
 
-- 有自己版本号的 App（LiLite、DouDuo、TiebaPure）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
+- 有自己版本号的 App（LiLite、DouDuo、TiebaPure、SnapSwitch）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
 - 注入别人 App 的 tweak（YTKACE、NeoFreeBird）：版本号 = `<原 App 版本>.N`，构建号 = fork 版本；
   原 App 的版本号/构建号另存在 Info.plist 的自定义键里，tweak 启动时在内存里还原，App 上报给服务器的仍是原版本。
 - `generate_source.py` 发现某个 App 最新发布的版本号和旧发布重复时，会在 Actions 里报警告。
@@ -51,7 +52,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 fork 版本：`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
-  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
+  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、SnapSwitch `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
 - YTKACE 注入的是 YouTube。SideStore 在两边版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，所以 fork 序号
@@ -88,6 +89,10 @@ TiebaPure：和 DouDuo 一样本机构建，`release.sh` 调用上游的 `script
 Duo 适配说明：内屏系统本来就报 regular 尺寸类，会走上游的 iPad 双栏；fork 在内屏横屏把双栏改成按折痕分栏，
 内屏竖屏改回单栏（与普通 iPhone 相同），见 `TiebaPure/Core/UI/DuoLayout.swift`；外屏和其他设备不变。
 安卓式侧滑返回在 `TiebaPure/Core/UI/EdgeBack.swift`，行为与 LiLite / NeoFreeBird 一致（左右边缘都能返回）。
+
+SnapSwitch：本机用最新 Xcode 构建（与上游 `release.yml` 相同的无签名 `xcodebuild`，含小组件和锁屏相机扩展），
+上游 CI 用 Xcode 16.2 编不了 Icon Composer 图标（`icon.icon`），本机 Xcode 27 可以。源里的图标
+`icons/snapswitch.png` 是用 Xcode 自带的 `ictool` 从 `icon.icon` 导出的。版本文件只有 `project.pbxproj`（三个 target 一起改）。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 
