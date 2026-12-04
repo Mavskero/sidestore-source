@@ -17,6 +17,11 @@ SideStore / AltStore 软件源，分发六个个人 fork 的修改版：
 https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json
 ```
 
+## 侧滑返回标准
+
+所有 fork 的安卓式侧滑返回（返回顺序、分栏规则、左右与内外屏分开的感应宽度、实时预览、滑动不当点击）都按
+[docs/android-back-gesture.md](docs/android-back-gesture.md) 实现；新 App 接入侧滑时照文末清单做，侧滑有新优化也要同步更新这份文档。
+
 ## 工作原理
 
 ```

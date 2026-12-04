@@ -1,0 +1,119 @@
+# 安卓式侧滑返回：标准与实现参考
+
+本源里所有 fork（YTKACE、NeoFreeBird、LiLite、PureTieba、DouDuo，以及以后新加的 App）的侧滑返回都按这份标准做。
+新 App 加侧滑时照着「新 App 接入清单」逐条实现；**以后侧滑有任何新优化，都要同步写进这份文档**（并更新 Claude 的项目记忆）。
+
+主要使用设备是 iPhone Duo（外屏 + 可展开的内屏），所以每条规则都要同时考虑内外屏和内屏的分栏布局。
+
+---
+
+## 1. 手感
+
+- 从屏幕**左边缘或右边缘**向内滑都算返回。设置里可选「左右两侧 / 仅左侧 / 仅右侧」。
+- 一个箭头跟着手指；滑到「松手即返回」的位置（**触发距离**，见第 3.1 节）时轻震一下（`light`/`medium` impact），箭头变实心。往回拖到边缘就取消；快速一甩也算返回。
+  - Swift 版（PureTieba、LiLite）：滑过触发距离 `d`（窄窗格按比例缩短：`min(d, 宽度 × d / 400)`），且速度不能明显往回（> -200）；或至少 `min(24, d)` 且速度 > 500。
+  - ObjC 版（YTKACE、NeoFreeBird）：滑过触发距离 `d`；或至少 `min(24, d)` 且速度 > 900；松手时往回甩（< -300）且没超过 1.5d 则取消。箭头进度 = 距离 / d。
+  - DouDuo：滑过 `d`，或预测落点超过 `2d`。
+- 判定为侧滑：横向为主且朝内，`dx * 方向 > 1.75 * |dy|`。贴着边缘竖着滑（亮度、音量）不算。
+- 侧滑**优先于**边缘处的其他手势：滚动、分页、轮播、系统自带的左缘返回都让给它（识别器挂在 window 上，`canBePrevented(by:)` 返回 NO，并要求 window 内的其他手势等它失败）。
+- 窄的窗格（分屏、浮窗）每侧最多占宽度的 1/4。
+- 横屏时刘海一侧安全区很宽：感应带从内容开始处算起，`max(设置宽度, 安全区 + 8)`（tweak 里这样做）。
+- 震动有独立开关，默认开。
+
+## 2. 返回顺序（每滑一次只做一步）
+
+1. 收起键盘。
+2. 退出全屏；关闭图片查看器、抽屉、弹窗（走它的「取消」）。
+3. 在叠在上面的 sheet / 页面里先返回一级，没有可返回的就关闭它。拒绝关闭的（例如未发送的草稿）保持不动。
+4. 面板和分栏：
+   - 手指所在的那一栏 / 那一侧先处理。
+   - 右边缘：在面板或分栏里返回一级，到头了再关闭它。
+   - 左边缘，或从分栏自己的左边缘向右滑：直接关闭它。
+5. 返回上一页（页面跟手滑走）。
+6. 在其他标签页：回到第一个标签（首页）。
+7. 在首页根部：列表滚到顶并刷新，配一下更重的震动。
+8. 刷新后约 3 秒内再滑一次：退出 App（`UIApplication` 的 `suspend`）。期间显示 toast「再滑一次退出」。
+
+## 3. 侧滑区域宽度（2026-12-04 加入）
+
+- **四个独立宽度**：外屏左、外屏右、内屏左、内屏右。只有左缘返回的 App（目前是 DouDuo）只给左侧两项。
+- **内外屏判定**：窗口所在屏幕（`windowScene.screen.bounds`）的短边 ≥ 600pt 算内屏，否则算外屏。iPhone Duo 外屏短边 466，内屏 669；iPad 也归内屏一组；普通 iPhone 都是外屏。和 LiLite 的「自动旋转 外屏 / iPhone、内屏 / iPad」用同一条线。
+  每次触摸开始时按当前窗口重新取宽度，所以折叠 / 展开后会立刻换成对应那组。
+- **默认值**：外屏左、外屏右、内屏右 = 这个 App 原来的单一宽度；**内屏左 = 原宽度 × 1.4（四舍五入）**，给保护壳的边框留位置。
+  - 「原宽度」先读旧的单一宽度设置（用户改过就沿用改过的值），没有才用代码默认值。旧键保留，只作为新默认值的基数，旧备份也还能恢复它。
+  - 用户自己拖过的值存在新键里，不再受基数影响。
+- **设置界面**：每项一个滑杆（步长 1pt，右侧显示「NN pt」），外加一个「恢复默认宽度」按钮（清掉四个新键）。边缘设成「仅左侧 / 仅右侧」时，可以隐藏另一侧的滑杆。
+  页脚说明：内屏指 iPhone Duo 展开后的大屏（iPad 也用这一组），内屏左侧默认宽 40%。
+- **实时预览**：拖动滑杆时，在当前 key window 最上层叠一层不拦截触摸的视图：
+  - 对应一侧画一条与设置宽度相同的半透明色带（主题色 30% 不透明度），内侧边缘一条 2pt 实线；
+  - 色带旁边垂直居中一个深色胶囊标签，写「内屏左侧 39 pt」；如果滑杆调的是另一块屏，追加「· 当前在外屏 / 内屏」（色带只示意大小）；
+  - 按下滑杆就出现，松手后 0.6 秒淡出；不是拖动的改变（VoiceOver 调节、步进按钮、恢复默认）闪现约 1 秒；离开设置页立即隐藏。
+- 宽度范围：Swift 版各自沿用原范围（PureTieba / DouDuo 12–64，LiLite 8–96），tweak 版 8–72。
+
+### 3.1 触发距离（2026-12-04 加入）
+
+- 设置里一个「触发距离」滑杆（单位 pt，步长 1，不分屏、不分左右）：手指向内滑多远，松手才算返回，到位震动也在这个点。
+- **默认值 = 各 App 原来写死的距离 × 0.75**：
+
+  | App | 原来 | 默认 | 范围 |
+  | --- | --- | --- | --- |
+  | PureTieba / LiLite | 100（窄窗格 宽/4） | 75（窄窗格 宽 × 0.1875） | 30–200 |
+  | YTKACE / NeoFreeBird | 64 | 48 | 20–160 |
+  | DouDuo | 70（甩动预测 140） | 52.5（甩动预测 105） | 30–160 |
+
+- 「恢复默认宽度和距离」按钮同时恢复四个宽度和触发距离。
+- 快速一甩的最小距离取 `min(24, 触发距离)`，所以触发距离调得很小时甩动不会比拖动更难。
+
+## 4. 滑动永远不会变成点击（2026-12-04 加入）
+
+- 只要一根手指移动超过约 14pt，这次触摸就不再触发按钮、行、卡片的点击，即使是从感应带外开始的滑动也一样。滑杆、文字、网页、视频进度条和 App 自己的拖动手势保留它们的触摸。
+- 参考实现：`SwipeTapGuard`（PureTieba / LiLite / DouDuo 为 Swift，YTKACE / NeoFreeBird 为 ObjC）。
+- 模拟器上踩过的坑：
+  - UIKit 里被按住的触摸：切换滚动视图的 delayed-touches 识别器再加 view cancel 才能真正取消。
+  - ScrollView 里的 SwiftUI 按钮走 SwiftUI 的 `UIKitResponderGestureRecognizer`；只有在滚动视图里、没滚动、且没有 DragGesture 通过 `.notingSwipeTapGuard()` 报到时才重置它。
+  - SwiftUI `List` 的行是 UICollectionView cell 选中，需要 view cancel。
+  - 不要取消其他 SwiftUI 视图的触摸，也不要在 SwiftUI 拖动接管这次滑动时取消，否则分页滑动后的下一次点击会被吞掉。
+
+## 5. 其他
+
+- 关掉 App 自己和边缘冲突的手势，例如 X 的侧边抽屉滑动（包括从屏幕中间拉出的那个）；头像仍可点开抽屉。
+- 侧滑能替代的关闭按钮隐藏掉，例如分栏上的 ✕。
+- 内屏分栏布局（见第 2 节第 4 步）里，放在自定义栏里的 `NavigationStack` 会继承屏幕边缘的 trailing 安全区（84pt），要单独处理。
+
+---
+
+## 各 App 的实现位置
+
+触发距离的键：PureTieba `edgeBack.trigger`，LiLite `gesture.backTrigger`（已加进备份与设置搜索），DouDuo `douyin_edge_back_trigger`，
+YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDistance()`），NeoFreeBird `android_back_gesture_trigger`（`NFBBackGestureTriggerDistance()`）。
+
+| App | 手势 | 宽度 / 预览 | 设置界面 | 宽度键 | 基数 |
+| --- | --- | --- | --- | --- | --- |
+| PureTieba | `TiebaPure/Core/UI/EdgeBack.swift`（`WindowEdgeBack`、`EdgeBackPolicy`） | 同文件末尾：`EdgeBackScreen`、`EdgeBackWidths`、`EdgeWidthPreview`、`EdgeWidthSlider` | `Features/Settings/SettingsView.swift` | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
+| LiLite | `Sources/PiliNative/Settings/EdgeSwipePriority.swift` | 同文件末尾（同上四个类型）；`InteractionPolicy.swift` 的 `BackSwipe` | `Settings/InteractionScaleOptions.swift`（界面与手势 → 返回手势） | `gesture.backEdgeWidth.<outer\|inner>.<left\|right>` | `gesture.backEdgeWidth`，28 |
+| DouDuo | `DouDuo/DYEdgeBack.swift`（`DYEdgeBackStrip`，仅左缘）；私信页 `DYEdgeSwipeBack` 用「宽度 + 8」 | 同文件：`DYEdgeBackWidth` + 共享块 | `DYSettingsScreen.swift` →「侧滑返回」 | `douyin_edge_back_width_<outer\|inner>_left` | 22 |
+| YTKACE | `Tweak/Features/Gestures/EdgeBackGesture.mm` | `Tweak/Features/Gestures/EdgeBackWidth.mm` | `Tweak/Settings/YTKACESettingsPages.mm` → 手势 →「返回手势」 | `YTKACE.Preference.Gestures.EdgeBackWidth.<Outer\|Inner>.<Left\|Right>` | `…EdgeBackWidth`，24 |
+| NeoFreeBird | `src/Hooks/BackGesture/BackGesture.m` | `src/Hooks/BackGesture/BackGestureWidth.{h,m}` | `src/Settings/Pages/GeneralSettingsViewController.m`（`ModernSettingsSliderCell`），注册表在 `src/Core/BHTSettings.m` | `android_back_gesture_width_<outer\|inner>_<left\|right>` | `android_back_gesture_width`，24 |
+
+Swift 三个 App 的共享块（`EdgeBackScreen` / `EdgeBackSide` / `EdgeBackWidths` / `EdgeWidthPreview` / `EdgeWidthSlider`）内容一致，可以直接从 PureTieba 的 `EdgeBack.swift` 末尾复制。ObjC 两个 tweak 的 `EdgeBackWidth.mm` / `BackGestureWidth.m` 也是同一份逻辑。
+
+文案：tweak 要把新字符串加进所有语言的 `Localizable.strings`（中文写中文，其余语言先放英文），NeoFreeBird 用 `check_localization.py` 检查。
+
+## 新 App 接入清单
+
+1. 在 window 上挂一个 pan 识别器，按第 1 节的判定开始，`canBePrevented` 返回 NO，window 内其他手势要求它先失败。
+2. 按第 2 节实现返回顺序；App 有分栏就做第 4 步的按栏规则。
+3. 箭头指示 + 到位轻震 + 首页刷新重震 + 3 秒内再滑退出 + toast。
+4. 设置：总开关、边缘（两侧 / 仅左 / 仅右）、四个宽度滑杆（带实时预览）、触发距离滑杆（默认取该 App 原有距离 × 0.75，新 App 参考 48–75pt）、恢复默认宽度和距离、震动开关、（可选）再滑一次退出开关。
+5. 宽度按第 3 节：内外屏判定、旧宽度作基数、内屏左 × 1.4。
+6. 加 `SwipeTapGuard`（第 4 节）。
+7. 关掉 App 自己和边缘冲突的手势，隐藏多余的关闭按钮。
+8. 在 iPhone Duo 模拟器的内屏和外屏都试一遍（模拟器有两块显示屏，`simctl io screenshot` 要加 `--display=`）。
+9. 把这个 App 加进上面的「各 App 的实现位置」表。
+
+## 变更记录
+
+- 2026-12-03：统一四个 fork 的返回顺序、分栏规则、首页刷新与再滑退出、震动开关。
+- 2026-12-04：「滑动永远不会变成点击」（`SwipeTapGuard`）推广到所有 fork。
+- 2026-12-04：侧滑区域宽度改为左右、内外屏分开设置，内屏左默认宽 40%，拖动滑杆时显示半透明预览；本文档建立。
+- 2026-12-04：新增「触发距离」设置，所有 App 默认改为原来触发距离的 0.75 倍。
