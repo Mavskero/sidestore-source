@@ -97,6 +97,13 @@
     "updated_at": "2026-12-04T16:59:35Z",
     "version": "1.8.19-mav.3"
   },
+  "RA_kwDOWDCSPs4x41XR": {
+    "buildVersion": "139",
+    "bundleIdentifier": "me.rrmm.douduo",
+    "minOSVersion": "26.0",
+    "updated_at": "2026-12-05T14:26:41Z",
+    "version": "2.0.6-mav.6"
+  },
   "RA_kwDOWDCSPs4xDjZP": {
     "buildVersion": "139",
     "bundleIdentifier": "me.rrmm.douduo",
