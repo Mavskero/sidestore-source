@@ -33,6 +33,10 @@
    - 手指所在的那一栏 / 那一侧先处理。
    - 右边缘：在面板或分栏里返回一级，到头了再关闭它。
    - 左边缘，或从分栏自己的左边缘向右滑：直接关闭它。
+   - **只有左缘返回的 App（DouDuo）也要让评论等面板两侧都能关**：面板开着时，左缘右滑、右缘左滑都关闭面板；
+     页面自己的左缘返回感应带压在面板上面时，开着面板就先关面板，再滑一次才返回上一页。
+     面板里头像、按钮贴着边，所以用同时识别（`simultaneousGesture`）判「按下点在感应带里 + 往里滑过触发距离」，
+     不盖透明带；只有面板旁边露出可横滑的视频分页时，才在左缘加一条独占带防止同时翻页。半折常驻的评论不关。
 5. 返回上一页（页面跟手滑走）。
 6. 在其他标签页：回到第一个标签（首页）。
 7. 在首页根部：列表滚到顶并刷新，配一下更重的震动。
@@ -96,7 +100,7 @@ YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDist
 | --- | --- | --- | --- | --- | --- |
 | PureTieba | `TiebaPure/Core/UI/EdgeBack.swift`（`WindowEdgeBack`、`EdgeBackPolicy`） | 同文件末尾：`EdgeBackScreen`、`EdgeBackWidths`、`EdgeWidthPreview`、`EdgeWidthSlider` | `Features/Settings/SettingsView.swift` | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
 | LiLite | `Sources/PiliNative/Settings/EdgeSwipePriority.swift` | 同文件末尾（同上四个类型）；`InteractionPolicy.swift` 的 `BackSwipe` | `Settings/InteractionScaleOptions.swift`（界面与手势 → 返回手势） | `gesture.backEdgeWidth.<outer\|inner>.<left\|right>` | `gesture.backEdgeWidth`，28 |
-| DouDuo | `DouDuo/DYEdgeBack.swift`（`DYEdgeBackStrip`，仅左缘）；私信页 `DYEdgeSwipeBack` 用「宽度 + 8」 | 同文件：`DYEdgeBackWidth` + 共享块 | `DYSettingsScreen.swift` →「侧滑返回」 | `douyin_edge_back_width_<outer\|inner>_left` | 22 |
+| DouDuo | `DouDuo/DYEdgeBack.swift`（`DYEdgeBackStrip`，仅左缘）；私信页 `DYEdgeSwipeBack` 用「宽度 + 8」；评论 / 分享 / 更多面板两侧关闭用同文件的 `DYEdgeSwipeClose`（`.dyEdgeSwipeClose`，宽度 + 8，右侧用基数） | 同文件：`DYEdgeBackWidth` + 共享块 | `DYSettingsScreen.swift` →「侧滑返回」 | `douyin_edge_back_width_<outer\|inner>_left` | 22 |
 | YTKACE | `Tweak/Features/Gestures/EdgeBackGesture.mm` | `Tweak/Features/Gestures/EdgeBackWidth.mm` | `Tweak/Settings/YTKACESettingsPages.mm` → 手势 →「返回手势」 | `YTKACE.Preference.Gestures.EdgeBackWidth.<Outer\|Inner>.<Left\|Right>` | `…EdgeBackWidth`，24 |
 | NeoFreeBird | `src/Hooks/BackGesture/BackGesture.m` | `src/Hooks/BackGesture/BackGestureWidth.{h,m}` | `src/Settings/Pages/GeneralSettingsViewController.m`（`ModernSettingsSliderCell`），注册表在 `src/Core/BHTSettings.m` | `android_back_gesture_width_<outer\|inner>_<left\|right>` | `android_back_gesture_width`，24 |
 | hupuX | `ios/HupuX/HupuX/Navigation/EdgeBack.swift`（`WindowEdgeBack`、`EdgeBackPolicy`；根部动作在 `RootView.swift` 的 `updateEdgeBackRoot`，首页刷新在 `HomeView.refreshSelectedFeed`） | 同文件（与 PureTieba 共享块相同）；`EdgeBackScroll` 滚回顶部 | `SettingsView.swift` →「侧滑返回」卡片 | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
@@ -126,3 +130,4 @@ Swift 四个 App（PureTieba / LiLite / DouDuo / hupuX）的共享块（`EdgeBac
 - 2026-12-04：hupuX 接入（从 PureTieba 的 `EdgeBack.swift` 复制）。返回顺序加了 hupuX 自己的两步：内屏竖屏的抽屉侧栏先收起；内屏横屏分栏里左边缘直接关闭右侧详情、右边缘在详情里逐级返回。带草稿的弹出页侧滑时走它的「放弃编辑？」确认。首页刷新前先清掉列表记住的滚动位置（`scrollPosition(id:)`），否则刷新后又跳回旧帖子。
 - 2026-12-04：修复感应带里的按钮点不动（见第 1 节「感应带里的点击照常生效」），目前只在 hupuX 里改了；PureTieba / LiLite / DouDuo 用的是同一份代码，要同步。
 - 2026-12-05：hupuX 内屏横屏分栏改为按需展开（未点开帖子时列表/专区占满主栏，不分屏）；打开帖子后保留历史栈，左边缘直接关闭右侧阅读区，右边缘返回上一篇打开的帖子，没有上一篇时关闭阅读区（不会误退回左侧主栏的上一级专区）。
+- 2026-12-05：DouDuo 评论面板左右两侧侧滑都能关闭（底部面板、横屏视频上移后的评论、内屏右侧评论栏、列表播放器；分享 / 更多面板同样），列表播放器的左缘返回在评论开着时先关评论。见第 2 节第 4 步。
