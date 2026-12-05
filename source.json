@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.5",
+          "buildVersion": "32",
+          "date": "2026-12-05T18:37:59Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.5（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Keep place across folds, video back, outer-screen header, split animation, exit rule",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.5/hupuX-1.8.19-mav.5-unsigned.ipa",
+          "size": 6979312,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.4",
           "buildVersion": "32",
           "date": "2026-12-05T14:05:58Z",
@@ -422,12 +431,12 @@
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.4",
+      "version": "1.8.19-mav.5",
       "buildVersion": "32",
-      "versionDate": "2026-12-05T14:05:58Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.4（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- feat(ios): 原版移动 App 首页改版、分栏防文字抖动、发现侧栏仅显 Logo 与全局字体调节",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.4/hupuX-1.8.19-mav.4-unsigned.ipa",
-      "size": 6907132
+      "versionDate": "2026-12-05T18:37:59Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.5（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Keep place across folds, video back, outer-screen header, split animation, exit rule",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.5/hupuX-1.8.19-mav.5-unsigned.ipa",
+      "size": 6979312
     },
     {
       "name": "方寸 Fangcun",
