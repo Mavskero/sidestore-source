@@ -68,6 +68,10 @@ def read_version(text: str, kind: str) -> str:
 
 
 def upstream_base(app: dict, fetch: bool = True) -> str:
+    if not app.get("upstream") or not app.get("upstreamBranch"):
+        if app.get("baseVersion"):
+            return str(app["baseVersion"])
+        return re.sub(r"-[A-Za-z0-9_]+\.\d+$", "", current_version(app))
     branch = app["upstreamBranch"]
     if fetch:
         subprocess.run(["git", "-C", str(ROOT / app["dir"]), "fetch", "-q", "upstream", branch], check=True)

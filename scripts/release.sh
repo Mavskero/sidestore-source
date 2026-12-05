@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -119,6 +119,67 @@ case $app in
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;
+  fangcun)
+    # Unsigned arm64 Release build with all simple-edit fonts. Source lives in private harmony-kwgt;
+    # Releases are published to public Mavskero/fangcun-ios so SideStore and Actions can fetch them.
+    real_dir=$(pwd -P)
+    derived="$real_dir/ios/build/fork-release"
+    (cd "$real_dir/ios" && xcodebuild -project Fangcun.xcodeproj -scheme Fangcun -configuration Release \
+      -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
+      ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= \
+      FANGCUN_EDIT_FONTS=all build) > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/Fangcun.app" "$staging/Payload/Fangcun.app"
+    # Ad-hoc embed the App Group entitlement in both the extension and host app so SideStore's
+    # AltSign/ldid discovers com.apple.security.application-groups and provisions a shared group.
+    codesign --force --sign - --entitlements "$real_dir/ios/Config/Group.entitlements" \
+      "$staging/Payload/Fangcun.app/PlugIns/FangcunWidgets.appex"
+    codesign --force --sign - --entitlements "$real_dir/ios/Config/Group.entitlements" \
+      "$staging/Payload/Fangcun.app"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
+    ;;
+  kazumi)
+    # Same unsigned iOS archive build as upstream's release.yaml (XcodeGen + SPM MPVKit/Fuzi).
+    # Optional DanDanPlay credentials (DANDAN_APP_ID / DANDAN_APP_SECRET / DANDAN_API_URL) can
+    # live in uncommitted local/kazumi.env.
+    command -v xcodegen >/dev/null 2>&1 || { echo "xcodegen required: brew install xcodegen" >&2; exit 1; }
+    xcodegen generate --spec ios/project.yml --project ios > "$out/xcodegen.log" 2>&1
+    archive="$dir/build/Kazumi.xcarchive"
+    derived="$dir/build/fork-release"
+    spm="$dir/ios/SourcePackages"
+    rm -rf "$archive"
+    build_args=(
+      -project ios/Runner.xcodeproj -scheme Runner -configuration Release
+      -destination 'generic/platform=iOS'
+      -derivedDataPath "$derived"
+      -archivePath "$archive"
+      -clonedSourcePackagesDirPath "$spm"
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM=
+      "DANDAN_APP_ID=${DANDAN_APP_ID:-}"
+      "DANDAN_APP_SECRET=${DANDAN_APP_SECRET:-}"
+    )
+    [[ -n ${DANDAN_API_URL:-} ]] && build_args+=("DANDAN_API_URL=${DANDAN_API_URL}")
+    rc=0
+    xcodebuild archive "${build_args[@]}" > "$out/xcodebuild.log" 2>&1 || rc=$?
+    git checkout -- ios/Runner/Info.plist >/dev/null 2>&1 || true
+    if [[ $rc -ne 0 ]]; then
+      grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2
+      tail -20 "$out/xcodebuild.log" >&2
+      echo "build failed, log: $out/xcodebuild.log" >&2
+      exit 1
+    fi
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$archive/Products/Applications/Runner.app" "$staging/Payload/Runner.app"
+    find "$staging/Payload/Runner.app" -type d -name "*.framework" -exec codesign --force --sign - {} \;
+    find "$staging/Payload/Runner.app" -type f -name "*.dylib" -exec codesign --force --sign - {} \;
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
+    ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac
 
@@ -136,18 +197,30 @@ PY
 echo "built $ipa ($got_version build $got_build, $(du -h "$ipa" | cut -f1))"
 [[ $publish == 1 ]] || exit 0
 
+upstream=$(cfg upstream)
+source_git_repo=$(cfg sourceRepo)
 previous=$(git tag --list 'v*-mav.*' --sort=-v:refname | head -1)
 notes=$(mktemp)
 {
   echo "$(cfg name) ${version}（build ${got_build}）"
   echo
-  echo "基于上游 $(cfg upstream) $(python3 -c 'import re,sys; print(re.sub(r"-mav\.\d+$","",sys.argv[1]))' "$version")。"
+  if [[ -n $upstream ]]; then
+    echo "基于上游 ${upstream} $(python3 -c 'import re,sys; print(re.sub(r"-mav\.\d+$","",sys.argv[1]))' "$version")。"
+  else
+    echo "iOS 个人构建（未签名 IPA，供 SideStore 签名安装）。"
+  fi
   echo
   echo "**Changes**"
   git log --no-merges --pretty='- %s' "${previous:+$previous..}HEAD" | grep -v 'chore(version)' | head -40 || true
 } > "$notes"
-gh release create "$tag" "$ipa" -R "$fork" --target "$(git rev-parse HEAD)" --title "$(cfg name) $version" --notes-file "$notes"
-git fetch -q origin --tags
+if [[ -n $source_git_repo && $source_git_repo != "$fork" ]]; then
+  gh release create "$tag" "$ipa" -R "$fork" --title "$(cfg name) $version" --notes-file "$notes"
+  git tag -f "$tag" HEAD
+  git push -q origin "refs/tags/$tag" || true
+else
+  gh release create "$tag" "$ipa" -R "$fork" --target "$(git rev-parse HEAD)" --title "$(cfg name) $version" --notes-file "$notes"
+  git fetch -q origin --tags
+fi
 rm -f "$notes"
 gh workflow run update-source.yml -R "$source_repo" >/dev/null 2>&1 \
   && echo "triggered $source_repo update-source" \

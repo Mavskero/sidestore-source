@@ -1,8 +1,8 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发七个个人 fork 的修改版：
+SideStore / AltStore 软件源，分发九个个人构建 / fork 修改版：
 
-| App | Fork | 上游 | 构建方式 |
+| App | Fork / 发布仓库 | 上游 | 构建方式 |
 | --- | --- | --- | --- |
 | 轻哩 LiLite | [Mavskero/LiLite](https://github.com/Mavskero/LiLite) | liuliuya2333/LiLite | 本机 `scripts/release.sh lilite` |
 | DouDuo | [Mavskero/DouDuo](https://github.com/Mavskero/DouDuo) | 81199000/DouDuo | 本机 `scripts/release.sh douduo` |
@@ -11,6 +11,8 @@ SideStore / AltStore 软件源，分发七个个人 fork 的修改版：
 | PureTieba | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
 | SnapSwitch | [Mavskero/SnapSwitch](https://github.com/Mavskero/SnapSwitch) | kylewhirl/SnapSwitch | 本机 `scripts/release.sh snapswitch` |
 | hupuX | [Mavskero/hupuX](https://github.com/Mavskero/hupuX) | bidabrain/hupuX | 本机 `scripts/release.sh hupux` |
+| 方寸 Fangcun | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios) | 自研（源码私有：`Mavskero/harmony-kwgt`） | 本机 `scripts/release.sh fangcun` |
+| Kazumi | [Mavskero/Kazumi-Swift](https://github.com/Mavskero/Kazumi-Swift) | LinkPass888/Kazumi-Swift | 本机 `scripts/release.sh kazumi` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
@@ -35,7 +37,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
   用 HTTP Range 只读取 IPA 里的 `Info.plist`，所以 `version` / `buildVersion` / `minOSVersion`
   与安装包完全一致（SideStore 安装时会核对，不一致会拒绝安装）。结果按 asset 缓存在 `cache/ipa-meta.json`。
 - 格式是 AltStore 2.0 源格式（`versions[]`），同时保留旧字段（`version`、`downloadURL`…）兼容旧客户端。
-- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`、`com.hupux.HupuX`），
+- bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`、`com.hupux.HupuX`、`com.linkpass.kazumi`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
   例外是 TiebaPure：fork 用自己的 `io.github.mavskero.tiebapure`，可以和上游官方包同时安装。
 - **扩展 / App 的显示名要有 ASCII 版本**：SideStore 用「App 名 + 扩展名」给扩展注册 App ID，旧版 SideStore 不转写中文，
@@ -50,7 +52,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 都必须和这个 App 之前所有发布不同。** SideStore 在新旧版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，
 只改 `CFBundleVersion` 不会提示更新（NeoFreeBird 7.4.0-mav.2 / mav.3 都是 `12.46.1`，就没有提示）。
 
-- 有自己版本号的 App（LiLite、DouDuo、TiebaPure、SnapSwitch、hupuX）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
+- 有自己版本号的 App（LiLite、DouDuo、TiebaPure、SnapSwitch、hupuX、Kazumi）：版本号直接是 fork 版本 `<上游版本>-mav.N`，`release.sh` 会校验 IPA 里的版本号。
 - 注入别人 App 的 tweak（YTKACE、NeoFreeBird）：版本号 = `<原 App 版本>.N`，构建号 = fork 版本；
   原 App 的版本号/构建号另存在 Info.plist 的自定义键里，tweak 启动时在内存里还原，App 上报给服务器的仍是原版本。
 - `generate_source.py` 发现某个 App 最新发布的版本号和旧发布重复时，会在 Actions 里报警告。
@@ -58,7 +60,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 fork 版本：`<上游主分支版本号>-mav.<N>`，例如 `2.0.6-mav.1`。
 
 - 上游版本从 `upstream/<upstreamBranch>` 的版本文件读取（LiLite `Resources/Info.plist`、
-  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、SnapSwitch / hupuX `project.pbxproj`、YTKACE / NeoFreeBird `control`）。
+  DouDuo / TiebaPure `project.yml` + `project.pbxproj`、SnapSwitch / hupuX `project.pbxproj`、Kazumi `ios/project.yml`、YTKACE / NeoFreeBird `control`）。
 - 同一上游版本上每次发布 N+1；合并了上游新版本后自动从 `.1` 重新开始。
 - 当前版本还没发布时，再次 bump 不会跳号（`--force` 强制）。
 - YTKACE 注入的是 YouTube。SideStore 在两边版本号都是标准 `x.y.z` 时只比较版本号、忽略构建号，所以 fork 序号
@@ -112,6 +114,21 @@ fork 的本地仓库在 Codex 的工作目录（`~/Documents/Codex/2026-11-30/os
 远端 `origin` = Mavskero/hupuX，`upstream` = bidabrain/hupuX。版本文件只有 `ios/HupuX/HupuX.xcodeproj/project.pbxproj`
 （上游的 `MARKETING_VERSION` 与安卓版本号同步）。App 内「检查更新」看的是上游 Release：`1.8.19-mav.N` 比 `1.8.19` 新，
 上游出 1.8.20 时才会提示。
+
+方寸 Fangcun：自研项目 `harmony-kwgt` 的 iOS 移植版（`ios/Fangcun.xcodeproj`），本地仓库位于
+`/Volumes/NVMeSSD/Projects/harmony-kwgt`（`forks/Fangcun` 是指向它的软链接），分支 `komponent-atomic-layers`。
+源码保持私有在 `Mavskero/harmony-kwgt`，仅将编译好的未签名全量字体 Release IPA 发布到公开仓库
+`Mavskero/fangcun-ios` 供 SideStore 和 Actions 读取。版本文件为 `ios/Config/App.plist` 与
+`ios/Config/Widgets.plist`（同步更新 `CFBundleShortVersionString`）；显示名在 Info.plist 保持 ASCII，
+中文「方寸」放在 `zh-Hans.lproj/InfoPlist.strings`。设置 → 调试工具 内置「免会员调试」开关，
+设置 → 透明背景 内置主屏空白页壁纸截图裁剪（支持浅/深双壁纸、标准/大图标布局与偏移微调，兼顾默认全彩主屏与系统透明外观）；
+App 与 WidgetKit 扩展共享动态解析的 App Group 容器（打包时 ad-hoc 写入 `com.apple.security.application-groups`，
+兼容 SideStore 重签后的团队后缀）。
+
+Kazumi：上游是原生 SwiftUI 版 [LinkPass888/Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift)（iOS 26+ 液态玻璃、内置 MPVKit + Anime4K，已含 iPhone Duo 内外屏与分栏适配）。
+本地仓库在 `forks/Kazumi`（远端 `origin` = `Mavskero/Kazumi-Swift`，`upstream` = `LinkPass888/Kazumi-Swift`），工程由 `xcodegen` 从 `ios/project.yml` 生成（`Runner.xcodeproj` 不入库，版本文件只有 `ios/project.yml`）。
+`release.sh kazumi` 按上游 `release.yaml` 用本机最新 Xcode（Xcode 27）无签名 `archive` 并对嵌入的 framework / dylib 做 ad-hoc 签名，构建后恢复 `xcodegen` 改写的 `ios/Runner/Info.plist` 保持工作区干净。
+弹弹play 弹幕凭据默认留空（支持在 App 设置页填自定义接口/请求头），如需打进包里可在不提交的 `local/kazumi.env` 里配置 `DANDAN_APP_ID` / `DANDAN_APP_SECRET`（可选 `DANDAN_API_URL`）。
 
 `scripts/release.sh <app> --no-publish` 只构建并校验，不上传。
 

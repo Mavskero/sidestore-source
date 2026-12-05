@@ -348,5 +348,19 @@
     "minOSVersion": "18.2",
     "updated_at": "2026-12-04T00:43:00Z",
     "version": "1.0-mav.3"
+  },
+  "RA_kwDOWIAOI84x5OWv": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.yukarii.widgetstudio",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-05T15:00:06Z",
+    "version": "1.0-mav.1"
+  },
+  "RA_kwDOWIAOI84x5WXl": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.yukarii.widgetstudio",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-05T15:10:19Z",
+    "version": "1.0-mav.2"
   }
 }

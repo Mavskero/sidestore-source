@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX 个人修改版",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi 个人构建",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -176,6 +176,53 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/hupux.png",
       "tintColor": "#EA0E20",
       "category": "social"
+    },
+    {
+      "id": "fangcun",
+      "dir": "forks/Fangcun",
+      "fork": "Mavskero/fangcun-ios",
+      "sourceRepo": "Mavskero/harmony-kwgt",
+      "releaseBranch": "komponent-atomic-layers",
+      "baseVersion": "1.0",
+      "versionKind": "info-plist",
+      "versionFiles": [
+        "ios/Config/App.plist",
+        "ios/Config/Widgets.plist"
+      ],
+      "build": "local",
+      "assetPattern": "^Fangcun-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "方寸 Fangcun",
+      "bundleIdentifier": "com.yukarii.widgetstudio",
+      "developerName": "Yukarii · Mavskero",
+      "subtitle": "原生桌面小组件创作工坊（含免会员调试与透明壁纸背景）",
+      "localizedDescription": "方寸（纸间工坊）iOS 移植版：531 款桌面组件模板、简易编辑与 PRO 图层编辑器、原生 WidgetKit 小/中/大号桌面小组件与全量随包编辑字体。内置「设置 → 调试工具 → 免会员调试」开关（一键解锁永久会员 / PRO 会员并同步桌面组件），新增「设置 → 透明背景」主屏壁纸截图裁剪（支持浅/深双壁纸、标准与大图标布局、6 格网格预览与 X/Y 微调，在默认全彩主屏实现无缝真透明，同时兼容 iOS 系统透明外观原生液态玻璃），并自动适配 SideStore 重签后的 App Group 共享容器。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
+      "tintColor": "#CEDA9A",
+      "category": "utilities"
+    },
+    {
+      "id": "kazumi",
+      "dir": "forks/Kazumi",
+      "fork": "Mavskero/Kazumi-Swift",
+      "upstream": "LinkPass888/Kazumi-Swift",
+      "releaseBranch": "main",
+      "upstreamBranch": "main",
+      "versionKind": "xcodegen",
+      "versionFiles": [
+        "ios/project.yml"
+      ],
+      "build": "local",
+      "assetPattern": "^Kazumi-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "Kazumi (Mav)",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888 · fork by Mavskero",
+      "subtitle": "原生 SwiftUI 番剧采集与弹幕客户端 · 个人构建",
+      "localizedDescription": "Kazumi Swift 版（LinkPass888/Kazumi-Swift）的个人 fork：原生 SwiftUI + iOS 26 液态玻璃界面，内置 mpv 播放内核、Anime4K 实时超分、弹弹play 弹幕、规则采集、追番同步、离线下载与 iPhone Duo 内外屏适配。基于上游主分支，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/Kazumi-Swift/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "tintColor": "#4CAF50",
+      "category": "entertainment"
     }
   ]
 }
