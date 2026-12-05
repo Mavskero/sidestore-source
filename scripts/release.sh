@@ -74,8 +74,10 @@ case $app in
     ;;
   tiebapure)
     # Upstream's own packaging script (Release archive, signature stripped). Its xcodegen
-    # consistency gate needs xcodegen; without it, skip the gate like upstream allows.
-    command -v xcodegen >/dev/null 2>&1 || export TIEBAPURE_SKIP_XCODEGEN_CHECK=1
+    # consistency gate is skipped: the fork registers its new files in the pbxproj by hand, so
+    # the project never matches a fresh `xcodegen generate` (and the first `diff` on PATH here
+    # can be one without -u).
+    export TIEBAPURE_SKIP_XCODEGEN_CHECK=1
     TIEBAPURE_DERIVED_DATA="$dir/build/fork-release" bash scripts/package-unsigned-ipa.sh > "$out/package.log" 2>&1 \
       || { grep -E ': error:' "$out/package.log" | sort -u | head -20 >&2; tail -20 "$out/package.log" >&2; echo "build failed, log: $out/package.log" >&2; exit 1; }
     cp build/TiebaPure-unsigned.ipa "$ipa"
