@@ -276,6 +276,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.11",
+          "buildVersion": "59",
+          "date": "2026-12-05T13:34:23Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.11（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Fix crowded lines in replies that contain an emoticon",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.11/TiebaPure-1.4.15-mav.11-unsigned.ipa",
+          "size": 5284596,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.10",
           "buildVersion": "59",
           "date": "2026-12-04T13:04:58Z",
@@ -310,23 +319,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.7/TiebaPure-1.4.15-mav.7-unsigned.ipa",
           "size": 5271583,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.6",
-          "buildVersion": "59",
-          "date": "2026-12-03T23:40:40Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.6（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(back): refresh 首页 at the root, swipe again to leave; swipes never tap",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.6/TiebaPure-1.4.15-mav.6-unsigned.ipa",
-          "size": 5256542,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.10",
+      "version": "1.4.15-mav.11",
       "buildVersion": "59",
-      "versionDate": "2026-12-04T13:04:58Z",
-      "versionDescription": "PureTieba 1.4.15-mav.10（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.10/TiebaPure-1.4.15-mav.10-unsigned.ipa",
-      "size": 5285238
+      "versionDate": "2026-12-05T13:34:23Z",
+      "versionDescription": "PureTieba 1.4.15-mav.11（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Fix crowded lines in replies that contain an emoticon",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.11/TiebaPure-1.4.15-mav.11-unsigned.ipa",
+      "size": 5284596
     },
     {
       "name": "SnapSwitch",
