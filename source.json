@@ -148,6 +148,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.8",
+          "buildVersion": "1.2.0-mav.8",
+          "date": "2026-12-05T18:46:03Z",
+          "localizedDescription": "YTKACE fork 1.2.0-mav.8 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.8 (1.2.0-mav.8)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.8/YTKACE_1.2.0-mav.8_YouTube_21.47.6.ipa",
+          "size": 143571365,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.7",
           "buildVersion": "1.2.0-mav.7",
           "date": "2026-12-04T13:31:42Z",
@@ -182,23 +191,14 @@
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.4/YTKACE_1.2.0-mav.4_YouTube_21.47.6.ipa",
           "size": 143558508,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.3",
-          "buildVersion": "1.2.0-mav.3",
-          "date": "2026-12-02T19:13:48Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.3 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.3 (1.2.0-mav.3)，YouTube 运行时仍上报 21.47.6。\n\n本机打包；deb 来自 CI run 46948179523。\n\n**Changes**\n- 修复：SideStore 检测不到 fork 更新。SideStore 在版本号都是 x.y.z 时只比较版本号、不看构建号；现在版本号带上 fork 序号（21.47.6.N），之后每次发布都会提示更新\n- 包含 1.2.0-mav.2 的侧滑返回修复（全屏/转屏后失效、第二下侧滑不退出）",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.3/YTKACE_1.2.0-mav.3_YouTube_21.47.6.ipa",
-          "size": 143558258,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.7",
-      "buildVersion": "1.2.0-mav.7",
-      "versionDate": "2026-12-04T13:31:42Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.7 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.7 (1.2.0-mav.7)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.7/YTKACE_1.2.0-mav.7_YouTube_21.47.6.ipa",
-      "size": 143570236
+      "version": "21.47.6.8",
+      "buildVersion": "1.2.0-mav.8",
+      "versionDate": "2026-12-05T18:46:03Z",
+      "versionDescription": "YTKACE fork 1.2.0-mav.8 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.8 (1.2.0-mav.8)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.8/YTKACE_1.2.0-mav.8_YouTube_21.47.6.ipa",
+      "size": 143571365
     },
     {
       "name": "NeoFreeBird X (Mav)",
@@ -211,6 +211,15 @@
       "category": "social",
       "screenshots": [],
       "versions": [
+        {
+          "version": "12.46.1.9",
+          "buildVersion": "7.4.0-mav.9",
+          "date": "2026-12-05T18:45:09Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.9 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.9 (7.4.0-mav.9)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: \"swipe again to leave\" only on the very next touch",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.9/NeoFreeBird-sideloaded-X_7.4.0-mav.9_12.46.1.ipa",
+          "size": 296090001,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "12.46.1.8",
           "buildVersion": "7.4.0-mav.8",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
           "size": 296067376,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.4",
-          "buildVersion": "7.4.0-mav.4",
-          "date": "2026-12-03T00:53:12Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.4 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.4 (7.4.0-mav.4)，X 运行时仍上报 ��\n\n**Changes**\n- Make SideStore offer every fork release as an update",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.4/NeoFreeBird-sideloaded-X_7.4.0-mav.4_12.46.1.ipa",
-          "size": 296063796,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.8",
-      "buildVersion": "7.4.0-mav.8",
-      "versionDate": "2026-12-04T13:34:06Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.8 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.8 (7.4.0-mav.8)，X 运行时仍上报 ��\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.8/NeoFreeBird-sideloaded-X_7.4.0-mav.8_12.46.1.ipa",
-      "size": 296088269
+      "version": "12.46.1.9",
+      "buildVersion": "7.4.0-mav.9",
+      "versionDate": "2026-12-05T18:45:09Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.9 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.9 (7.4.0-mav.9)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: \"swipe again to leave\" only on the very next touch",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.9/NeoFreeBird-sideloaded-X_7.4.0-mav.9_12.46.1.ipa",
+      "size": 296090001
     },
     {
       "name": "PureTieba",

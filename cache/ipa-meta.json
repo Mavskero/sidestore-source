@@ -146,6 +146,13 @@
     "updated_at": "2026-12-04T13:07:07Z",
     "version": "2.0.6-mav.5"
   },
+  "RA_kwDOWDhLcM4x8APl": {
+    "buildVersion": "1.2.0-mav.8",
+    "bundleIdentifier": "com.google.ios.youtube",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-05T18:46:02Z",
+    "version": "21.47.6.8"
+  },
   "RA_kwDOWDhLcM4xEeIf": {
     "buildVersion": "1.1.9-mav.1",
     "bundleIdentifier": "com.google.ios.youtube",
@@ -201,6 +208,13 @@
     "minOSVersion": "17.0",
     "updated_at": "2026-12-04T13:31:41Z",
     "version": "21.47.6.7"
+  },
+  "RA_kwDOWEaUEM4x7_fw": {
+    "buildVersion": "7.4.0-mav.9",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-05T18:45:07Z",
+    "version": "12.46.1.9"
   },
   "RA_kwDOWEaUEM4xFUKK": {
     "buildVersion": "7.4.0-mav.1",
