@@ -265,6 +265,13 @@
     "updated_at": "2026-12-05T13:34:21Z",
     "version": "1.4.15-mav.11"
   },
+  "RA_kwDOWFaiMc4x7750": {
+    "buildVersion": "59",
+    "bundleIdentifier": "io.github.mavskero.tiebapure",
+    "minOSVersion": "16.4",
+    "updated_at": "2026-12-05T18:40:04Z",
+    "version": "1.4.15-mav.12"
+  },
   "RA_kwDOWFaiMc4xTASp": {
     "buildVersion": "59",
     "bundleIdentifier": "dev.infinityf4p.tiebapure",

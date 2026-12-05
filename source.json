@@ -276,6 +276,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.12",
+          "buildVersion": "59",
+          "date": "2026-12-05T18:40:05Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.12（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: exit only on the very next touch, and taps in the edge strip",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.12/TiebaPure-1.4.15-mav.12-unsigned.ipa",
+          "size": 5287642,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.11",
           "buildVersion": "59",
           "date": "2026-12-05T13:34:23Z",
@@ -310,23 +319,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.8/TiebaPure-1.4.15-mav.8-unsigned.ipa",
           "size": 5271634,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.7",
-          "buildVersion": "59",
-          "date": "2026-12-04T00:57:21Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.7（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- feat(home): PureTieba wordmark in the Home bar",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.7/TiebaPure-1.4.15-mav.7-unsigned.ipa",
-          "size": 5271583,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.11",
+      "version": "1.4.15-mav.12",
       "buildVersion": "59",
-      "versionDate": "2026-12-05T13:34:23Z",
-      "versionDescription": "PureTieba 1.4.15-mav.11（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Fix crowded lines in replies that contain an emoticon",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.11/TiebaPure-1.4.15-mav.11-unsigned.ipa",
-      "size": 5284596
+      "versionDate": "2026-12-05T18:40:05Z",
+      "versionDescription": "PureTieba 1.4.15-mav.12（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: exit only on the very next touch, and taps in the edge strip",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.12/TiebaPure-1.4.15-mav.12-unsigned.ipa",
+      "size": 5287642
     },
     {
       "name": "SnapSwitch",
