@@ -307,6 +307,13 @@
     "updated_at": "2026-12-06T11:48:41Z",
     "version": "12.46.1.10"
   },
+  "RA_kwDOWEaUEM4yIbq-": {
+    "buildVersion": "7.4.0-mav.11",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-06T13:35:59Z",
+    "version": "12.46.1.11"
+  },
   "RA_kwDOWFaiMc4x4NnI": {
     "buildVersion": "59",
     "bundleIdentifier": "io.github.mavskero.tiebapure",

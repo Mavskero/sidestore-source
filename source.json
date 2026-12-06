@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.11",
+          "buildVersion": "7.4.0-mav.11",
+          "date": "2026-12-06T13:36:00Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.11 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.11 (7.4.0-mav.11)，X 运行时仍上报 ��\n\n**Changes**\n- Split column: flush pager and TFN data view reloads without ghosting",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.11/NeoFreeBird-sideloaded-X_7.4.0-mav.11_12.46.1.ipa",
+          "size": 296107038,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.10",
           "buildVersion": "7.4.0-mav.10",
           "date": "2026-12-06T11:48:42Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.7/NeoFreeBird-sideloaded-X_7.4.0-mav.7_12.46.1.ipa",
           "size": 296075647,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.6",
-          "buildVersion": "7.4.0-mav.6",
-          "date": "2026-12-03T14:27:42Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.6 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.6 (7.4.0-mav.6)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: split column, top-and-refresh on Home, then exit",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.6/NeoFreeBird-sideloaded-X_7.4.0-mav.6_12.46.1.ipa",
-          "size": 296073701,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.10",
-      "buildVersion": "7.4.0-mav.10",
-      "versionDate": "2026-12-06T11:48:42Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.10 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.10 (7.4.0-mav.10)，X 运行时仍上报 ��\n\n**Changes**\n- Keep the selected tweet in place when opening the detail column",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.10/NeoFreeBird-sideloaded-X_7.4.0-mav.10_12.46.1.ipa",
-      "size": 296102115
+      "version": "12.46.1.11",
+      "buildVersion": "7.4.0-mav.11",
+      "versionDate": "2026-12-06T13:36:00Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.11 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.11 (7.4.0-mav.11)，X 运行时仍上报 ��\n\n**Changes**\n- Split column: flush pager and TFN data view reloads without ghosting",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.11/NeoFreeBird-sideloaded-X_7.4.0-mav.11_12.46.1.ipa",
+      "size": 296107038
     },
     {
       "name": "PureTieba",
