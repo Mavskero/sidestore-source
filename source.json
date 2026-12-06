@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.9",
+          "buildVersion": "32",
+          "date": "2026-12-06T11:56:18Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.9（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: real cards move between one and two columns; posts show once laid out",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.9/hupuX-1.8.19-mav.9-unsigned.ipa",
+          "size": 7093249,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.8",
           "buildVersion": "32",
           "date": "2026-12-06T08:17:31Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.5/hupuX-1.8.19-mav.5-unsigned.ipa",
           "size": 6979312,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.4",
-          "buildVersion": "32",
-          "date": "2026-12-05T14:05:58Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.4（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- feat(ios): 原版移动 App 首页改版、分栏防文字抖动、发现侧栏仅显 Logo 与全局字体调节",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.4/hupuX-1.8.19-mav.4-unsigned.ipa",
-          "size": 6907132,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.8",
+      "version": "1.8.19-mav.9",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T08:17:31Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.8（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: cards slide between one and two columns when the reading pane opens or closes",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.8/hupuX-1.8.19-mav.8-unsigned.ipa",
-      "size": 7059852
+      "versionDate": "2026-12-06T11:56:18Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.9（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: real cards move between one and two columns; posts show once laid out",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.9/hupuX-1.8.19-mav.9-unsigned.ipa",
+      "size": 7093249
     },
     {
       "name": "方寸 Fangcun",
