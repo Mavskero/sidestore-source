@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.13",
+          "buildVersion": "32",
+          "date": "2026-12-06T17:37:37Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.13（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Match score on one line; post page no longer jumps when scrolling back up",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.13/hupuX-1.8.19-mav.13-unsigned.ipa",
+          "size": 7118508,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.12",
           "buildVersion": "32",
           "date": "2026-12-06T16:30:32Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.9/hupuX-1.8.19-mav.9-unsigned.ipa",
           "size": 7093249,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.8",
-          "buildVersion": "32",
-          "date": "2026-12-06T08:17:31Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.8（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: cards slide between one and two columns when the reading pane opens or closes",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.8/hupuX-1.8.19-mav.8-unsigned.ipa",
-          "size": 7059852,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.12",
+      "version": "1.8.19-mav.13",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T16:30:32Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.12（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: no blank list after closing the reading pane",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.12/hupuX-1.8.19-mav.12-unsigned.ipa",
-      "size": 7111702
+      "versionDate": "2026-12-06T17:37:37Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.13（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Match score on one line; post page no longer jumps when scrolling back up",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.13/hupuX-1.8.19-mav.13-unsigned.ipa",
+      "size": 7118508
     },
     {
       "name": "方寸 Fangcun",
