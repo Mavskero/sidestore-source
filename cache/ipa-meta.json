@@ -314,6 +314,13 @@
     "updated_at": "2026-12-06T11:48:41Z",
     "version": "12.46.1.10"
   },
+  "RA_kwDOWEaUEM4yI7V9": {
+    "buildVersion": "7.4.0-mav.12",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-06T14:15:48Z",
+    "version": "12.46.1.12"
+  },
   "RA_kwDOWEaUEM4yIbq-": {
     "buildVersion": "7.4.0-mav.11",
     "bundleIdentifier": "com.atebits.Tweetie2",

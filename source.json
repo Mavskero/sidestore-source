@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.12",
+          "buildVersion": "7.4.0-mav.12",
+          "date": "2026-12-06T14:15:50Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.12 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.12 (7.4.0-mav.12)，X 运行时仍上报 ��\n\n**Changes**\n- Slide the timeline from its original avatar position while split rows settle",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.12/NeoFreeBird-sideloaded-X_7.4.0-mav.12_12.46.1.ipa",
+          "size": 296115236,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.11",
           "buildVersion": "7.4.0-mav.11",
           "date": "2026-12-06T13:36:00Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.8/NeoFreeBird-sideloaded-X_7.4.0-mav.8_12.46.1.ipa",
           "size": 296088269,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.7",
-          "buildVersion": "7.4.0-mav.7",
-          "date": "2026-12-04T01:57:59Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.7 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.7 (7.4.0-mav.7)，X 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.7/NeoFreeBird-sideloaded-X_7.4.0-mav.7_12.46.1.ipa",
-          "size": 296075647,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.11",
-      "buildVersion": "7.4.0-mav.11",
-      "versionDate": "2026-12-06T13:36:00Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.11 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.11 (7.4.0-mav.11)，X 运行时仍上报 ��\n\n**Changes**\n- Split column: flush pager and TFN data view reloads without ghosting",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.11/NeoFreeBird-sideloaded-X_7.4.0-mav.11_12.46.1.ipa",
-      "size": 296107038
+      "version": "12.46.1.12",
+      "buildVersion": "7.4.0-mav.12",
+      "versionDate": "2026-12-06T14:15:50Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.12 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.12 (7.4.0-mav.12)，X 运行时仍上报 ��\n\n**Changes**\n- Slide the timeline from its original avatar position while split rows settle",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.12/NeoFreeBird-sideloaded-X_7.4.0-mav.12_12.46.1.ipa",
+      "size": 296115236
     },
     {
       "name": "PureTieba",
