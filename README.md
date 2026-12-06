@@ -117,11 +117,11 @@ fork 的本地仓库在 Codex 的工作目录（`~/Documents/Codex/2026-11-30/os
 
 方寸 Fangcun：自研项目 `harmony-kwgt` 的 iOS 移植版（`ios/Fangcun.xcodeproj`），本地仓库位于
 `/Volumes/NVMeSSD/Projects/harmony-kwgt`（`forks/Fangcun` 是指向它的软链接），分支 `komponent-atomic-layers`。
-源码保持私有在 `Mavskero/harmony-kwgt`，仅将编译好的未签名全量字体 Release IPA 发布到公开仓库
-`Mavskero/fangcun-ios` 供 SideStore 和 Actions 读取。版本文件为 `ios/Config/App.plist` 与
+源码保持私有在 `Mavskero/harmony-kwgt`，仅将编译好的未签名全量字体 `Sideload` IPA 发布到公开仓库
+`Mavskero/fangcun-ios` 供 SideStore 和 Actions 读取（`Release` 配置保持纯公开 API 供 App Store 隔离）。版本文件为 `ios/Config/App.plist` 与
 `ios/Config/Widgets.plist`（同步更新 `CFBundleShortVersionString`）；显示名在 Info.plist 保持 ASCII，
 中文「方寸」放在 `zh-Hans.lproj/InfoPlist.strings`。设置 → 调试工具 内置「免会员调试」开关，
-设置 → 透明背景 内置主屏空白页壁纸截图裁剪（支持浅/深双壁纸、标准/大图标布局与偏移微调，兼顾默认全彩主屏与系统透明外观）；
+设置 → 透明背景 支持默认 / 原生透明 / 原生玻璃 / 壁纸裁剪模拟透明四模式（原生透明与原生玻璃免截图、换壁纸与移动位置自动适配，支持 iPhone Duo 内外屏，并保留壁纸截图裁剪作为兼容备选）；
 App 与 WidgetKit 扩展共享动态解析的 App Group 容器（打包时 ad-hoc 写入 `com.apple.security.application-groups`，
 兼容 SideStore 重签后的团队后缀）。
 

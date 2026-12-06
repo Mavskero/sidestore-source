@@ -122,11 +122,12 @@ case $app in
     rm -rf "$staging"
     ;;
   fangcun)
-    # Unsigned arm64 Release build with all simple-edit fonts. Source lives in private harmony-kwgt;
-    # Releases are published to public Mavskero/fangcun-ios so SideStore and Actions can fetch them.
+    # Unsigned arm64 Sideload build with all simple-edit fonts and isolated experimental native
+    # transparent widget support (App Store Release remains public-API-only). Source lives in
+    # private harmony-kwgt; Releases are published to public Mavskero/fangcun-ios for SideStore.
     real_dir=$(pwd -P)
     derived="$real_dir/ios/build/fork-release"
-    (cd "$real_dir/ios" && xcodebuild -project Fangcun.xcodeproj -scheme Fangcun -configuration Release \
+    (cd "$real_dir/ios" && xcodebuild -project Fangcun.xcodeproj -scheme Fangcun -configuration Sideload \
       -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
       ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
       CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= \
@@ -134,7 +135,7 @@ case $app in
       || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
     staging=$(mktemp -d)
     mkdir "$staging/Payload"
-    ditto "$derived/Build/Products/Release-iphoneos/Fangcun.app" "$staging/Payload/Fangcun.app"
+    ditto "$derived/Build/Products/Sideload-iphoneos/Fangcun.app" "$staging/Payload/Fangcun.app"
     # Ad-hoc embed the App Group entitlement in both the extension and host app so SideStore's
     # AltSign/ldid discovers com.apple.security.application-groups and provisions a shared group.
     codesign --force --sign - --entitlements "$real_dir/ios/Config/Group.entitlements" \
