@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.14",
+          "buildVersion": "7.4.0-mav.14",
+          "date": "2026-12-06T16:22:54Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.14 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.14 (7.4.0-mav.14)，X 运行时仍上报 ��\n\n**Changes**\n- Fix crash opening tweet details with Core Text paragraph styles",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.14/NeoFreeBird-sideloaded-X_7.4.0-mav.14_12.46.1.ipa",
+          "size": 296124723,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.13",
           "buildVersion": "7.4.0-mav.13",
           "date": "2026-12-06T14:51:33Z",
@@ -246,22 +255,13 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.10/NeoFreeBird-sideloaded-X_7.4.0-mav.10_12.46.1.ipa",
           "size": 296102115,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.9",
-          "buildVersion": "7.4.0-mav.9",
-          "date": "2026-12-05T18:45:09Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.9 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.9 (7.4.0-mav.9)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: \"swipe again to leave\" only on the very next touch",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.9/NeoFreeBird-sideloaded-X_7.4.0-mav.9_12.46.1.ipa",
-          "size": 296090001,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.13",
-      "buildVersion": "7.4.0-mav.13",
-      "versionDate": "2026-12-06T14:51:33Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.13 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.13 (7.4.0-mav.13)，X 运行时仍上报 ��\n\n**Changes**\n- Animate timeline text reflow while the tweet detail column slides in",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.13/NeoFreeBird-sideloaded-X_7.4.0-mav.13_12.46.1.ipa",
+      "version": "12.46.1.14",
+      "buildVersion": "7.4.0-mav.14",
+      "versionDate": "2026-12-06T16:22:54Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.14 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.14 (7.4.0-mav.14)，X 运行时仍上报 ��\n\n**Changes**\n- Fix crash opening tweet details with Core Text paragraph styles",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.14/NeoFreeBird-sideloaded-X_7.4.0-mav.14_12.46.1.ipa",
       "size": 296124723
     },
     {
