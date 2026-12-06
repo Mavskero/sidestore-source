@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.8",
+          "buildVersion": "32",
+          "date": "2026-12-06T08:17:31Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.8（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: cards slide between one and two columns when the reading pane opens or closes",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.8/hupuX-1.8.19-mav.8-unsigned.ipa",
+          "size": 7059852,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.7",
           "buildVersion": "32",
           "date": "2026-12-06T05:47:52Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.4/hupuX-1.8.19-mav.4-unsigned.ipa",
           "size": 6907132,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.3",
-          "buildVersion": "32",
-          "date": "2026-12-04T16:59:36Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.3（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 专区支持下拉刷新，并在「设置 → 下拉刷新」可自定义下拉触发距离与震动反馈（首页、专区、话题、赛程共用）\n- NBA（30 队）与 CBA（20 队）球队专区补齐官方色战绩排名头卡、近期赛程卡片与 7 分区栏（专区 / 资讯 / 赛程 / 球员 / 数据 / 薪资 / 资料）\n- iPhone Duo 内屏分栏改为按需展开：未点开帖子时不提前展开右侧阅读区；打开帖子后左侧侧滑关闭阅读区，右侧侧滑返回上一篇打开的帖子（无上一篇时关闭阅读区）\n- 首页「推荐」支持用户自定义涉及的专区（顶栏筛选按钮 / 推荐范围条 / 设置页）\n- 发现专区页初始与进入专区均不分屏，点开帖子时再分屏；专区侧栏默认仅保留「全部专区」，支持固定具体帖子级专区并展示真实专区 Logo",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.3/hupuX-1.8.19-mav.3-unsigned.ipa",
-          "size": 6537626,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.7",
+      "version": "1.8.19-mav.8",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T05:47:52Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.7（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen reading pane keeps the list as it is; vertical zone switch; declare Kotlin throws",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.7/hupuX-1.8.19-mav.7-unsigned.ipa",
-      "size": 7022119
+      "versionDate": "2026-12-06T08:17:31Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.8（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: cards slide between one and two columns when the reading pane opens or closes",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.8/hupuX-1.8.19-mav.8-unsigned.ipa",
+      "size": 7059852
     },
     {
       "name": "方寸 Fangcun",
