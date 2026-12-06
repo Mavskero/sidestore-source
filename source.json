@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.7",
+          "buildVersion": "32",
+          "date": "2026-12-06T05:47:52Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.7（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen reading pane keeps the list as it is; vertical zone switch; declare Kotlin throws",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.7/hupuX-1.8.19-mav.7-unsigned.ipa",
+          "size": 7022119,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.6",
           "buildVersion": "32",
           "date": "2026-12-06T03:44:54Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.3/hupuX-1.8.19-mav.3-unsigned.ipa",
           "size": 6537626,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.2",
-          "buildVersion": "32",
-          "date": "2026-12-04T15:28:52Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.2（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Use the official 虎扑 JR wordmark as the home title",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.2/hupuX-1.8.19-mav.2-unsigned.ipa",
-          "size": 6007828,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.6",
+      "version": "1.8.19-mav.7",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T03:44:54Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.6（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Keep root nav bar hidden after offscreen layout changes, vertical tab transition, instant team zone, swap 主队/数据",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.6/hupuX-1.8.19-mav.6-unsigned.ipa",
-      "size": 6997683
+      "versionDate": "2026-12-06T05:47:52Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.7（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen reading pane keeps the list as it is; vertical zone switch; declare Kotlin throws",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.7/hupuX-1.8.19-mav.7-unsigned.ipa",
+      "size": 7022119
     },
     {
       "name": "方寸 Fangcun",
