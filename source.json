@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.12",
+          "buildVersion": "32",
+          "date": "2026-12-06T16:30:32Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.12（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: no blank list after closing the reading pane",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.12/hupuX-1.8.19-mav.12-unsigned.ipa",
+          "size": 7111702,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.11",
           "buildVersion": "32",
           "date": "2026-12-06T14:35:26Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.8/hupuX-1.8.19-mav.8-unsigned.ipa",
           "size": 7059852,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.7",
-          "buildVersion": "32",
-          "date": "2026-12-06T05:47:52Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.7（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen reading pane keeps the list as it is; vertical zone switch; declare Kotlin throws",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.7/hupuX-1.8.19-mav.7-unsigned.ipa",
-          "size": 7022119,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.11",
+      "version": "1.8.19-mav.12",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T14:35:26Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.11（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: page headers narrow with the reading pane; no blank header or shifted list after it",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.11/hupuX-1.8.19-mav.11-unsigned.ipa",
-      "size": 7111509
+      "versionDate": "2026-12-06T16:30:32Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.12（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: no blank list after closing the reading pane",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.12/hupuX-1.8.19-mav.12-unsigned.ipa",
+      "size": 7111702
     },
     {
       "name": "方寸 Fangcun",
