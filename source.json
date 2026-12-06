@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.10",
+          "buildVersion": "32",
+          "date": "2026-12-06T13:41:47Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.10（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: smoother reading-pane open/close, no jitter on landing, no page peeking under the rail",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.10/hupuX-1.8.19-mav.10-unsigned.ipa",
+          "size": 7105589,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.9",
           "buildVersion": "32",
           "date": "2026-12-06T11:56:18Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.6/hupuX-1.8.19-mav.6-unsigned.ipa",
           "size": 6997683,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.5",
-          "buildVersion": "32",
-          "date": "2026-12-05T18:37:59Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.5（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Keep place across folds, video back, outer-screen header, split animation, exit rule",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.5/hupuX-1.8.19-mav.5-unsigned.ipa",
-          "size": 6979312,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.9",
+      "version": "1.8.19-mav.10",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T11:56:18Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.9（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: real cards move between one and two columns; posts show once laid out",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.9/hupuX-1.8.19-mav.9-unsigned.ipa",
-      "size": 7093249
+      "versionDate": "2026-12-06T13:41:47Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.10（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: smoother reading-pane open/close, no jitter on landing, no page peeking under the rail",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.10/hupuX-1.8.19-mav.10-unsigned.ipa",
+      "size": 7105589
     },
     {
       "name": "方寸 Fangcun",
