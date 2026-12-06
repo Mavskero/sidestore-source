@@ -419,6 +419,13 @@
     "updated_at": "2026-12-06T13:17:19Z",
     "version": "1.4.15-mav.14"
   },
+  "RA_kwDOWFaiMc4yIjvm": {
+    "buildVersion": "59",
+    "bundleIdentifier": "io.github.mavskero.tiebapure",
+    "minOSVersion": "16.4",
+    "updated_at": "2026-12-06T13:46:06Z",
+    "version": "1.4.15-mav.15"
+  },
   "RA_kwDOWGIhzc4xdC20": {
     "buildVersion": "1",
     "bundleIdentifier": "com.kylewhirl.SnapSwitch",

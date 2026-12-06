@@ -276,6 +276,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.15",
+          "buildVersion": "59",
+          "date": "2026-12-06T13:46:07Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.15（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Animate Duo split list width smoothly without opacity flash",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.15/TiebaPure-1.4.15-mav.15-unsigned.ipa",
+          "size": 5324740,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.14",
           "buildVersion": "59",
           "date": "2026-12-06T13:17:21Z",
@@ -310,23 +319,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.11/TiebaPure-1.4.15-mav.11-unsigned.ipa",
           "size": 5284596,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.10",
-          "buildVersion": "59",
-          "date": "2026-12-04T13:04:58Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.10（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.10/TiebaPure-1.4.15-mav.10-unsigned.ipa",
-          "size": 5285238,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.14",
+      "version": "1.4.15-mav.15",
       "buildVersion": "59",
-      "versionDate": "2026-12-06T13:17:21Z",
-      "versionDescription": "PureTieba 1.4.15-mav.14（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Collapse Duo inner-screen detail pane until a thread is opened",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.14/TiebaPure-1.4.15-mav.14-unsigned.ipa",
-      "size": 5323383
+      "versionDate": "2026-12-06T13:46:07Z",
+      "versionDescription": "PureTieba 1.4.15-mav.15（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Animate Duo split list width smoothly without opacity flash",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.15/TiebaPure-1.4.15-mav.15-unsigned.ipa",
+      "size": 5324740
     },
     {
       "name": "SnapSwitch",
