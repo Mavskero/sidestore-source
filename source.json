@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.10",
+          "buildVersion": "7.4.0-mav.10",
+          "date": "2026-12-06T11:48:42Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.10 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.10 (7.4.0-mav.10)，X 运行时仍上报 ��\n\n**Changes**\n- Keep the selected tweet in place when opening the detail column",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.10/NeoFreeBird-sideloaded-X_7.4.0-mav.10_12.46.1.ipa",
+          "size": 296102115,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.9",
           "buildVersion": "7.4.0-mav.9",
           "date": "2026-12-05T18:45:09Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.6/NeoFreeBird-sideloaded-X_7.4.0-mav.6_12.46.1.ipa",
           "size": 296073701,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.5",
-          "buildVersion": "7.4.0-mav.5",
-          "date": "2026-12-03T07:26:37Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.5 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.5 (7.4.0-mav.5)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: left edge closes a tweet's comments in one go",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.5/NeoFreeBird-sideloaded-X_7.4.0-mav.5_12.46.1.ipa",
-          "size": 296067376,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.9",
-      "buildVersion": "7.4.0-mav.9",
-      "versionDate": "2026-12-05T18:45:09Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.9 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.9 (7.4.0-mav.9)，X 运行时仍上报 ��\n\n**Changes**\n- Back gesture: \"swipe again to leave\" only on the very next touch",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.9/NeoFreeBird-sideloaded-X_7.4.0-mav.9_12.46.1.ipa",
-      "size": 296090001
+      "version": "12.46.1.10",
+      "buildVersion": "7.4.0-mav.10",
+      "versionDate": "2026-12-06T11:48:42Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.10 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.10 (7.4.0-mav.10)，X 运行时仍上报 ��\n\n**Changes**\n- Keep the selected tweet in place when opening the detail column",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.10/NeoFreeBird-sideloaded-X_7.4.0-mav.10_12.46.1.ipa",
+      "size": 296102115
     },
     {
       "name": "PureTieba",
