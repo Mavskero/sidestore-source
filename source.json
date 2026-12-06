@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.16",
+          "buildVersion": "7.4.0-mav.16",
+          "date": "2026-12-06T17:28:57Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.16 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.16 (7.4.0-mav.16)，X 运行时仍上报 ��\n\n**Changes**\n- Start the tweet detail slide before capturing reflow and animate the timeline on close",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.16/NeoFreeBird-sideloaded-X_7.4.0-mav.16_12.46.1.ipa",
+          "size": 296126856,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.15",
           "buildVersion": "7.4.0-mav.15",
           "date": "2026-12-06T17:02:35Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.12/NeoFreeBird-sideloaded-X_7.4.0-mav.12_12.46.1.ipa",
           "size": 296115236,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.11",
-          "buildVersion": "7.4.0-mav.11",
-          "date": "2026-12-06T13:36:00Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.11 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.11 (7.4.0-mav.11)，X 运行时仍上报 ��\n\n**Changes**\n- Split column: flush pager and TFN data view reloads without ghosting",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.11/NeoFreeBird-sideloaded-X_7.4.0-mav.11_12.46.1.ipa",
-          "size": 296107038,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.15",
-      "buildVersion": "7.4.0-mav.15",
-      "versionDate": "2026-12-06T17:02:35Z",
-      "versionDescription": "基于上游 NeoFreeBird/app 7.4.0 的侧载版 X。SideStore 显示为 12.46.1.15（7.4.0-mav.15）。\n\n打开帖子详情时，左栏会在侧栏滑入前按窄栏宽度重新测量行高，并让头像、正文和后续帖子随分栏过渡。过渡画面排除仍在退出的旧帖和操作栏，避免在下一行重复显示或在侧栏停稳后再次跳动。\n\n已在 iPhone Duo 模拟器覆盖旧行残留、行高延迟更新、富文本、连续开关和动画中断。",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.15/NeoFreeBird-sideloaded-X_7.4.0-mav.15_12.46.1.ipa",
-      "size": 296129580
+      "version": "12.46.1.16",
+      "buildVersion": "7.4.0-mav.16",
+      "versionDate": "2026-12-06T17:28:57Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.16 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.16 (7.4.0-mav.16)，X 运行时仍上报 ��\n\n**Changes**\n- Start the tweet detail slide before capturing reflow and animate the timeline on close",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.16/NeoFreeBird-sideloaded-X_7.4.0-mav.16_12.46.1.ipa",
+      "size": 296126856
     },
     {
       "name": "PureTieba",
