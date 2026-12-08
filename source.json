@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.17",
+          "buildVersion": "7.4.0-mav.17",
+          "date": "2026-12-08T01:13:57Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.17 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.17 (7.4.0-mav.17)，X 运行时仍上报 ��\n\n**Changes**\n- Route back swipes to the visible tweet column and wait for reply navigation",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.17/NeoFreeBird-sideloaded-X_7.4.0-mav.17_12.46.1.ipa",
+          "size": 296126964,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.16",
           "buildVersion": "7.4.0-mav.16",
           "date": "2026-12-06T17:28:57Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.13/NeoFreeBird-sideloaded-X_7.4.0-mav.13_12.46.1.ipa",
           "size": 296124723,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.12",
-          "buildVersion": "7.4.0-mav.12",
-          "date": "2026-12-06T14:15:50Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.12 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.12 (7.4.0-mav.12)，X 运行时仍上报 ��\n\n**Changes**\n- Slide the timeline from its original avatar position while split rows settle",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.12/NeoFreeBird-sideloaded-X_7.4.0-mav.12_12.46.1.ipa",
-          "size": 296115236,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.16",
-      "buildVersion": "7.4.0-mav.16",
-      "versionDate": "2026-12-06T17:28:57Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.16 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.16 (7.4.0-mav.16)，X 运行时仍上报 ��\n\n**Changes**\n- Start the tweet detail slide before capturing reflow and animate the timeline on close",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.16/NeoFreeBird-sideloaded-X_7.4.0-mav.16_12.46.1.ipa",
-      "size": 296126856
+      "version": "12.46.1.17",
+      "buildVersion": "7.4.0-mav.17",
+      "versionDate": "2026-12-08T01:13:57Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.17 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.17 (7.4.0-mav.17)，X 运行时仍上报 ��\n\n**Changes**\n- Route back swipes to the visible tweet column and wait for reply navigation",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.17/NeoFreeBird-sideloaded-X_7.4.0-mav.17_12.46.1.ipa",
+      "size": 296126964
     },
     {
       "name": "PureTieba",
