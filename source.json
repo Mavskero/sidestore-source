@@ -524,6 +524,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.6",
+          "buildVersion": "1",
+          "date": "2026-12-08T08:13:45Z",
+          "localizedDescription": "DuoDeck 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: minimalist lower Duo sidebar with 3-to-1 Liquid Glass morph and 350ms hover-dwell drag swap",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.6/DuoDeck-1.0-mav.6-unsigned.ipa",
+          "size": 1068473,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.5",
           "buildVersion": "1",
           "date": "2026-12-08T07:09:57Z",
@@ -558,23 +567,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.2/DuoDeck-1.0-mav.2-unsigned.ipa",
           "size": 973968,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.1",
-          "buildVersion": "1",
-          "date": "2026-12-08T02:54:49Z",
-          "localizedDescription": "DuoDeck 1.0-mav.1（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: DuoDeck v1.0-mav.1 WP8 tile workbench for iPhone Duo Camera Control",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.1/DuoDeck-1.0-mav.1-unsigned.ipa",
-          "size": 973316,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.5",
+      "version": "1.0-mav.6",
       "buildVersion": "1",
-      "versionDate": "2026-12-08T07:09:57Z",
-      "versionDescription": "DuoDeck 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: iOS SpringBoard edit mode (jiggle, push-aside drag, border resize 1/16-1/2) & customizable Camera Control target",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.5/DuoDeck-1.0-mav.5-unsigned.ipa",
-      "size": 1078336
+      "versionDate": "2026-12-08T08:13:45Z",
+      "versionDescription": "DuoDeck 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: minimalist lower Duo sidebar with 3-to-1 Liquid Glass morph and 350ms hover-dwell drag swap",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.6/DuoDeck-1.0-mav.6-unsigned.ipa",
+      "size": 1068473
     },
     {
       "name": "GoldenNugget Mobile",
