@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.11",
+          "buildVersion": "43",
+          "date": "2026-12-08T01:19:56Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.11（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep horizontal padding on stacked article, music, and match headers",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.11/LiLite-1.0.26-mav.11-unsigned.ipa",
+          "size": 23626173,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.10",
           "buildVersion": "43",
           "date": "2026-12-04T13:13:41Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.7/LiLite-1.0.26-mav.7-unsigned.ipa",
           "size": 23607493,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.6",
-          "buildVersion": "43",
-          "date": "2026-12-03T08:07:32Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.6（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Landscape-only inner screen turns between its landscapes with a half-turn animation",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.6/LiLite-1.0.26-mav.6-unsigned.ipa",
-          "size": 23604056,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.10",
+      "version": "1.0.26-mav.11",
       "buildVersion": "43",
-      "versionDate": "2026-12-04T13:13:41Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.10（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.10/LiLite-1.0.26-mav.10-unsigned.ipa",
-      "size": 23627355
+      "versionDate": "2026-12-08T01:19:56Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.11（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep horizontal padding on stacked article, music, and match headers",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.11/LiLite-1.0.26-mav.11-unsigned.ipa",
+      "size": 23626173
     },
     {
       "name": "抖音",
