@@ -218,7 +218,7 @@ def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[d
 
 
 APP_KEYS = ("name", "bundleIdentifier", "developerName", "subtitle", "localizedDescription",
-            "iconURL", "tintColor", "category")
+            "iconURL", "tintColor", "category", "appPermissions")
 
 
 def build_source(cfg: dict, token: str | None, cache: dict) -> dict:
@@ -226,9 +226,9 @@ def build_source(cfg: dict, token: str | None, cache: dict) -> dict:
     out = {k: src[k] for k in ("name", "identifier", "subtitle", "description", "iconURL", "website",
                                "tintColor", "sourceURL") if src.get(k)}
     apps = []
-    for app in cfg["apps"]:
-        print(f"{app['id']}: {app['fork']}", file=sys.stderr)
-        versions = app_versions(app, cfg, token, cache)
+    for app in [*cfg["apps"], *cfg.get("pinnedApps", [])]:
+        print(f"{app['id']}: {app.get('fork', app['name'])}", file=sys.stderr)
+        versions = app["versions"] if "versions" in app else app_versions(app, cfg, token, cache)
         if not versions:
             print(f"  no {cfg['versionSuffix']} release with a matching IPA yet, app omitted", file=sys.stderr)
             continue

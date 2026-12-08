@@ -1,6 +1,8 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源，分发九个个人构建 / fork 修改版：
+SideStore / AltStore 软件源分发个人构建和官方发行版。GoldenNugget Mobile 固定为 [GoldensHQ 官方 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12)，由上游直接提供 IPA。
+
+个人构建 / fork 修改版如下。
 
 | App | Fork / 发布仓库 | 上游 | 构建方式 |
 | --- | --- | --- | --- |

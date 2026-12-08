@@ -548,6 +548,46 @@
       "versionDescription": "DuoDeck 1.0-mav.2（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: use ASCII CFBundleDisplayName in extensions for Apple Developer appIdName compatibility",
       "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.2/DuoDeck-1.0-mav.2-unsigned.ipa",
       "size": 973968
+    },
+    {
+      "name": "GoldenNugget Mobile",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "developerName": "GoldensHQ",
+      "subtitle": "iOS 系统定制工具 · 官方发行版",
+      "localizedDescription": "GoldensHQ 发布的 iPhone 和 iPad 系统定制工具，提供墙纸、状态栏等选项。可用功能取决于设备和系统版本。",
+      "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.iokit-user-client-class",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "GoldenNugget publishes an iOS 27 wireless pairing service on the local network so this iPhone can pair with itself and generate its own pairing file without a computer.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "GoldenNugget uses background location events to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
+          "NSLocationWhenInUseUsageDescription": "GoldenNugget uses background location events only to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
+          "NSPhotoLibraryAddUsageDescription": "GoldenNugget restores your backed-up photos and videos into the photo library.",
+          "NSPhotoLibraryUsageDescription": "GoldenNugget backs up your photos and videos into this app's container so they can be restored after a reset."
+        }
+      },
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "9.7.12",
+          "buildVersion": "14",
+          "date": "2026-12-05T20:00:41Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
+          "size": 15863939,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "9.7.12",
+      "buildVersion": "14",
+      "versionDate": "2026-12-05T20:00:41Z",
+      "versionDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
+      "size": 15863939
     }
   ],
   "news": []
