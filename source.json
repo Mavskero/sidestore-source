@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.14",
+          "buildVersion": "32",
+          "date": "2026-12-08T01:08:23Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.14（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Title/body font sizes, floor replies load again, today's games after midnight, rating comments by heat",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.14/hupuX-1.8.19-mav.14-unsigned.ipa",
+          "size": 7145586,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.13",
           "buildVersion": "32",
           "date": "2026-12-06T17:37:37Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.10/hupuX-1.8.19-mav.10-unsigned.ipa",
           "size": 7105589,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.9",
-          "buildVersion": "32",
-          "date": "2026-12-06T11:56:18Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.9（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: real cards move between one and two columns; posts show once laid out",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.9/hupuX-1.8.19-mav.9-unsigned.ipa",
-          "size": 7093249,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.13",
+      "version": "1.8.19-mav.14",
       "buildVersion": "32",
-      "versionDate": "2026-12-06T17:37:37Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.13（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Match score on one line; post page no longer jumps when scrolling back up",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.13/hupuX-1.8.19-mav.13-unsigned.ipa",
-      "size": 7118508
+      "versionDate": "2026-12-08T01:08:23Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.14（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Title/body font sizes, floor replies load again, today's games after midnight, rating comments by heat",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.14/hupuX-1.8.19-mav.14-unsigned.ipa",
+      "size": 7145586
     },
     {
       "name": "方寸 Fangcun",
