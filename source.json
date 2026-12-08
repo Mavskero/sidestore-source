@@ -1,7 +1,7 @@
 {
   "name": "Mavskero Forks",
   "identifier": "io.github.mavskero.forks",
-  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck 个人构建",
+  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck / SideStore 个人构建",
   "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
   "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
   "website": "https://github.com/Mavskero/sidestore-source",
@@ -575,6 +575,34 @@
       "versionDescription": "DuoDeck 1.0-mav.10（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 保留锁屏冷启动首帧的磁贴底色并复用拍摄会话",
       "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.10/DuoDeck-1.0-mav.10-unsigned.ipa",
       "size": 1148843
+    },
+    {
+      "name": "SideStore (Mav)",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore · fork by Mavskero",
+      "subtitle": "SideStore 个人修改版 · 通配符描述文件保留原 Bundle ID",
+      "localizedDescription": "SideStore（develop 0.7.0）的个人 fork：修复通配符描述文件（Wildcard * / prefix.*）签名全链路——使用付费开发者证书的通配符描述文件签装或原地更新时，保留 App 与扩展的原版 CFBundleIdentifier（不再被覆盖为 *），并在 SideSign 中将通配符 application-identifier 具象化为 <Prefix>.<BundleID>、按模式过滤 keychain-access-groups，同时修复元数据缓存命名、刷新扩展匹配与切换描述文件时重复记录问题。配合 Settings → Advanced → Profiles Management 导入通配符描述文件与 User Customizations → Customize Provisioning Profile，即可在 SideStore 内保留 YouTube / X / TikTok 等原版 Bundle ID 安装与自动更新。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#8E5AF7",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.0-mav.1",
+          "buildVersion": "0700",
+          "date": "2026-12-08T20:00:00Z",
+          "localizedDescription": "SideStore (Mav) 0.7.0-mav.1（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: support wildcard provisioning profiles while preserving original bundle ID\n- fix: submodule pointing to wrong commit (followup to #1799) (#1810)\n- fix: iloader pairing file issues (#1799)\n- Update TextEditor foreground colors for better light mode support\n- Update SDK to 27.2 and runner to xcode-27\n- fix: revert the revert for now until actual investigation\n- fix: attempt to fix pairing file issues\n- fix: update SideSign\n- fix: should use session level delegate instead of task level delegate\n- fixes for markdown rendering in protcol mismatch vs preferred\n- cleanup + remprompt when loaded pairing isnt the one that is preferred + fixes for clearing\n- cleanup + remprompt when loaded pairing isnt the one that is preferred\n- fix: remove inadvertently overwriting preferred protocol\n- move hotswap into experimental for now\n- pairing flow refinements\n- boot manager cleanup to reflect new pairing flow\n- minimuxer wrapper layer cleanup\n- cleanup\n- split into view + vm\n- cleanup\n- cleanup: move name to separate row\n- reaname pairing file names to be of same length\n- fix: centralize pairing managment stuff into pairing file manager\n- cleanup move the supported pairing types into manager\n- cleanup: move deeplink handling into own files\n- implement dual pairing file support\n- move things around - restructure\n- updated minimuxer error handling\n- fix: updated pairing error message to reflect proper solution\n- fix: updated pairing error message to reflect proper solution\n- cleanup old stuff\n- added toggle to enable minimuxer backed hotswap in developer options\n- developer-option: dump profiles as zip\n- fetchUDID is now throwing if cannot fetch\n- cleanup of wrapper to reflect latest Minimuxer API changes\n- sidebackup: updated message to reflect current action items possible\n- cleanup - remove old stuff\n- restore resign option and keep reinstall as explicit submenu item\n- moved pairing managment into own row \"Pairing File Management\"\n- refine wireless pairing pin view with .sheet",
+          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.1/SideStore-0.7.0-mav.1-unsigned.ipa",
+          "size": 30685364,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.7.0-mav.1",
+      "buildVersion": "0700",
+      "versionDate": "2026-12-08T20:00:00Z",
+      "versionDescription": "SideStore (Mav) 0.7.0-mav.1（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: support wildcard provisioning profiles while preserving original bundle ID\n- fix: submodule pointing to wrong commit (followup to #1799) (#1810)\n- fix: iloader pairing file issues (#1799)\n- Update TextEditor foreground colors for better light mode support\n- Update SDK to 27.2 and runner to xcode-27\n- fix: revert the revert for now until actual investigation\n- fix: attempt to fix pairing file issues\n- fix: update SideSign\n- fix: should use session level delegate instead of task level delegate\n- fixes for markdown rendering in protcol mismatch vs preferred\n- cleanup + remprompt when loaded pairing isnt the one that is preferred + fixes for clearing\n- cleanup + remprompt when loaded pairing isnt the one that is preferred\n- fix: remove inadvertently overwriting preferred protocol\n- move hotswap into experimental for now\n- pairing flow refinements\n- boot manager cleanup to reflect new pairing flow\n- minimuxer wrapper layer cleanup\n- cleanup\n- split into view + vm\n- cleanup\n- cleanup: move name to separate row\n- reaname pairing file names to be of same length\n- fix: centralize pairing managment stuff into pairing file manager\n- cleanup move the supported pairing types into manager\n- cleanup: move deeplink handling into own files\n- implement dual pairing file support\n- move things around - restructure\n- updated minimuxer error handling\n- fix: updated pairing error message to reflect proper solution\n- fix: updated pairing error message to reflect proper solution\n- cleanup old stuff\n- added toggle to enable minimuxer backed hotswap in developer options\n- developer-option: dump profiles as zip\n- fetchUDID is now throwing if cannot fetch\n- cleanup of wrapper to reflect latest Minimuxer API changes\n- sidebackup: updated message to reflect current action items possible\n- cleanup - remove old stuff\n- restore resign option and keep reinstall as explicit submenu item\n- moved pairing managment into own row \"Pairing File Management\"\n- refine wireless pairing pin view with .sheet",
+      "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.1/SideStore-0.7.0-mav.1-unsigned.ipa",
+      "size": 30685364
     },
     {
       "name": "GoldenNugget Mobile",

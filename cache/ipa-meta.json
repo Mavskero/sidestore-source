@@ -642,5 +642,12 @@
     "minOSVersion": "18.0",
     "updated_at": "2026-12-08T12:39:07Z",
     "version": "1.0-mav.10"
+  },
+  "RA_kwDOWL-hIc4yyYUM": {
+    "buildVersion": "0700",
+    "bundleIdentifier": "com.SideStore.SideStore",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-08T19:59:58Z",
+    "version": "0.7.0-mav.1"
   }
 }

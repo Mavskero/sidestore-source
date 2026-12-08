@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|sidestore|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -203,6 +203,19 @@ case $app in
     echo "capture extension: $(plutil -extract CFBundleIdentifier raw "$capture")"
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
+    ;;
+  sidestore)
+    export PATH="/opt/homebrew/bin:$PATH"
+    command -v ldid >/dev/null 2>&1 || { echo "ldid required: brew install ldid" >&2; exit 1; }
+    rm -rf SideStore.xcarchive SideStore.ipa Payload
+    make -B build > "$out/build.log" 2>&1 \
+      || { grep -E ': error:' "$out/build.log" | sort -u | head -20 >&2; tail -20 "$out/build.log" >&2; echo "build failed, log: $out/build.log" >&2; exit 1; }
+    make fakesign >> "$out/build.log" 2>&1 \
+      || { tail -20 "$out/build.log" >&2; echo "fakesign failed, log: $out/build.log" >&2; exit 1; }
+    make ipa >> "$out/build.log" 2>&1 \
+      || { tail -20 "$out/build.log" >&2; echo "ipa packaging failed, log: $out/build.log" >&2; exit 1; }
+    mv SideStore.ipa "$ipa"
+    rm -rf SideStore.xcarchive build
     ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac

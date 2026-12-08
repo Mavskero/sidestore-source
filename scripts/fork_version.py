@@ -41,6 +41,10 @@ PATTERNS = {
         (re.compile(r'^(?P<p>Version:[ \t]*)(?P<v>\S+)', re.M),
          lambda m, v: f'{m.group("p")}{v}'),
     ],
+    "xcconfig": [
+        (re.compile(r'^(?P<p>[ \t]*MARKETING_VERSION[ \t]*=[ \t]*)(?P<v>\S+)[ \t]*$', re.M),
+         lambda m, v: f'{m.group("p")}{v}'),
+    ],
 }
 
 
