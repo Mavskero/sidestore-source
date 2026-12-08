@@ -524,6 +524,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.5",
+          "buildVersion": "1",
+          "date": "2026-12-08T07:09:57Z",
+          "localizedDescription": "DuoDeck 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: iOS SpringBoard edit mode (jiggle, push-aside drag, border resize 1/16-1/2) & customizable Camera Control target",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.5/DuoDeck-1.0-mav.5-unsigned.ipa",
+          "size": 1078336,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.4",
           "buildVersion": "1",
           "date": "2026-12-08T03:30:50Z",
@@ -560,12 +569,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.4",
+      "version": "1.0-mav.5",
       "buildVersion": "1",
-      "versionDate": "2026-12-08T03:30:50Z",
-      "versionDescription": "DuoDeck 1.0-mav.4（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- perf: instant camera first-frame via iOS 26 deferredStart, Frame-0 warmup, and RotationCoordinator",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.4/DuoDeck-1.0-mav.4-unsigned.ipa",
-      "size": 961457
+      "versionDate": "2026-12-08T07:09:57Z",
+      "versionDescription": "DuoDeck 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: iOS SpringBoard edit mode (jiggle, push-aside drag, border resize 1/16-1/2) & customizable Camera Control target",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.5/DuoDeck-1.0-mav.5-unsigned.ipa",
+      "size": 1078336
     },
     {
       "name": "GoldenNugget Mobile",
