@@ -188,6 +188,13 @@
     "updated_at": "2026-12-08T01:22:54Z",
     "version": "1.8.19-mav.15"
   },
+  "RA_kwDOWCI7sc4ykp77": {
+    "buildVersion": "32",
+    "bundleIdentifier": "com.hupux.HupuX",
+    "minOSVersion": "26.5",
+    "updated_at": "2026-12-08T03:01:58Z",
+    "version": "1.8.19-mav.16"
+  },
   "RA_kwDOWDCSPs4x41XR": {
     "buildVersion": "139",
     "bundleIdentifier": "me.rrmm.douduo",
