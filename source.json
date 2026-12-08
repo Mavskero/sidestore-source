@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.15",
+          "buildVersion": "32",
+          "date": "2026-12-08T01:22:55Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.15（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- No badges on the tab bar / side rail buttons",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.15/hupuX-1.8.19-mav.15-unsigned.ipa",
+          "size": 7145760,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.14",
           "buildVersion": "32",
           "date": "2026-12-08T01:08:23Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.11/hupuX-1.8.19-mav.11-unsigned.ipa",
           "size": 7111509,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.10",
-          "buildVersion": "32",
-          "date": "2026-12-06T13:41:47Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.10（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: smoother reading-pane open/close, no jitter on landing, no page peeking under the rail",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.10/hupuX-1.8.19-mav.10-unsigned.ipa",
-          "size": 7105589,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.14",
+      "version": "1.8.19-mav.15",
       "buildVersion": "32",
-      "versionDate": "2026-12-08T01:08:23Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.14（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Title/body font sizes, floor replies load again, today's games after midnight, rating comments by heat",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.14/hupuX-1.8.19-mav.14-unsigned.ipa",
-      "size": 7145586
+      "versionDate": "2026-12-08T01:22:55Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.15（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- No badges on the tab bar / side rail buttons",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.15/hupuX-1.8.19-mav.15-unsigned.ipa",
+      "size": 7145760
     },
     {
       "name": "方寸 Fangcun",
