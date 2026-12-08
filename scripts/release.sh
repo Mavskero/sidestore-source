@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -28,9 +28,12 @@ cd "$dir"
 current=$(git branch --show-current)
 [[ $current == "$branch" ]] || { echo "$app: checkout is on '$current', release branch is '$branch'" >&2; exit 1; }
 [[ -z $(git status --porcelain --untracked-files=no) ]] || { echo "$app: uncommitted changes" >&2; git status --short --untracked-files=no >&2; exit 1; }
-git fetch -q origin "$branch"
-if [[ $publish == 1 && $(git rev-parse HEAD) != $(git rev-parse "origin/$branch") ]]; then
-  echo "$app: HEAD is not pushed to origin/$branch (git push origin $branch)" >&2; exit 1
+source_git_repo=$(cfg sourceRepo)
+if [[ $source_git_repo != "local" ]]; then
+  git fetch -q origin "$branch"
+  if [[ $publish == 1 && $(git rev-parse HEAD) != $(git rev-parse "origin/$branch") ]]; then
+    echo "$app: HEAD is not pushed to origin/$branch (git push origin $branch)" >&2; exit 1
+  fi
 fi
 
 if [[ $build == ci ]]; then
@@ -183,6 +186,24 @@ case $app in
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;
+  duodeck)
+    real_dir=$(pwd -P)
+    derived="$real_dir/build/fork-release"
+    (cd "$real_dir" && xcodebuild -project DuoDeck.xcodeproj -scheme DuoDeck -configuration Release \
+      -destination 'generic/platform=iOS' -sdk iphoneos -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build) > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/DuoDeck.app" "$staging/Payload/DuoDeck.app"
+    # Pre-rename the ExtensionKit LockedCameraCapture extension for SideStore (same as SnapSwitch).
+    [[ -n ${DUODECK_SIDESTORE_TEAM:-} ]] || { echo "set DUODECK_SIDESTORE_TEAM in local/duodeck.env (SideStore team ID)" >&2; exit 1; }
+    capture="$staging/Payload/DuoDeck.app/Extensions/DuoDeckCaptureExtension.appex/Info.plist"
+    plutil -replace CFBundleIdentifier -string "$bundle.$DUODECK_SIDESTORE_TEAM.CaptureExtension" "$capture"
+    echo "capture extension: $(plutil -extract CFBundleIdentifier raw "$capture")"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
+    ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac
 
@@ -219,7 +240,7 @@ notes=$(mktemp)
 if [[ -n $source_git_repo && $source_git_repo != "$fork" ]]; then
   gh release create "$tag" "$ipa" -R "$fork" --title "$(cfg name) $version" --notes-file "$notes"
   git tag -f "$tag" HEAD
-  git push -q origin "refs/tags/$tag" || true
+  [[ $source_git_repo == "local" ]] || git push -q origin "refs/tags/$tag" || true
 else
   gh release create "$tag" "$ipa" -R "$fork" --target "$(git rev-parse HEAD)" --title "$(cfg name) $version" --notes-file "$notes"
   git fetch -q origin --tags

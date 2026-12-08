@@ -1,7 +1,7 @@
 {
   "name": "Mavskero Forks",
   "identifier": "io.github.mavskero.forks",
-  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi 个人构建",
+  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck 个人构建",
   "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
   "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
   "website": "https://github.com/Mavskero/sidestore-source",
@@ -511,6 +511,34 @@
       "versionDescription": "Kazumi (Mav) 3.1.6-mav.1（build 30106）\n\n基于上游 LinkPass888/Kazumi-Swift 3.1.6。\n\n**Changes**\n- release: 3.1.6 (#50)\n- release: 3.1.5 (#49)\n- release: 3.1.4 (#48)\n- docs: 3.1.3 更新日志补充软件源安装方式\n- docs: README 增加软件源安装方式\n- ci: 发布后通知 LinkPass 侧载源刷新\n- release: 3.1.3 (#44)\n- docs(changelog): 3.1.2 的时间表排序属小优化，从「新增」移到「优化」\n- release: 3.1.2 (#43)\n- release: 3.1.1 (#42)\n- release: 3.1.0 (#41)\n- release: 3.0.9 (#40)\n- release: 3.0.9 (#40)\n- release: 3.0.8\n- feat(player,download): 宽屏双栏布局、下载全局控制与播放器优化 (#38)\n- release: 3.0.7 (#33)\n- release: 3.0.6（弹幕检索、更新提示半屏卡片）\n- docs(readme): 版本徽章跟上 3.0.5\n- release: 3.0.5（Mac Catalyst、Bundle ID 变更、离线观看历史）\n- release: 3.0.4（编译警告归零、时间表首屏加速、去掉手动画中画按钮）\n- feat(player): 删掉顶栏手动画中画按钮\n- fix(ios): 主队列闭包装进 unchecked 盒子再递进 asyncAfter，消掉最后一条警告\n- chore(ios): 再清 5 条编译警告\n- ci: 官方 action 升到 Node 24 版本（checkout v7 / upload-artifact v7 / download-artifact v8）\n- chore(ios): 清掉剩下的 10 条编译警告，顺手修排队集能被勾选\n- chore(timeline): 去掉首屏计时打点\n- chore(timeline): 加冷启动计时打点，定位首屏一片灰占位卡片\n- perf(timeline): 冷启动首屏不再被时刻表和串行详情请求挡住\n- chore(ios): 清掉 iOS 26 弃用 API 的编译警告\n- release: 3.0.3\n- docs: README 致谢加入 AirBuild\n- release: 3.0.2 定稿（画中画、AirBuild 致谢、详情页标题折叠、音量键 HUD、播放器深色玻璃与双击分区）\n- fix(ios): 画中画起来后忽略迟到的失败、恢复回调不再主动关小窗\n- release: 版本号 3.0.2（project.yml + CHANGELOG + README 徽章）\n- fix(ios): 画中画启动失败后等画面恢复再拉一次小窗\n- docs: 奶茶换咖啡\n- docs: README 加爱发电支持入口\n- release: 版本号 3.0.1（project.yml + CHANGELOG + README 徽章）\n- fix(ios): 撤掉自绘导航栏底色，交回系统滚动边缘 .soft\n- fix(update): 检查更新与关于页链接改指新仓库名 Kazumi-iOS",
       "downloadURL": "https://github.com/Mavskero/Kazumi-Swift/releases/download/v3.1.6-mav.1/Kazumi-3.1.6-mav.1-unsigned.ipa",
       "size": 21513761
+    },
+    {
+      "name": "DuoDeck",
+      "bundleIdentifier": "com.duodeck.app",
+      "developerName": "Yukarii · Mavskero",
+      "subtitle": "拍摄键呼出的 Windows Phone 磁贴快启工作台 · iPhone Duo 适配",
+      "localizedDescription": "专为 iPhone Duo 拍摄键（Camera Control）打造的 Windows Phone 8 纯黑沉浸拼接风快启工作台：支持自定义程序与 URL Scheme 磁贴（内置微信扫一扫、支付宝付款/乘车码、高德、Obsidian、AI、SSH、快捷指令等 18 款预设与剪贴板静默直达）；全部工具与场景切换收入 iPhone Duo 侧边 Liquid Glass 图标栏，支持纯图标模式与左右手翻转；内嵌 2×2 实时取景与智能扫码动态磁贴（挂接 AVCaptureSession + AVCaptureEventInteraction 物理快门），完整支持锁屏拍摄键呼出与 Touch ID 接力跳转，并配备 WP8 3D 倾压、Turnstile 旋转门瀑布入场、120Hz 自由网格重排与 Hero 全屏取景过渡动画。在 设置 → 相机 → 相机控制 中选择 DuoDeck 即可绑定拍摄键。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/duodeck.png",
+      "tintColor": "#0078D7",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0-mav.1",
+          "buildVersion": "1",
+          "date": "2026-12-08T02:54:49Z",
+          "localizedDescription": "DuoDeck 1.0-mav.1（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: DuoDeck v1.0-mav.1 WP8 tile workbench for iPhone Duo Camera Control",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.1/DuoDeck-1.0-mav.1-unsigned.ipa",
+          "size": 973316,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "1.0-mav.1",
+      "buildVersion": "1",
+      "versionDate": "2026-12-08T02:54:49Z",
+      "versionDescription": "DuoDeck 1.0-mav.1（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: DuoDeck v1.0-mav.1 WP8 tile workbench for iPhone Duo Camera Control",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.1/DuoDeck-1.0-mav.1-unsigned.ipa",
+      "size": 973316
     }
   ],
   "news": []
