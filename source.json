@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.12",
+          "buildVersion": "43",
+          "date": "2026-12-08T02:02:19Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.12（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep only the Dynamics tab badge and hide the home bell badge",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.12/LiLite-1.0.26-mav.12-unsigned.ipa",
+          "size": 23622914,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.11",
           "buildVersion": "43",
           "date": "2026-12-08T01:19:56Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.8/LiLite-1.0.26-mav.8-unsigned.ipa",
           "size": 23608937,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.7",
-          "buildVersion": "43",
-          "date": "2026-12-03T23:39:31Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.7（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Quick edge-swipe Back no longer freezes the stack",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.7/LiLite-1.0.26-mav.7-unsigned.ipa",
-          "size": 23607493,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.11",
+      "version": "1.0.26-mav.12",
       "buildVersion": "43",
-      "versionDate": "2026-12-08T01:19:56Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.11（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep horizontal padding on stacked article, music, and match headers",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.11/LiLite-1.0.26-mav.11-unsigned.ipa",
-      "size": 23626173
+      "versionDate": "2026-12-08T02:02:19Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.12（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep only the Dynamics tab badge and hide the home bell badge",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.12/LiLite-1.0.26-mav.12-unsigned.ipa",
+      "size": 23622914
     },
     {
       "name": "抖音",
