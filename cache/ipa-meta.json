@@ -635,5 +635,12 @@
     "minOSVersion": "18.0",
     "updated_at": "2026-12-08T12:18:05Z",
     "version": "1.0-mav.9"
+  },
+  "RA_kwDOWK8rS84ysBvb": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.duodeck.app",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-08T12:39:07Z",
+    "version": "1.0-mav.10"
   }
 }

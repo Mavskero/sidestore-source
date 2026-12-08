@@ -524,6 +524,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.10",
+          "buildVersion": "1",
+          "date": "2026-12-08T12:39:09Z",
+          "localizedDescription": "DuoDeck 1.0-mav.10（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 保留锁屏冷启动首帧的磁贴底色并复用拍摄会话",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.10/DuoDeck-1.0-mav.10-unsigned.ipa",
+          "size": 1148843,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.9",
           "buildVersion": "1",
           "date": "2026-12-08T12:18:07Z",
@@ -558,23 +567,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.6/DuoDeck-1.0-mav.6-unsigned.ipa",
           "size": 1068473,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.5",
-          "buildVersion": "1",
-          "date": "2026-12-08T07:09:57Z",
-          "localizedDescription": "DuoDeck 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: iOS SpringBoard edit mode (jiggle, push-aside drag, border resize 1/16-1/2) & customizable Camera Control target",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.5/DuoDeck-1.0-mav.5-unsigned.ipa",
-          "size": 1078336,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.9",
+      "version": "1.0-mav.10",
       "buildVersion": "1",
-      "versionDate": "2026-12-08T12:18:07Z",
-      "versionDescription": "DuoDeck 1.0-mav.9（build 1），供 SideStore 签名安装。\n\n- 修复工作台设置按钮点按无反应的问题。\n- 锁屏侧栏新增解锁和设置入口，认证后可直接进入工作台或设置页。\n- 修正锁屏拍摄键的接力类型，已送达的第二次按键会在配置就绪后执行。\n- 调整锁屏启动时的取景框与磁贴加载，减少画面切换。\n\n设置和接力逻辑已通过模拟器回归测试。锁屏实体拍摄键、Touch ID 和启动闪烁仍待 Duo 真机验证。",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.9/DuoDeck-1.0-mav.9-unsigned.ipa",
-      "size": 1142896
+      "versionDate": "2026-12-08T12:39:09Z",
+      "versionDescription": "DuoDeck 1.0-mav.10（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 保留锁屏冷启动首帧的磁贴底色并复用拍摄会话",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.10/DuoDeck-1.0-mav.10-unsigned.ipa",
+      "size": 1148843
     },
     {
       "name": "GoldenNugget Mobile",
