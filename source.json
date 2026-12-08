@@ -524,6 +524,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.7",
+          "buildVersion": "1",
+          "date": "2026-12-08T08:54:36Z",
+          "localizedDescription": "DuoDeck 1.0-mav.7（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: eliminate long-press tap leak, indestructible Edit Mode jiggle, background resume flicker, and rapid Camera Control double-click",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.7/DuoDeck-1.0-mav.7-unsigned.ipa",
+          "size": 1109540,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.6",
           "buildVersion": "1",
           "date": "2026-12-08T08:13:45Z",
@@ -558,23 +567,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.3/DuoDeck-1.0-mav.3-unsigned.ipa",
           "size": 954295,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.2",
-          "buildVersion": "1",
-          "date": "2026-12-08T03:00:51Z",
-          "localizedDescription": "DuoDeck 1.0-mav.2（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: use ASCII CFBundleDisplayName in extensions for Apple Developer appIdName compatibility",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.2/DuoDeck-1.0-mav.2-unsigned.ipa",
-          "size": 973968,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.6",
+      "version": "1.0-mav.7",
       "buildVersion": "1",
-      "versionDate": "2026-12-08T08:13:45Z",
-      "versionDescription": "DuoDeck 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: minimalist lower Duo sidebar with 3-to-1 Liquid Glass morph and 350ms hover-dwell drag swap",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.6/DuoDeck-1.0-mav.6-unsigned.ipa",
-      "size": 1068473
+      "versionDate": "2026-12-08T08:54:36Z",
+      "versionDescription": "DuoDeck 1.0-mav.7（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: eliminate long-press tap leak, indestructible Edit Mode jiggle, background resume flicker, and rapid Camera Control double-click",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.7/DuoDeck-1.0-mav.7-unsigned.ipa",
+      "size": 1109540
     },
     {
       "name": "GoldenNugget Mobile",
