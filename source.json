@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.5",
+          "buildVersion": "1",
+          "date": "2026-12-09T15:32:15Z",
+          "localizedDescription": "方寸 Fangcun 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: make double-tap confirmation instant and snappy via widget fast cache",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.5/Fangcun-1.0-mav.5-unsigned.ipa",
+          "size": 478363780,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.4",
           "buildVersion": "1",
           "date": "2026-12-09T15:00:38Z",
@@ -486,12 +495,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.4",
+      "version": "1.0-mav.5",
       "buildVersion": "1",
-      "versionDate": "2026-12-09T15:00:38Z",
-      "versionDescription": "方寸 Fangcun 1.0-mav.4（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: add double-tap confirmation, 3x widget clarity/boundary fixes, and 5 GLASS EDITION widgets",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.4/Fangcun-1.0-mav.4-unsigned.ipa",
-      "size": 478333419
+      "versionDate": "2026-12-09T15:32:15Z",
+      "versionDescription": "方寸 Fangcun 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: make double-tap confirmation instant and snappy via widget fast cache",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.5/Fangcun-1.0-mav.5-unsigned.ipa",
+      "size": 478363780
     },
     {
       "name": "Kazumi (Mav)",
