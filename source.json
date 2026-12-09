@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.4",
+          "buildVersion": "1",
+          "date": "2026-12-09T15:00:38Z",
+          "localizedDescription": "方寸 Fangcun 1.0-mav.4（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: add double-tap confirmation, 3x widget clarity/boundary fixes, and 5 GLASS EDITION widgets",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.4/Fangcun-1.0-mav.4-unsigned.ipa",
+          "size": 478333419,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.3",
           "buildVersion": "1",
           "date": "2026-12-06T03:08:44Z",
@@ -477,12 +486,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.3",
+      "version": "1.0-mav.4",
       "buildVersion": "1",
-      "versionDate": "2026-12-06T03:08:44Z",
-      "versionDescription": "方寸 Fangcun 1.0-mav.3（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: ship full simple-edit font inventory in Sideload builds\n- ios: add modular native transparent widget support isolated to Sideload/Debug builds",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.3/Fangcun-1.0-mav.3-unsigned.ipa",
-      "size": 473854891
+      "versionDate": "2026-12-09T15:00:38Z",
+      "versionDescription": "方寸 Fangcun 1.0-mav.4（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: add double-tap confirmation, 3x widget clarity/boundary fixes, and 5 GLASS EDITION widgets",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.4/Fangcun-1.0-mav.4-unsigned.ipa",
+      "size": 478333419
     },
     {
       "name": "Kazumi (Mav)",
