@@ -102,7 +102,7 @@
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird · fork by Mavskero",
       "subtitle": "X 增强（NeoFreeBird）· 个人修改版",
-      "localizedDescription": "NeoFreeBird-sideloaded-X 的个人 fork：安卓式侧滑返回——从屏幕左/右边缘向内滑动，依次收起键盘、关闭侧边菜单/弹出页、返回上一页、回到首页，在首页回到时间线顶部并刷新，紧接着再滑一次退出（滑到返回点和刷新时都有震动）；推文评论里右侧滑逐级返回、左侧滑一次退出评论；宽屏分屏（如 iPhone Duo 内屏）里右侧滑在分屏内逐级返回、到底关闭分屏，左侧滑或从分屏左缘右滑直接关闭分屏，不再显示分屏的 ✕。原版滑动展开侧边菜单的手势已屏蔽（点头像仍可打开），设置 → General 可调边缘、宽度和震动。基于上游同版本的 sideloaded-X 安装包，只替换 tweak。登录页修复了 Google/Apple 登录按钮无反应和输入用户名时字符重复。版本号为 X 版本加 fork 序号，构建号为 NeoFreeBird fork 版本（例如 12.46.1.6 (7.4.0-mav.6)）；App 内上报给 X 的仍是原版本。",
+      "localizedDescription": "NeoFreeBird-sideloaded-X 的个人 fork：安卓式侧滑返回——从屏幕左/右边缘向内滑动，依次收起键盘、关闭侧边菜单/弹出页、返回上一页、回到首页，在首页回到时间线顶部并刷新，紧接着再滑一次退出（滑到返回点和刷新时都有震动）；推文 → 评论 → 楼中楼两侧都逐级返回；宽屏分屏（如 iPhone Duo 内屏）里右侧滑在分屏内逐级返回、到底关闭分屏，左侧滑或从分屏左缘右滑直接关闭分屏，不再显示分屏的 ✕。原版滑动展开侧边菜单的手势已屏蔽（点头像仍可打开），设置 → General 可调边缘、宽度和震动。基于上游同版本的 sideloaded-X 安装包，只替换 tweak。登录页修复了 Google/Apple 登录按钮无反应和输入用户名时字符重复。开启「关闭敏感内容警告」时，敏感账号和敏感帖子直接显示，不再要求去网页改设置。版本号为 X 版本加 fork 序号，构建号为 NeoFreeBird fork 版本（例如 12.46.1.6 (7.4.0-mav.6)）；App 内上报给 X 的仍是原版本。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/NeoFreeBird/v7/resources/x_icon_rounded.png",
       "tintColor": "#1D9BF0",
       "category": "social"
