@@ -648,8 +648,8 @@
       "name": "TikTok (InfiniTok)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "Mod4 · IPA Vault",
-      "subtitle": "TikTok 增强版 · InfiniTok 1.0.1",
-      "localizedDescription": "IPA Vault 打包的 TikTok 48.0.0，内置 Mod4 的 InfiniTok 1.0.1。打开 TikTok 的「设置和隐私」，在「账户」下进入 InfiniTok 设置。",
+      "subtitle": "InfiniTok 1.0.1 · iPhone Duo 全屏",
+      "localizedDescription": "基于 IPA Vault 打包的 TikTok 48.0.0，内置 Mod4 的 InfiniTok 1.0.1。打开 TikTok 的「设置和隐私」，在「账户」下进入 InfiniTok 设置。iOS 27.1 及以上可安装含 TikTokDuoFullscreen v5 的版本，支持 iPhone Duo 内屏全屏显示。",
       "iconURL": "https://tg.printedwaste.com/artwork/d0fb1c146ce7e0d7f321a0177f465a13f1c4b6bed6bb8c2845fa68d776f9f783",
       "category": "social",
       "appPermissions": {
@@ -696,6 +696,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "48.0.0.1",
+          "buildVersion": "480032",
+          "date": "2026-12-09",
+          "localizedDescription": "加入 TikTokDuoFullscreen v5，支持 iPhone Duo 内屏全屏显示。保留 TikTok 48.0.0 和 InfiniTok 1.0.1。",
+          "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/tiktok-48.0.0.1-duo-v5/TikTok-48.0.0.1-InfiniTok-1.0.1-DuoFullscreen-v5.ipa",
+          "size": 548392538,
+          "sha256": "ea94fcb39d847af7aae8a9d6f8b205f3d4e79d1977fb8c16bc2c2133412a20a4",
+          "minOSVersion": "27.1"
+        },
+        {
           "version": "48.0.0",
           "buildVersion": "480032",
           "date": "2026-12-01",
@@ -706,12 +716,12 @@
           "minOSVersion": "14.0"
         }
       ],
-      "version": "48.0.0",
+      "version": "48.0.0.1",
       "buildVersion": "480032",
-      "versionDate": "2026-12-01",
-      "versionDescription": "更新至 TikTok 48.0.0，内置 InfiniTok 1.0.1 和 OpenTikTok Safari 扩展。",
-      "downloadURL": "https://tg.printedwaste.com/download/ipavault/1615?v=4931851580958839072",
-      "size": 548731232
+      "versionDate": "2026-12-09",
+      "versionDescription": "加入 TikTokDuoFullscreen v5，支持 iPhone Duo 内屏全屏显示。保留 TikTok 48.0.0 和 InfiniTok 1.0.1。",
+      "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/tiktok-48.0.0.1-duo-v5/TikTok-48.0.0.1-InfiniTok-1.0.1-DuoFullscreen-v5.ipa",
+      "size": 548392538
     }
   ],
   "news": []

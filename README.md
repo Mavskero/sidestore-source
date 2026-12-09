@@ -1,6 +1,8 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源分发个人构建和上游发行版。源中固定提供 [GoldenNugget Mobile 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12) 和 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的 IPA 由 IPA Vault 提供。
+SideStore / AltStore 软件源分发个人构建和上游发行版。源中固定提供 [GoldenNugget Mobile 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12) 和 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的基础 IPA 由 IPA Vault 提供。
+
+TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或更高版本。SideStore 显示为 `48.0.0.1`，基础版本为 48.0.0。 [Duo 全屏构建](https://github.com/Mavskero/sidestore-source/releases/tag/tiktok-48.0.0.1-duo-v5)
 
 个人构建 / fork 修改版如下。
 
