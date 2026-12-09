@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.13",
+          "buildVersion": "43",
+          "date": "2026-12-09T10:22:01Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.13（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Open article and inline-image opus dynamics in ArticleReader and render inline picture resources",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.13/LiLite-1.0.26-mav.13-unsigned.ipa",
+          "size": 23641347,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.12",
           "buildVersion": "43",
           "date": "2026-12-08T02:02:19Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.9/LiLite-1.0.26-mav.9-unsigned.ipa",
           "size": 23611384,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.8",
-          "buildVersion": "43",
-          "date": "2026-12-04T04:28:50Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.8（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- A swipe never becomes a tap",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.8/LiLite-1.0.26-mav.8-unsigned.ipa",
-          "size": 23608937,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.12",
+      "version": "1.0.26-mav.13",
       "buildVersion": "43",
-      "versionDate": "2026-12-08T02:02:19Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.12（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep only the Dynamics tab badge and hide the home bell badge",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.12/LiLite-1.0.26-mav.12-unsigned.ipa",
-      "size": 23622914
+      "versionDate": "2026-12-09T10:22:01Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.13（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Open article and inline-image opus dynamics in ArticleReader and render inline picture resources",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.13/LiLite-1.0.26-mav.13-unsigned.ipa",
+      "size": 23641347
     },
     {
       "name": "抖音",
