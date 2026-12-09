@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.18",
+          "buildVersion": "32",
+          "date": "2026-12-09T11:15:04Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.18（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix player detail top bar, avatar ghosting, and tab bar safe-area overflow",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.18/hupuX-1.8.19-mav.18-unsigned.ipa",
+          "size": 7799936,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.17",
           "buildVersion": "32",
           "date": "2026-12-09T10:19:51Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.14/hupuX-1.8.19-mav.14-unsigned.ipa",
           "size": 7145586,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.13",
-          "buildVersion": "32",
-          "date": "2026-12-06T17:37:37Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.13（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Match score on one line; post page no longer jumps when scrolling back up",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.13/hupuX-1.8.19-mav.13-unsigned.ipa",
-          "size": 7118508,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.17",
+      "version": "1.8.19-mav.18",
       "buildVersion": "32",
-      "versionDate": "2026-12-09T10:19:51Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.17（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Native 6-tab player detail with sub-pages, live match clock, and short names in leaders",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.17/hupuX-1.8.19-mav.17-unsigned.ipa",
-      "size": 7776527
+      "versionDate": "2026-12-09T11:15:04Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.18（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix player detail top bar, avatar ghosting, and tab bar safe-area overflow",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.18/hupuX-1.8.19-mav.18-unsigned.ipa",
+      "size": 7799936
     },
     {
       "name": "方寸 Fangcun",
