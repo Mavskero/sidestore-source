@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.17",
+          "buildVersion": "32",
+          "date": "2026-12-09T10:19:51Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.17（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Native 6-tab player detail with sub-pages, live match clock, and short names in leaders",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.17/hupuX-1.8.19-mav.17-unsigned.ipa",
+          "size": 7776527,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.16",
           "buildVersion": "32",
           "date": "2026-12-08T03:01:59Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.13/hupuX-1.8.19-mav.13-unsigned.ipa",
           "size": 7118508,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.12",
-          "buildVersion": "32",
-          "date": "2026-12-06T16:30:32Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.12（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner screen: no blank list after closing the reading pane",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.12/hupuX-1.8.19-mav.12-unsigned.ipa",
-          "size": 7111702,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.16",
+      "version": "1.8.19-mav.17",
       "buildVersion": "32",
-      "versionDate": "2026-12-08T03:01:59Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.16（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Post page: no scroll jumps or blank space at the bottom; separate comment font size",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.16/hupuX-1.8.19-mav.16-unsigned.ipa",
-      "size": 7150359
+      "versionDate": "2026-12-09T10:19:51Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.17（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Native 6-tab player detail with sub-pages, live match clock, and short names in leaders",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.17/hupuX-1.8.19-mav.17-unsigned.ipa",
+      "size": 7776527
     },
     {
       "name": "方寸 Fangcun",

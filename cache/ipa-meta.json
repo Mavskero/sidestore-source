@@ -118,6 +118,13 @@
     "updated_at": "2026-12-04T16:59:35Z",
     "version": "1.8.19-mav.3"
   },
+  "RA_kwDOWCI7sc4y88nP": {
+    "buildVersion": "32",
+    "bundleIdentifier": "com.hupux.HupuX",
+    "minOSVersion": "26.5",
+    "updated_at": "2026-12-09T10:19:50Z",
+    "version": "1.8.19-mav.17"
+  },
   "RA_kwDOWCI7sc4yB5jj": {
     "buildVersion": "32",
     "bundleIdentifier": "com.hupux.HupuX",
