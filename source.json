@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.18",
+          "buildVersion": "7.4.0-mav.18",
+          "date": "2026-12-09T00:56:12Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.18 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.18 (7.4.0-mav.18)，X 运行时仍上报 ��\n\n**Changes**\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.18/NeoFreeBird-sideloaded-X_7.4.0-mav.18_12.46.1.ipa",
+          "size": 296131976,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.17",
           "buildVersion": "7.4.0-mav.17",
           "date": "2026-12-08T01:13:57Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.14/NeoFreeBird-sideloaded-X_7.4.0-mav.14_12.46.1.ipa",
           "size": 296124723,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.13",
-          "buildVersion": "7.4.0-mav.13",
-          "date": "2026-12-06T14:51:33Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.13 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.13 (7.4.0-mav.13)，X 运行时仍上报 ��\n\n**Changes**\n- Animate timeline text reflow while the tweet detail column slides in",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.13/NeoFreeBird-sideloaded-X_7.4.0-mav.13_12.46.1.ipa",
-          "size": 296124723,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.17",
-      "buildVersion": "7.4.0-mav.17",
-      "versionDate": "2026-12-08T01:13:57Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.17 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.17 (7.4.0-mav.17)，X 运行时仍上报 ��\n\n**Changes**\n- Route back swipes to the visible tweet column and wait for reply navigation",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.17/NeoFreeBird-sideloaded-X_7.4.0-mav.17_12.46.1.ipa",
-      "size": 296126964
+      "version": "12.46.1.18",
+      "buildVersion": "7.4.0-mav.18",
+      "versionDate": "2026-12-09T00:56:12Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.18 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.18 (7.4.0-mav.18)，X 运行时仍上报 ��\n\n**Changes**\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.18/NeoFreeBird-sideloaded-X_7.4.0-mav.18_12.46.1.ipa",
+      "size": 296131976
     },
     {
       "name": "PureTieba",
