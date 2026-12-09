@@ -1,6 +1,6 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源分发个人构建和官方发行版。GoldenNugget Mobile 固定为 [GoldensHQ 官方 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12)，由上游直接提供 IPA。
+SideStore / AltStore 软件源分发个人构建和上游发行版。源中固定提供 [GoldenNugget Mobile 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12) 和 [ASJTok 1.4.1（TikTok 47.6.0，构建号 476038）](https://github.com/asjrx/ASJTok/releases/tag/v1.4.1)，IPA 均由上游直接提供。
 
 个人构建 / fork 修改版如下。
 
