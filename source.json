@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.6",
+          "buildVersion": "1",
+          "date": "2026-12-09T15:50:40Z",
+          "localizedDescription": "方寸 Fangcun 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: persist widget fast cache for cold taps and enable WeatherKit + HealthKit/CoreMotion",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.6/Fangcun-1.0-mav.6-unsigned.ipa",
+          "size": 478451897,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.5",
           "buildVersion": "1",
           "date": "2026-12-09T15:32:15Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.2/Fangcun-1.0-mav.2-unsigned.ipa",
           "size": 473743064,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.1",
-          "buildVersion": "1",
-          "date": "2026-12-05T15:00:08Z",
-          "localizedDescription": "方寸 Fangcun 1.0-mav.1（build 1）\n\niOS 个人构建（全量字体 Release，未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- 新增「设置 → 调试工具 → 免会员调试」开关：本地一键解锁 PRO 会员或切换永久会员权益，桌面 WidgetKit 小组件同步生效，重启与 StoreKit 刷新均保持有效\n- 适配 SideStore 签名安装：动态解析重签后的 App Group 共享容器（兼容 App 与 Widget 扩展数据共享），Info.plist 使用 ASCII 显示名并将「方寸」放入 zh-Hans.lproj/InfoPlist.strings\n- 包含完整 531 款桌面组件模板、简易编辑、PRO 图层编辑器、刷新/数字滚动动效与全量随包编辑字体",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.1/Fangcun-1.0-mav.1-unsigned.ipa",
-          "size": 473608527,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.5",
+      "version": "1.0-mav.6",
       "buildVersion": "1",
-      "versionDate": "2026-12-09T15:32:15Z",
-      "versionDescription": "方寸 Fangcun 1.0-mav.5（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: make double-tap confirmation instant and snappy via widget fast cache",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.5/Fangcun-1.0-mav.5-unsigned.ipa",
-      "size": 478363780
+      "versionDate": "2026-12-09T15:50:40Z",
+      "versionDescription": "方寸 Fangcun 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: persist widget fast cache for cold taps and enable WeatherKit + HealthKit/CoreMotion",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.6/Fangcun-1.0-mav.6-unsigned.ipa",
+      "size": 478451897
     },
     {
       "name": "Kazumi (Mav)",

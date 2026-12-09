@@ -615,6 +615,13 @@
     "updated_at": "2026-12-09T15:32:13Z",
     "version": "1.0-mav.5"
   },
+  "RA_kwDOWIAOI84zBnlR": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.yukarii.widgetstudio",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-09T15:50:38Z",
+    "version": "1.0-mav.6"
+  },
   "RA_kwDOWIBGqM4x5bn8": {
     "buildVersion": "30106",
     "bundleIdentifier": "com.linkpass.kazumi",
