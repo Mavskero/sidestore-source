@@ -212,6 +212,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "12.46.1.19",
+          "buildVersion": "7.4.0-mav.19",
+          "date": "2026-12-09T09:59:05Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.19 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.19 (7.4.0-mav.19)，X 运行时仍上报 12.46.1。\n\n**Changes**\n- 开启「关闭敏感内容警告」时，敏感账号和敏感帖子直接显示：网页登录不会刷新 App 缓存的「显示敏感内容」设置，所以在网页里改了设置 App 里也没用，现在按已开启处理。\n- 分栏以外，评论和楼中楼左右两侧侧滑都逐级返回，不再一下子退回帖子列表。\n\n> GitHub 的 macOS 构建机连续两次排不到，这个包是在本机用同一套步骤（`make SIDELOADED=1` + `.github/fork/repack-ipa.sh`）编译打包的，代码就是本 Release 指向的提交。",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.19/NeoFreeBird-sideloaded-X_7.4.0-mav.19_12.46.1.ipa",
+          "size": 296134722,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "12.46.1.18",
           "buildVersion": "7.4.0-mav.18",
           "date": "2026-12-09T00:56:12Z",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.15/NeoFreeBird-sideloaded-X_7.4.0-mav.15_12.46.1.ipa",
           "size": 296129580,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.14",
-          "buildVersion": "7.4.0-mav.14",
-          "date": "2026-12-06T16:22:54Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.14 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.14 (7.4.0-mav.14)，X 运行时仍上报 ��\n\n**Changes**\n- Fix crash opening tweet details with Core Text paragraph styles",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.14/NeoFreeBird-sideloaded-X_7.4.0-mav.14_12.46.1.ipa",
-          "size": 296124723,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.18",
-      "buildVersion": "7.4.0-mav.18",
-      "versionDate": "2026-12-09T00:56:12Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.18 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.18 (7.4.0-mav.18)，X 运行时仍上报 ��\n\n**Changes**\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.18/NeoFreeBird-sideloaded-X_7.4.0-mav.18_12.46.1.ipa",
-      "size": 296131976
+      "version": "12.46.1.19",
+      "buildVersion": "7.4.0-mav.19",
+      "versionDate": "2026-12-09T09:59:05Z",
+      "versionDescription": "NeoFreeBird fork 7.4.0-mav.19 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.19 (7.4.0-mav.19)，X 运行时仍上报 12.46.1。\n\n**Changes**\n- 开启「关闭敏感内容警告」时，敏感账号和敏感帖子直接显示：网页登录不会刷新 App 缓存的「显示敏感内容」设置，所以在网页里改了设置 App 里也没用，现在按已开启处理。\n- 分栏以外，评论和楼中楼左右两侧侧滑都逐级返回，不再一下子退回帖子列表。\n\n> GitHub 的 macOS 构建机连续两次排不到，这个包是在本机用同一套步骤（`make SIDELOADED=1` + `.github/fork/repack-ipa.sh`）编译打包的，代码就是本 Release 指向的提交。",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.19/NeoFreeBird-sideloaded-X_7.4.0-mav.19_12.46.1.ipa",
+      "size": 296134722
     },
     {
       "name": "PureTieba",
