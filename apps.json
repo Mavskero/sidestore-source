@@ -308,19 +308,38 @@
       ]
     },
     {
-      "id": "asjtok",
-      "name": "TikTok (ASJTok)",
+      "id": "infinitok",
+      "name": "TikTok (InfiniTok)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "Ahmad Rashed",
-      "subtitle": "TikTok 增强版 · ASJTok 1.4.1",
-      "localizedDescription": "基于 TikTok 47.6.0 的 ASJTok 1.4.1，提供隐私、下载和播放设置。使用开发者提供的免越狱侧载包，已移除 TikTok 的 App 扩展。",
-      "iconURL": "https://ahmadrashed.com/icons/ipa/asjtiktok.png",
+      "developerName": "Mod4 · IPA Vault",
+      "subtitle": "TikTok 增强版 · InfiniTok 1.0.1",
+      "localizedDescription": "IPA Vault 打包的 TikTok 48.0.0，内置 Mod4 的 InfiniTok 1.0.1。打开 TikTok 的「设置和隐私」，在「账户」下进入 InfiniTok 设置。",
+      "iconURL": "https://tg.printedwaste.com/artwork/d0fb1c146ce7e0d7f321a0177f465a13f1c4b6bed6bb8c2845fa68d776f9f783",
       "category": "social",
       "appPermissions": {
         "entitlements": [
           "application-identifier",
           "aps-environment",
-          "com.apple.developer.team-identifier"
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.group-session",
+          "com.apple.developer.in-app-payments",
+          "com.apple.developer.in-app-payments-delegate",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.pass-type-identifiers",
+          "com.apple.developer.payment-pass-provisioning",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
         ],
         "privacy": {
           "NSAppleMusicUsageDescription": "To select sound from your library, allow us to access your Apple Music.",
@@ -340,14 +359,14 @@
       },
       "versions": [
         {
-          "version": "47.6.0",
-          "buildVersion": "476038",
-          "date": "2026-11-05T20:47:08Z",
-          "localizedDescription": "ASJTok 1.4.1 修复了评论发送、推荐页黑屏和 iOS 26 及以上版本打开部分菜单时的闪退。",
-          "downloadURL": "https://github.com/asjrx/ASJTok/releases/download/v1.4.1/ASJTok-1.4.1_47.6.0.ipa",
-          "size": 518393006,
-          "sha256": "cb1469662134513b9faaa8f517a4138538da807346e083b599968e8e836b9344",
-          "minOSVersion": "15.0"
+          "version": "48.0.0",
+          "buildVersion": "480032",
+          "date": "2026-12-01",
+          "localizedDescription": "更新至 TikTok 48.0.0，内置 InfiniTok 1.0.1 和 OpenTikTok Safari 扩展。",
+          "downloadURL": "https://tg.printedwaste.com/download/ipavault/1615?v=4931851580958839072",
+          "size": 548731232,
+          "sha256": "c2b9441ac3da73b1326199d35da906aa594a1471f70fd3258467788588c88b00",
+          "minOSVersion": "14.0"
         }
       ]
     }
