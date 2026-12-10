@@ -650,6 +650,13 @@
     "updated_at": "2026-12-10T01:12:02Z",
     "version": "1.0-mav.8"
   },
+  "RA_kwDOWIAOI84zK9uH": {
+    "buildVersion": "10",
+    "bundleIdentifier": "com.yukarii.widgetstudio",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-10T03:41:31Z",
+    "version": "1.0-mav.10"
+  },
   "RA_kwDOWIAOI84zKTgk": {
     "buildVersion": "9",
     "bundleIdentifier": "com.yukarii.widgetstudio",
