@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.12",
+          "buildVersion": "12",
+          "date": "2026-12-10T05:32:46Z",
+          "localizedDescription": "毛绒贴纸和澄境画廊默认整卡双击确认。第一次点毛绒贴纸，布偶向右歪头眨眼；第一次点澄境画廊，彩虹包掀开、短插销斜留在扣口。两张图都保留卡片的文字和玻璃底，约两秒后回到原图。有效期内第二次点同一张卡，会由桌面组件直接请求打开 Muse from Meta 或 Immich。\n\n四格启动台改用精简的作品配置处理冷启动点击，跨格改选和确认都按抵达扩展的次序处理。第二次点按可以直接启动目标。保留已有作品显式设置的动作和用户替换的图片。\n\n在 SideStore 刷新源后覆盖更新到 1.0-mav.12（build 12）。打开方寸一次，回到桌面试单点、两秒内再点、从目标 App 返回。四格启动台可另外试闲置后快双击，以及先点 A 再快速双击 B。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 包、两张点击态 PNG、应用标识与安装包摘要已校验。 | 单测及渲染 68 项通过，1 项联网测试跳过。两款图片组件在主屏分别打开对应 Bundle ID 的测试接收 App。四格改选确认中位数 54.5→12.7 毫秒，未验证冷态双击或首亮整体提速。 | 未验证，真实客户端和系统绘制时机待实测。 |\n\n确认有效期是两秒。模拟器这轮主屏恢复原图的取样区间分别为毛绒 2.7–3.6 秒、画廊 2.1–2.7 秒。",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.12/Fangcun-1.0-mav.12-unsigned.ipa",
+          "size": 482456408,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.11",
           "buildVersion": "11",
           "date": "2026-12-10T04:42:46Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.8/Fangcun-1.0-mav.8-unsigned.ipa",
           "size": 480547612,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.7",
-          "buildVersion": "1",
-          "date": "2026-12-09T17:11:56Z",
-          "localizedDescription": "方寸 Fangcun 1.0-mav.7（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: pixel-calibrate glass widgets, add App Store icons/AASA links, cut double-tap latency, and harden WeatherKit",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.7/Fangcun-1.0-mav.7-unsigned.ipa",
-          "size": 480627331,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.11",
-      "buildVersion": "11",
-      "versionDate": "2026-12-10T04:42:46Z",
-      "versionDescription": "四格启动台现在只在卡槽进入选中状态时亮起，去掉了首点按下和松手产生的额外闪烁。高亮到期、改选或确认时，从原来的峰值向底色淡出。亮起和变暗采用方向相反的 0.10 秒曲线。第二下确认直接请求打开目标 App。\n\n在 SideStore 刷新源，覆盖更新至 1.0-mav.11（build 11）。真机可分别试单点后等两秒、先点 A 再点 B、连点同一格后返回桌面。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA 已校验。 | 预览像素测试验证了淡出的中间亮度。主屏三次独立首点均只亮起一次，但录屏中退场仍可能直接从峰值跳到底色。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.11/Fangcun-1.0-mav.11-unsigned.ipa",
-      "size": 480669573
+      "version": "1.0-mav.12",
+      "buildVersion": "12",
+      "versionDate": "2026-12-10T05:32:46Z",
+      "versionDescription": "毛绒贴纸和澄境画廊默认整卡双击确认。第一次点毛绒贴纸，布偶向右歪头眨眼；第一次点澄境画廊，彩虹包掀开、短插销斜留在扣口。两张图都保留卡片的文字和玻璃底，约两秒后回到原图。有效期内第二次点同一张卡，会由桌面组件直接请求打开 Muse from Meta 或 Immich。\n\n四格启动台改用精简的作品配置处理冷启动点击，跨格改选和确认都按抵达扩展的次序处理。第二次点按可以直接启动目标。保留已有作品显式设置的动作和用户替换的图片。\n\n在 SideStore 刷新源后覆盖更新到 1.0-mav.12（build 12）。打开方寸一次，回到桌面试单点、两秒内再点、从目标 App 返回。四格启动台可另外试闲置后快双击，以及先点 A 再快速双击 B。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 包、两张点击态 PNG、应用标识与安装包摘要已校验。 | 单测及渲染 68 项通过，1 项联网测试跳过。两款图片组件在主屏分别打开对应 Bundle ID 的测试接收 App。四格改选确认中位数 54.5→12.7 毫秒，未验证冷态双击或首亮整体提速。 | 未验证，真实客户端和系统绘制时机待实测。 |\n\n确认有效期是两秒。模拟器这轮主屏恢复原图的取样区间分别为毛绒 2.7–3.6 秒、画廊 2.1–2.7 秒。",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.12/Fangcun-1.0-mav.12-unsigned.ipa",
+      "size": 482456408
     },
     {
       "name": "Kazumi (Mav)",
