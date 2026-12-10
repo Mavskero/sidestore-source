@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.9",
+          "buildVersion": "9",
+          "date": "2026-12-10T02:46:05Z",
+          "localizedDescription": "四格「直达应用坞」的音乐、播客、UU 远程、Reflix 现在都默认双击确认。第一次点按留在桌面，两秒内再点同一格，组件扩展直接请求系统启动对应 App。无需逐格配置或安装快捷指令。未设置过交互的旧作品继承新默认值，手动保存的设置优先。\n\n高亮按 0.1 秒升到峰值、随后渐隐至 2 秒设计。确认可以在渐隐期间执行。模拟器热缓存下，扩展处理首点和确认的中位数分别为 0.98 和 1.34 毫秒。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA，主 App 和扩展同为 build 9 | 32 项测试通过，1 项联网测试跳过。主屏双击 UU 和 Reflix 卡槽可直达相同应用标识的测试接收 App，方寸保持后台。Reflix 有一轮漏派第二次点击，复测通过。 | 未验证。请实测四款已安装的客户端，以及桌面高亮持续时间。 |\n\nSideStore 刷新源并覆盖更新到 1.0-mav.9，打开方寸一次，再回到桌面使用「直达应用坞」。如需查看全部默认属性，从图库添加该模板即可。",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.9/Fangcun-1.0-mav.9-unsigned.ipa",
+          "size": 480646715,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.8",
           "buildVersion": "1",
           "date": "2026-12-10T01:12:04Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.5/Fangcun-1.0-mav.5-unsigned.ipa",
           "size": 478363780,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.4",
-          "buildVersion": "1",
-          "date": "2026-12-09T15:00:38Z",
-          "localizedDescription": "方寸 Fangcun 1.0-mav.4（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: add double-tap confirmation, 3x widget clarity/boundary fixes, and 5 GLASS EDITION widgets",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.4/Fangcun-1.0-mav.4-unsigned.ipa",
-          "size": 478333419,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.8",
-      "buildVersion": "1",
-      "versionDate": "2026-12-10T01:12:04Z",
-      "versionDescription": "方寸 Fangcun 1.0-mav.8（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(ios): non-blocking double-tap peak-decay highlight, Altinn-DIN dock, and direct launch links",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.8/Fangcun-1.0-mav.8-unsigned.ipa",
-      "size": 480547612
+      "version": "1.0-mav.9",
+      "buildVersion": "9",
+      "versionDate": "2026-12-10T02:46:05Z",
+      "versionDescription": "四格「直达应用坞」的音乐、播客、UU 远程、Reflix 现在都默认双击确认。第一次点按留在桌面，两秒内再点同一格，组件扩展直接请求系统启动对应 App。无需逐格配置或安装快捷指令。未设置过交互的旧作品继承新默认值，手动保存的设置优先。\n\n高亮按 0.1 秒升到峰值、随后渐隐至 2 秒设计。确认可以在渐隐期间执行。模拟器热缓存下，扩展处理首点和确认的中位数分别为 0.98 和 1.34 毫秒。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA，主 App 和扩展同为 build 9 | 32 项测试通过，1 项联网测试跳过。主屏双击 UU 和 Reflix 卡槽可直达相同应用标识的测试接收 App，方寸保持后台。Reflix 有一轮漏派第二次点击，复测通过。 | 未验证。请实测四款已安装的客户端，以及桌面高亮持续时间。 |\n\nSideStore 刷新源并覆盖更新到 1.0-mav.9，打开方寸一次，再回到桌面使用「直达应用坞」。如需查看全部默认属性，从图库添加该模板即可。",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.9/Fangcun-1.0-mav.9-unsigned.ipa",
+      "size": 480646715
     },
     {
       "name": "Kazumi (Mav)",
