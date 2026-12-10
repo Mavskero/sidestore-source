@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.20",
+          "buildVersion": "32",
+          "date": "2026-12-10T03:51:41Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.20（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix zone swipe direction unit mismatch breaking horizontal tab swipe and vertical scroll",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.20/hupuX-1.8.19-mav.20-unsigned.ipa",
+          "size": 7810506,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.19",
           "buildVersion": "32",
           "date": "2026-12-10T01:58:21Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.16/hupuX-1.8.19-mav.16-unsigned.ipa",
           "size": 7150359,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.15",
-          "buildVersion": "32",
-          "date": "2026-12-08T01:22:55Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.15（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- No badges on the tab bar / side rail buttons",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.15/hupuX-1.8.19-mav.15-unsigned.ipa",
-          "size": 7145760,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.19",
+      "version": "1.8.19-mav.20",
       "buildVersion": "32",
-      "versionDate": "2026-12-10T01:58:21Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.19（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Add team zone horizontal tab swipe, disable mid-screen pop, and normalize circular player avatars",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.19/hupuX-1.8.19-mav.19-unsigned.ipa",
-      "size": 7809261
+      "versionDate": "2026-12-10T03:51:41Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.20（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix zone swipe direction unit mismatch breaking horizontal tab swipe and vertical scroll",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.20/hupuX-1.8.19-mav.20-unsigned.ipa",
+      "size": 7810506
     },
     {
       "name": "方寸 Fangcun",
