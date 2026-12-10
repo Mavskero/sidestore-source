@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.8",
+          "buildVersion": "1",
+          "date": "2026-12-10T01:12:04Z",
+          "localizedDescription": "方寸 Fangcun 1.0-mav.8（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(ios): non-blocking double-tap peak-decay highlight, Altinn-DIN dock, and direct launch links",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.8/Fangcun-1.0-mav.8-unsigned.ipa",
+          "size": 480547612,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.7",
           "buildVersion": "1",
           "date": "2026-12-09T17:11:56Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.4/Fangcun-1.0-mav.4-unsigned.ipa",
           "size": 478333419,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.3",
-          "buildVersion": "1",
-          "date": "2026-12-06T03:08:44Z",
-          "localizedDescription": "方寸 Fangcun 1.0-mav.3（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: ship full simple-edit font inventory in Sideload builds\n- ios: add modular native transparent widget support isolated to Sideload/Debug builds",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.3/Fangcun-1.0-mav.3-unsigned.ipa",
-          "size": 473854891,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.7",
+      "version": "1.0-mav.8",
       "buildVersion": "1",
-      "versionDate": "2026-12-09T17:11:56Z",
-      "versionDescription": "方寸 Fangcun 1.0-mav.7（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: pixel-calibrate glass widgets, add App Store icons/AASA links, cut double-tap latency, and harden WeatherKit",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.7/Fangcun-1.0-mav.7-unsigned.ipa",
-      "size": 480627331
+      "versionDate": "2026-12-10T01:12:04Z",
+      "versionDescription": "方寸 Fangcun 1.0-mav.8（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(ios): non-blocking double-tap peak-decay highlight, Altinn-DIN dock, and direct launch links",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.8/Fangcun-1.0-mav.8-unsigned.ipa",
+      "size": 480547612
     },
     {
       "name": "Kazumi (Mav)",
