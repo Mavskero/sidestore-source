@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.11",
+          "buildVersion": "11",
+          "date": "2026-12-10T04:42:46Z",
+          "localizedDescription": "四格启动台现在只在卡槽进入选中状态时亮起，去掉了首点按下和松手产生的额外闪烁。高亮到期、改选或确认时，从原来的峰值向底色淡出。亮起和变暗采用方向相反的 0.10 秒曲线。第二下确认直接请求打开目标 App。\n\n在 SideStore 刷新源，覆盖更新至 1.0-mav.11（build 11）。真机可分别试单点后等两秒、先点 A 再点 B、连点同一格后返回桌面。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA 已校验。 | 预览像素测试验证了淡出的中间亮度。主屏三次独立首点均只亮起一次，但录屏中退场仍可能直接从峰值跳到底色。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.11/Fangcun-1.0-mav.11-unsigned.ipa",
+          "size": 480669573,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.10",
           "buildVersion": "10",
           "date": "2026-12-10T03:52:44Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.7/Fangcun-1.0-mav.7-unsigned.ipa",
           "size": 480627331,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.6",
-          "buildVersion": "1",
-          "date": "2026-12-09T15:50:40Z",
-          "localizedDescription": "方寸 Fangcun 1.0-mav.6（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- ios: persist widget fast cache for cold taps and enable WeatherKit + HealthKit/CoreMotion",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.6/Fangcun-1.0-mav.6-unsigned.ipa",
-          "size": 478451897,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.10",
-      "buildVersion": "10",
-      "versionDate": "2026-12-10T03:52:44Z",
-      "versionDescription": "四格「直达应用坞」现在按系统送达顺序处理点按。第二下确认时立即清除选区并请求直开对应 App，全程无需等待高亮动画或打开方寸。第一下点亮当前格，点另一格时改选，确认有效期默认两秒。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA 已构建，主 App 与扩展的版本和默认卡槽已核对。 | 24 组同格双击，正确启动请求从上一版 9 组增至 21 组。新版收齐两下的 21 组全部发出正确请求。使用本地测试 App 代替 UU 远程和 Reflix。 | 未验证。 |\n\n从系统收到最后一次点击到发出正确启动请求，中位数由 52.4 毫秒缩短到 22.5 毫秒；目标 App 的冷启动另计。极快交替点击两个图标仍可能漏点。模拟器主屏有时迟画高亮，观察到两秒有效期结束后约一秒仍有余亮；从接收 App 返回后的稳定桌面已熄灭。\n\n在 SideStore 刷新源，覆盖更新到 1.0-mav.10（build 10），打开方寸一次。真机可连点同一图标两下，返回桌面后立刻改点另一格，再试交替点 UU 远程和 Reflix。请留意是否直达正确的 App，以及返回后有无残留高亮。",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.10/Fangcun-1.0-mav.10-unsigned.ipa",
-      "size": 480671314
+      "version": "1.0-mav.11",
+      "buildVersion": "11",
+      "versionDate": "2026-12-10T04:42:46Z",
+      "versionDescription": "四格启动台现在只在卡槽进入选中状态时亮起，去掉了首点按下和松手产生的额外闪烁。高亮到期、改选或确认时，从原来的峰值向底色淡出。亮起和变暗采用方向相反的 0.10 秒曲线。第二下确认直接请求打开目标 App。\n\n在 SideStore 刷新源，覆盖更新至 1.0-mav.11（build 11）。真机可分别试单点后等两秒、先点 A 再点 B、连点同一格后返回桌面。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA 已校验。 | 预览像素测试验证了淡出的中间亮度。主屏三次独立首点均只亮起一次，但录屏中退场仍可能直接从峰值跳到底色。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.11/Fangcun-1.0-mav.11-unsigned.ipa",
+      "size": 480669573
     },
     {
       "name": "Kazumi (Mav)",
