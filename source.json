@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.16",
+          "buildVersion": "16",
+          "date": "2026-12-10T12:41:34Z",
+          "localizedDescription": "主屏双击确认新增 1.5 秒宽限：系统换回原图的画面常比 2 秒截止时间晚出现。这段时间里卡片仍亮着，再点同一格会直接打开，不再当成重新选中。编辑器预览仍按设定的截止时间。四格启动台与图片卡的其余交互保持 1.0-mav.15。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.16（build 16）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 16。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。主屏实测第二下在 1.0–3.2 秒点下时 8/8 打开，3.8 秒和 4.4 秒 0/4 打开。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.16/Fangcun-1.0-mav.16-unsigned.ipa",
+          "size": 482460158,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.15",
           "buildVersion": "15",
           "date": "2026-12-10T09:31:57Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.12/Fangcun-1.0-mav.12-unsigned.ipa",
           "size": 482456408,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.11",
-          "buildVersion": "11",
-          "date": "2026-12-10T04:42:46Z",
-          "localizedDescription": "四格启动台现在只在卡槽进入选中状态时亮起，去掉了首点按下和松手产生的额外闪烁。高亮到期、改选或确认时，从原来的峰值向底色淡出。亮起和变暗采用方向相反的 0.10 秒曲线。第二下确认直接请求打开目标 App。\n\n在 SideStore 刷新源，覆盖更新至 1.0-mav.11（build 11）。真机可分别试单点后等两秒、先点 A 再点 B、连点同一格后返回桌面。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| arm64 IPA 已校验。 | 预览像素测试验证了淡出的中间亮度。主屏三次独立首点均只亮起一次，但录屏中退场仍可能直接从峰值跳到底色。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.11/Fangcun-1.0-mav.11-unsigned.ipa",
-          "size": 480669573,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.15",
-      "buildVersion": "15",
-      "versionDate": "2026-12-10T09:31:57Z",
-      "versionDescription": "毛绒贴纸和澄境画廊的点击图片改为一次切换，由系统直接渐变：淡入 0.35 秒，2 秒后淡回 0.5 秒。不再分段插入中间图，消除 1.0-mav.13 的跳帧感。布偶和画廊仍分别双击直开 Muse 和 Immich。\n\n四格启动台维持 1.0-mav.14 的按钮实现。实测首次高亮的耗时绝大部分来自系统派发和刷新，组件自身处理约 1 ms。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.15（build 15）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 15。 | iPhone 17 / iOS 27.2 上运行 46 项专项测试，45 项通过，1 项可选联网地图测试跳过。模拟器主屏不播放组件动画，淡入效果需在真机确认。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.15/Fangcun-1.0-mav.15-unsigned.ipa",
-      "size": 482456924
+      "version": "1.0-mav.16",
+      "buildVersion": "16",
+      "versionDate": "2026-12-10T12:41:34Z",
+      "versionDescription": "主屏双击确认新增 1.5 秒宽限：系统换回原图的画面常比 2 秒截止时间晚出现。这段时间里卡片仍亮着，再点同一格会直接打开，不再当成重新选中。编辑器预览仍按设定的截止时间。四格启动台与图片卡的其余交互保持 1.0-mav.15。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.16（build 16）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 16。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。主屏实测第二下在 1.0–3.2 秒点下时 8/8 打开，3.8 秒和 4.4 秒 0/4 打开。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.16/Fangcun-1.0-mav.16-unsigned.ipa",
+      "size": 482460158
     },
     {
       "name": "Kazumi (Mav)",
