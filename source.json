@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.21",
+          "buildVersion": "32",
+          "date": "2026-12-11T13:22:07Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.21（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Add wide-screen single-column layout option and refine player game-log table",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.21/hupuX-1.8.19-mav.21-unsigned.ipa",
+          "size": 7821474,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.20",
           "buildVersion": "32",
           "date": "2026-12-10T03:51:41Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.17/hupuX-1.8.19-mav.17-unsigned.ipa",
           "size": 7776527,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.16",
-          "buildVersion": "32",
-          "date": "2026-12-08T03:01:59Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.16（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Post page: no scroll jumps or blank space at the bottom; separate comment font size",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.16/hupuX-1.8.19-mav.16-unsigned.ipa",
-          "size": 7150359,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.20",
+      "version": "1.8.19-mav.21",
       "buildVersion": "32",
-      "versionDate": "2026-12-10T03:51:41Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.20（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix zone swipe direction unit mismatch breaking horizontal tab swipe and vertical scroll",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.20/hupuX-1.8.19-mav.20-unsigned.ipa",
-      "size": 7810506
+      "versionDate": "2026-12-11T13:22:07Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.21（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Add wide-screen single-column layout option and refine player game-log table",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.21/hupuX-1.8.19-mav.21-unsigned.ipa",
+      "size": 7821474
     },
     {
       "name": "方寸 Fangcun",
