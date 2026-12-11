@@ -276,6 +276,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.15-mav.16",
+          "buildVersion": "59",
+          "date": "2026-12-11T16:39:02Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.16（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.16/TiebaPure-1.4.15-mav.16-unsigned.ipa",
+          "size": 5342932,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15-mav.15",
           "buildVersion": "59",
           "date": "2026-12-06T13:46:07Z",
@@ -310,23 +319,14 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.12/TiebaPure-1.4.15-mav.12-unsigned.ipa",
           "size": 5287642,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.11",
-          "buildVersion": "59",
-          "date": "2026-12-05T13:34:23Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.11（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Fix crowded lines in replies that contain an emoticon",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.11/TiebaPure-1.4.15-mav.11-unsigned.ipa",
-          "size": 5284596,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.15",
+      "version": "1.4.15-mav.16",
       "buildVersion": "59",
-      "versionDate": "2026-12-06T13:46:07Z",
-      "versionDescription": "PureTieba 1.4.15-mav.15（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Animate Duo split list width smoothly without opacity flash",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.15/TiebaPure-1.4.15-mav.15-unsigned.ipa",
-      "size": 5324740
+      "versionDate": "2026-12-11T16:39:02Z",
+      "versionDescription": "PureTieba 1.4.15-mav.16（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.16/TiebaPure-1.4.15-mav.16-unsigned.ipa",
+      "size": 5342932
     },
     {
       "name": "SnapSwitch",
