@@ -148,12 +148,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "21.47.6.1",
-          "buildVersion": "1.2.1-mav.1",
-          "date": "2026-12-11T17:32:37Z",
-          "localizedDescription": "YTKACE fork 1.2.1-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.1 (1.2.1-mav.1)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.1/YTKACE_1.2.1-mav.1_YouTube_21.47.6.ipa",
-          "size": 143583894,
+          "version": "21.47.6.9",
+          "buildVersion": "1.2.1-mav.9",
+          "date": "2026-12-11T17:36:06Z",
+          "localizedDescription": "YTKACE fork 1.2.1-mav.9 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.9 (1.2.1-mav.9)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.9/YTKACE_1.2.1-mav.9_YouTube_21.47.6.ipa",
+          "size": 143583901,
           "minOSVersion": "17.0"
         },
         {
@@ -193,12 +193,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.1",
-      "buildVersion": "1.2.1-mav.1",
-      "versionDate": "2026-12-11T17:32:37Z",
-      "versionDescription": "YTKACE fork 1.2.1-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.1 (1.2.1-mav.1)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.1/YTKACE_1.2.1-mav.1_YouTube_21.47.6.ipa",
-      "size": 143583894
+      "version": "21.47.6.9",
+      "buildVersion": "1.2.1-mav.9",
+      "versionDate": "2026-12-11T17:36:06Z",
+      "versionDescription": "YTKACE fork 1.2.1-mav.9 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.9 (1.2.1-mav.9)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.9/YTKACE_1.2.1-mav.9_YouTube_21.47.6.ipa",
+      "size": 143583901
     },
     {
       "name": "NeoFreeBird X (Mav)",
