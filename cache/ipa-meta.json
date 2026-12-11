@@ -104,6 +104,13 @@
     "updated_at": "2026-12-11T13:48:47Z",
     "version": "1.0.26-mav.15"
   },
+  "RA_kwDOWC-5WM4zorl0": {
+    "buildVersion": "43",
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-11T16:52:11Z",
+    "version": "1.0.26-mav.16"
+  },
   "RA_kwDOWCI7sc4x4lf-": {
     "buildVersion": "32",
     "bundleIdentifier": "com.hupux.HupuX",
