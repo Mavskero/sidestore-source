@@ -503,6 +503,34 @@
       "size": 482459006
     },
     {
+      "name": "方寸 Lite",
+      "bundleIdentifier": "com.yukarii.widgetstudio.lite",
+      "developerName": "Yukarii · Mavskero",
+      "subtitle": "方寸瘦身版：仅含 iOS 玻璃系列组件，可与完整版并存",
+      "localizedDescription": "方寸（纸间工坊）iOS 瘦身版：只含 iOS 玻璃系列组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板，安装包约 104 MB。代码与同版本号的方寸完整版相同，使用独立的 Bundle ID 与 App Group，可以和完整版同时安装，作品与桌面组件状态互不共享。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
+      "tintColor": "#CEDA9A",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0-mav.17",
+          "buildVersion": "17",
+          "date": "2026-12-11T11:18:41Z",
+          "localizedDescription": "方寸 Lite：方寸的瘦身版，只含 iOS 玻璃系列 5 款组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板。安装包约 104 MB（完整版 482 MB）。代码与方寸 1.0-mav.17 相同，包括毛绒与画廊新的图片切换。\n\nLite 版是独立 App（`com.yukarii.widgetstudio.lite`），可以和完整版同时安装。作品和桌面组件状态不与完整版互通，需要在桌面重新添加组件。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17，两份目录各 5 款，字体与图片引用无缺失。 | 同一份代码的完整版在 iPhone 17 / iOS 27.2 上跑 51 项专项测试：50 项通过，1 项可选联网地图测试跳过。玻璃版模拟器构建可正常打开，首页显示 1 个主题、5 款组件。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/lite-v1.0-mav.17/FangcunLite-1.0-mav.17-unsigned.ipa",
+          "size": 103522977,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "1.0-mav.17",
+      "buildVersion": "17",
+      "versionDate": "2026-12-11T11:18:41Z",
+      "versionDescription": "方寸 Lite：方寸的瘦身版，只含 iOS 玻璃系列 5 款组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板。安装包约 104 MB（完整版 482 MB）。代码与方寸 1.0-mav.17 相同，包括毛绒与画廊新的图片切换。\n\nLite 版是独立 App（`com.yukarii.widgetstudio.lite`），可以和完整版同时安装。作品和桌面组件状态不与完整版互通，需要在桌面重新添加组件。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17，两份目录各 5 款，字体与图片引用无缺失。 | 同一份代码的完整版在 iPhone 17 / iOS 27.2 上跑 51 项专项测试：50 项通过，1 项可选联网地图测试跳过。玻璃版模拟器构建可正常打开，首页显示 1 个主题、5 款组件。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/lite-v1.0-mav.17/FangcunLite-1.0-mav.17-unsigned.ipa",
+      "size": 103522977
+    },
+    {
       "name": "Kazumi (Mav)",
       "bundleIdentifier": "com.linkpass.kazumi",
       "developerName": "LinkPass888 · fork by Mavskero",
