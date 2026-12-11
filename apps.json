@@ -202,6 +202,31 @@
       "category": "utilities"
     },
     {
+      "id": "fangcun-lite",
+      "dir": "forks/Fangcun",
+      "fork": "Mavskero/fangcun-ios",
+      "sourceRepo": "Mavskero/harmony-kwgt",
+      "releaseBranch": "komponent-atomic-layers",
+      "baseVersion": "1.0",
+      "versionKind": "info-plist",
+      "versionFiles": [
+        "ios/Config/App.plist",
+        "ios/Config/Widgets.plist"
+      ],
+      "build": "local",
+      "assetPattern": "^FangcunLite-.+\\.ipa$",
+      "tagPattern": "^lite-v.+-mav\\.\\d+$",
+      "versionSource": "ipa",
+      "name": "方寸 Lite",
+      "bundleIdentifier": "com.yukarii.widgetstudio.lite",
+      "developerName": "Yukarii · Mavskero",
+      "subtitle": "方寸瘦身版：仅含 iOS 玻璃系列组件，可与完整版并存",
+      "localizedDescription": "方寸（纸间工坊）iOS 瘦身版：只含 iOS 玻璃系列组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板，安装包约 104 MB。代码与同版本号的方寸完整版相同，使用独立的 Bundle ID 与 App Group，可以和完整版同时安装，作品与桌面组件状态互不共享。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
+      "tintColor": "#CEDA9A",
+      "category": "utilities"
+    },
+    {
       "id": "kazumi",
       "dir": "forks/Kazumi",
       "fork": "Mavskero/Kazumi-Swift",

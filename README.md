@@ -16,6 +16,7 @@ TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或�
 | SnapSwitch | [Mavskero/SnapSwitch](https://github.com/Mavskero/SnapSwitch) | kylewhirl/SnapSwitch | 本机 `scripts/release.sh snapswitch` |
 | hupuX | [Mavskero/hupuX](https://github.com/Mavskero/hupuX) | bidabrain/hupuX | 本机 `scripts/release.sh hupux` |
 | 方寸 Fangcun | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios) | 自研（源码私有：`Mavskero/harmony-kwgt`） | 本机 `scripts/release.sh fangcun` |
+| 方寸 Lite | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios)（`lite-v*` 标签） | 自研（同上，只含 iOS 玻璃系列组件） | 本机构建，见源码仓库 `docs/ios-port/lite-variant.md` |
 | Kazumi | [Mavskero/Kazumi-Swift](https://github.com/Mavskero/Kazumi-Swift) | LinkPass888/Kazumi-Swift | 本机 `scripts/release.sh kazumi` |
 | SideStore | [Mavskero/SideStore](https://github.com/Mavskero/SideStore) | SideStore/SideStore（`develop` 分支） | 本机 `scripts/release.sh sidestore` |
 
@@ -45,6 +46,7 @@ fork 改代码 ──► fork_version.py bump ──► push ──► 构建 IP
 - bundle ID 与上游一致（`com.liuliuya.PiliNative`、`me.rrmm.douduo`、`com.google.ios.youtube`、`com.atebits.Tweetie2`、`com.kylewhirl.SnapSwitch`、`com.hupux.HupuX`、`com.linkpass.kazumi`），
   所以 SideStore 会把已装的 App 原地更新，登录状态保留。
   例外是 TiebaPure：fork 用自己的 `io.github.mavskero.tiebapure`，可以和上游官方包同时安装。
+  方寸 Lite 用 `com.yukarii.widgetstudio.lite` 和独立的 App Group，可以和方寸完整版同时安装。
 - **扩展 / App 的显示名要有 ASCII 版本**：SideStore 用「App 名 + 扩展名」给扩展注册 App ID，旧版 SideStore 不转写中文，
   名字里有中文 Apple 会拒绝，安装报「Bundle identifier unavailable」（TiebaPure 的「用 TiebaPure 打开」就踩过）。
   Info.plist 里写英文名，中文放 `zh-Hans.lproj/InfoPlist.strings`。
