@@ -148,6 +148,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.1",
+          "buildVersion": "1.2.1-mav.1",
+          "date": "2026-12-11T17:32:37Z",
+          "localizedDescription": "YTKACE fork 1.2.1-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.1 (1.2.1-mav.1)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.1/YTKACE_1.2.1-mav.1_YouTube_21.47.6.ipa",
+          "size": 143583894,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.8",
           "buildVersion": "1.2.0-mav.8",
           "date": "2026-12-05T18:46:03Z",
@@ -182,23 +191,14 @@
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.5/YTKACE_1.2.0-mav.5_YouTube_21.47.6.ipa",
           "size": 143560709,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.4",
-          "buildVersion": "1.2.0-mav.4",
-          "date": "2026-12-03T07:14:02Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.4 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.4 (1.2.0-mav.4)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Clear the back swipe when the finger it follows is gone, and log why a swipe is refused",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.4/YTKACE_1.2.0-mav.4_YouTube_21.47.6.ipa",
-          "size": 143558508,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.8",
-      "buildVersion": "1.2.0-mav.8",
-      "versionDate": "2026-12-05T18:46:03Z",
-      "versionDescription": "YTKACE fork 1.2.0-mav.8 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.8 (1.2.0-mav.8)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Edge back: \"swipe back again to exit\" only on the very next touch",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.8/YTKACE_1.2.0-mav.8_YouTube_21.47.6.ipa",
-      "size": 143571365
+      "version": "21.47.6.1",
+      "buildVersion": "1.2.1-mav.1",
+      "versionDate": "2026-12-11T17:32:37Z",
+      "versionDescription": "YTKACE fork 1.2.1-mav.1 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.1 (1.2.1-mav.1)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.1/YTKACE_1.2.1-mav.1_YouTube_21.47.6.ipa",
+      "size": 143583894
     },
     {
       "name": "NeoFreeBird X (Mav)",
@@ -211,6 +211,15 @@
       "category": "social",
       "screenshots": [],
       "versions": [
+        {
+          "version": "12.51.1",
+          "buildVersion": "7.4.2-mav.1",
+          "date": "2026-12-11T17:31:49Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.2-mav.1 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.1 (7.4.2-mav.1)，X 运行时仍上报 12.51。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Show sensitive accounts with warnings off; back one page from either edge\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.1/NeoFreeBird-sideloaded-X_7.4.2-mav.1_12.51.ipa",
+          "size": 268540805,
+          "minOSVersion": "15.4"
+        },
         {
           "version": "12.46.1.19",
           "buildVersion": "7.4.0-mav.19",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.16/NeoFreeBird-sideloaded-X_7.4.0-mav.16_12.46.1.ipa",
           "size": 296126856,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.15",
-          "buildVersion": "7.4.0-mav.15",
-          "date": "2026-12-06T17:02:35Z",
-          "localizedDescription": "基于上游 NeoFreeBird/app 7.4.0 的侧载版 X。SideStore 显示为 12.46.1.15（7.4.0-mav.15）。\n\n打开帖子详情时，左栏会在侧栏滑入前按窄栏宽度重新测量行高，并让头像、正文和后续帖子随分栏过渡。过渡画面排除仍在退出的旧帖和操作栏，避免在下一行重复显示或在侧栏停稳后再次跳动。\n\n已在 iPhone Duo 模拟器覆盖旧行残留、行高延迟更新、富文本、连续开关和动画中断。",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.15/NeoFreeBird-sideloaded-X_7.4.0-mav.15_12.46.1.ipa",
-          "size": 296129580,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1.19",
-      "buildVersion": "7.4.0-mav.19",
-      "versionDate": "2026-12-09T09:59:05Z",
-      "versionDescription": "NeoFreeBird fork 7.4.0-mav.19 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.19 (7.4.0-mav.19)，X 运行时仍上报 12.46.1。\n\n**Changes**\n- 开启「关闭敏感内容警告」时，敏感账号和敏感帖子直接显示：网页登录不会刷新 App 缓存的「显示敏感内容」设置，所以在网页里改了设置 App 里也没用，现在按已开启处理。\n- 分栏以外，评论和楼中楼左右两侧侧滑都逐级返回，不再一下子退回帖子列表。\n\n> GitHub 的 macOS 构建机连续两次排不到，这个包是在本机用同一套步骤（`make SIDELOADED=1` + `.github/fork/repack-ipa.sh`）编译打包的，代码就是本 Release 指向的提交。",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.19/NeoFreeBird-sideloaded-X_7.4.0-mav.19_12.46.1.ipa",
-      "size": 296134722
+      "version": "12.51.1",
+      "buildVersion": "7.4.2-mav.1",
+      "versionDate": "2026-12-11T17:31:49Z",
+      "versionDescription": "NeoFreeBird fork 7.4.2-mav.1 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.1 (7.4.2-mav.1)，X 运行时仍上报 12.51。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Show sensitive accounts with warnings off; back one page from either edge\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.1/NeoFreeBird-sideloaded-X_7.4.2-mav.1_12.51.ipa",
+      "size": 268540805
     },
     {
       "name": "PureTieba",
