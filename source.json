@@ -760,6 +760,16 @@
           "size": 548731232,
           "sha256": "c2b9441ac3da73b1326199d35da906aa594a1471f70fd3258467788588c88b00",
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.6.0",
+          "buildVersion": "476038",
+          "date": "2026-11-05T20:47:08Z",
+          "localizedDescription": "ASJTok 1.4.1（TikTok 47.6.0），用于对比测试：在这里安装旧版，看看点进 up 主主页能不能正常加载。已移除 TikTok 的 App 扩展，不含 Duo 全屏补丁。",
+          "downloadURL": "https://github.com/asjrx/ASJTok/releases/download/v1.4.1/ASJTok-1.4.1_47.6.0.ipa",
+          "size": 518393006,
+          "sha256": "cb1469662134513b9faaa8f517a4138538da807346e083b599968e8e836b9344",
+          "minOSVersion": "15.0"
         }
       ],
       "version": "48.0.0.1",
