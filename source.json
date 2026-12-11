@@ -84,6 +84,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.3.0-mav.1",
+          "buildVersion": "139",
+          "date": "2026-12-11T16:42:10Z",
+          "localizedDescription": "抖音 2.3.0-mav.1（build 139）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
+          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.1/DouDuo-2.3.0-mav.1-unsigned.ipa",
+          "size": 23080277,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.0.6-mav.6",
           "buildVersion": "139",
           "date": "2026-12-05T14:26:42Z",
@@ -118,23 +127,14 @@
           "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.3/DouDuo-2.0.6-mav.3-unsigned.ipa",
           "size": 23019469,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.6-mav.2",
-          "buildVersion": "139",
-          "date": "2026-12-02T17:57:29Z",
-          "localizedDescription": "DouDuo 的个人 fork，基于上游 [2.0.6](https://github.com/81199000/DouDuo)（build 139）。\n\n- iOS 主屏幕显示「抖音」，图标使用 [App Store 原图](https://apps.apple.com/cn/app/id1142110895)。",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.2/DouDuo-2.0.6-mav.2-unsigned.ipa",
-          "size": 23006031,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.6-mav.6",
+      "version": "2.3.0-mav.1",
       "buildVersion": "139",
-      "versionDate": "2026-12-05T14:26:42Z",
-      "versionDescription": "抖音 2.0.6-mav.6（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Edge swipe closes the comments, from either side",
-      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.6/DouDuo-2.0.6-mav.6-unsigned.ipa",
-      "size": 23049593
+      "versionDate": "2026-12-11T16:42:10Z",
+      "versionDescription": "抖音 2.3.0-mav.1（build 139）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
+      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.1/DouDuo-2.3.0-mav.1-unsigned.ipa",
+      "size": 23080277
     },
     {
       "name": "YouTube",

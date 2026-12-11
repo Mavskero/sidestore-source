@@ -293,6 +293,13 @@
     "updated_at": "2026-12-04T13:07:07Z",
     "version": "2.0.6-mav.5"
   },
+  "RA_kwDOWDCSPs4zoi3Z": {
+    "buildVersion": "139",
+    "bundleIdentifier": "me.rrmm.douduo",
+    "minOSVersion": "26.0",
+    "updated_at": "2026-12-11T16:42:08Z",
+    "version": "2.3.0-mav.1"
+  },
   "RA_kwDOWDhLcM4x8APl": {
     "buildVersion": "1.2.0-mav.8",
     "bundleIdentifier": "com.google.ios.youtube",
