@@ -450,6 +450,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.17",
+          "buildVersion": "17",
+          "date": "2026-12-11T03:08:00Z",
+          "localizedDescription": "毛绒贴纸和澄境画廊的图片切换不再在中间变暗或闪烁：选中图盖在原图上淡入，原图保持不透明，被盖住后才撤掉；切回时原图先回到下层，选中图再淡出。淡入从 0.35 秒缩短到 0.25 秒，切回从 0.5 秒缩短到 0.3 秒。主屏 1.5 秒确认宽限和四格启动台保持 1.0-mav.16。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.17（build 17）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。App 内像素测试确认切换过程中重叠处保持不透明，只属于原图的边缘在新图淡入期间保持原色。模拟器主屏不播放组件动画。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.17/Fangcun-1.0-mav.17-unsigned.ipa",
+          "size": 482459006,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.16",
           "buildVersion": "16",
           "date": "2026-12-10T12:41:34Z",
@@ -484,23 +493,14 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.13/Fangcun-1.0-mav.13-unsigned.ipa",
           "size": 482490984,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.12",
-          "buildVersion": "12",
-          "date": "2026-12-10T05:32:46Z",
-          "localizedDescription": "毛绒贴纸和澄境画廊默认整卡双击确认。第一次点毛绒贴纸，布偶向右歪头眨眼；第一次点澄境画廊，彩虹包掀开、短插销斜留在扣口。两张图都保留卡片的文字和玻璃底，约两秒后回到原图。有效期内第二次点同一张卡，会由桌面组件直接请求打开 Muse from Meta 或 Immich。\n\n四格启动台改用精简的作品配置处理冷启动点击，跨格改选和确认都按抵达扩展的次序处理。第二次点按可以直接启动目标。保留已有作品显式设置的动作和用户替换的图片。\n\n在 SideStore 刷新源后覆盖更新到 1.0-mav.12（build 12）。打开方寸一次，回到桌面试单点、两秒内再点、从目标 App 返回。四格启动台可另外试闲置后快双击，以及先点 A 再快速双击 B。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 包、两张点击态 PNG、应用标识与安装包摘要已校验。 | 单测及渲染 68 项通过，1 项联网测试跳过。两款图片组件在主屏分别打开对应 Bundle ID 的测试接收 App。四格改选确认中位数 54.5→12.7 毫秒，未验证冷态双击或首亮整体提速。 | 未验证，真实客户端和系统绘制时机待实测。 |\n\n确认有效期是两秒。模拟器这轮主屏恢复原图的取样区间分别为毛绒 2.7–3.6 秒、画廊 2.1–2.7 秒。",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.12/Fangcun-1.0-mav.12-unsigned.ipa",
-          "size": 482456408,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.16",
-      "buildVersion": "16",
-      "versionDate": "2026-12-10T12:41:34Z",
-      "versionDescription": "主屏双击确认新增 1.5 秒宽限：系统换回原图的画面常比 2 秒截止时间晚出现。这段时间里卡片仍亮着，再点同一格会直接打开，不再当成重新选中。编辑器预览仍按设定的截止时间。四格启动台与图片卡的其余交互保持 1.0-mav.15。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.16（build 16）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 16。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。主屏实测第二下在 1.0–3.2 秒点下时 8/8 打开，3.8 秒和 4.4 秒 0/4 打开。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.16/Fangcun-1.0-mav.16-unsigned.ipa",
-      "size": 482460158
+      "version": "1.0-mav.17",
+      "buildVersion": "17",
+      "versionDate": "2026-12-11T03:08:00Z",
+      "versionDescription": "毛绒贴纸和澄境画廊的图片切换不再在中间变暗或闪烁：选中图盖在原图上淡入，原图保持不透明，被盖住后才撤掉；切回时原图先回到下层，选中图再淡出。淡入从 0.35 秒缩短到 0.25 秒，切回从 0.5 秒缩短到 0.3 秒。主屏 1.5 秒确认宽限和四格启动台保持 1.0-mav.16。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.17（build 17）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。App 内像素测试确认切换过程中重叠处保持不透明，只属于原图的边缘在新图淡入期间保持原色。模拟器主屏不播放组件动画。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.17/Fangcun-1.0-mav.17-unsigned.ipa",
+      "size": 482459006
     },
     {
       "name": "Kazumi (Mav)",
