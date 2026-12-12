@@ -39,13 +39,14 @@
    - 先临时放开（`turning`），等场景跟过去（`sceneTurned`）再锁回；1.5 秒没跟过去就放弃，重新锁住。
    - 预测目标方向要用「手机方向 → 屏幕方向」的偏移：Duo 内屏和机身差 90°，按内 / 外屏分别学习。
    - **只在场景没被锁、能跟着手机转时学习**；被锁住时学到的偏移会差 90°，之后竖着拿会被当成横屏而误放开。
+   - **启动时学一次**：场景启动时朝向就是手机拿着的方向，这是「一启动就锁住」时唯一能学偏移的机会。开始监听方向后，第一条方向通知通常比异步的学习块先到并记下 `lastDevice`，学习块不能因此跳过，否则偏移永远是 -1，锁着时左右翻转永远不跟随（2026-12-12 YouTube 日志发现）。
 7. **半圈动画**：横屏左 ↔ 右尺寸不变，系统直接跳过去。放开锁之前先把窗口淡出（0.08 s），跳完在 `viewWillTransition` 里把窗口从反方向转回来（0.5 s）并淡入；0.6 s 内没跳就只淡入。开启「减弱动态效果」时不转。
 8. 切回前台发现朝向不允许时，仍然调用一次 `requestGeometryUpdate`：内屏会被拒，iPad 全屏时可能生效。这次转向不能拿来学习偏移。
 
 ## 各 App 的实现位置
 
 Swift 四个 App 的 `InnerScreenRotation.swift` 内容一致（PureTieba / DouDuo / hupuX 三份完全相同，可直接复制）；LiLite 是原始版本，和全屏播放的方向请求合在一起，在 `FullscreenPresentation.swift` 里。
-ObjC 两个 tweak 的 `InnerScreenRotation.{h,m/mm}` 也完全相同（YTKACE 用 `.mm`），各自只多一个读设置的胶水文件。
+ObjC 两个 tweak 的 `InnerScreenRotation.{h,m/mm}` 也完全相同（YTKACE 用 `.mm`），各自只多一个读设置的胶水文件。启动时环境变量 `ISR_TRACE=1` 会把锁定的问答过程打到 stderr（`devicectl device process launch --console -e '{"ISR_TRACE":"1"}'`）。
 
 | App | 实现 | 设置界面 | 键（默认值） |
 | --- | --- | --- | --- |
@@ -65,15 +66,20 @@ PureTieba 最低支持 iOS 16.4，设置里的 `onChange` 用单参数的旧写�
 1. 复制对应语言的共享实现（Swift：PureTieba 的 `InnerScreenRotation.swift`；ObjC：NeoFreeBird 的 `InnerScreenRotation.{h,m}`），启动时调用一次安装函数。
 2. 设置里加「内屏自动旋转」三选一，默认仅横屏，改动后立即生效（Swift 调 `InnerScreenRotation.refreshAll()`）；脚注写明第 1 节的已知限制。
 3. 冷启动测一次：App 要能进主页（不卡 logo）。
-4. 检查 App 自己有没有覆盖 `prefersInterfaceOrientationLocked`，或者自己用 `requestGeometryUpdate` 控制全屏方向，避免和这套逻辑打架。
-5. 在 iPhone Duo 真机内屏上过一遍：
+4. 检查 Info.plist 有没有 iPhone 的 `UISupportedInterfaceOrientations`。锁定由系统执行，系统只能读 Info.plist；YouTube 原包只有 `~ipad` 的列表，锁定在内屏不生效，YTKACE 打包时补上了同样的四个方向（`Scripts/sideload-repack.sh`）。
+5. 检查 App 自己有没有覆盖 `prefersInterfaceOrientationLocked`，或者自己用 `requestGeometryUpdate` 控制全屏方向，避免和这套逻辑打架。
+6. 在 iPhone Duo 真机内屏上过一遍：
    - 横屏左 ↔ 右翻转有动画；
    - 竖着拿时进出全屏、点开页面、弹出页都不变竖；
    - 外屏行为不变。
-6. 把这个 App 加进上面的「各 App 的实现位置」表。
+7. 把这个 App 加进上面的「各 App 的实现位置」表。
 
 ## 变更记录
 
+- 2026-12-12（YTKACE 1.2.1-mav.11、NeoFreeBird 7.4.2-mav.3、LiLite 1.0.26-mav.17、PureTieba 1.4.15-mav.17、DouDuo 2.3.0-mav.3、hupuX 1.8.19-mav.23）：
+  - YouTube 内屏锁定不生效：Info.plist 补 iPhone 的 `UISupportedInterfaceOrientations`（推断的原因，见清单第 4 条，待真机确认）；
+  - 所有副本：启动时一定学一次偏移（见第 3 节第 6 条）；
+  - tweak 加 `ISR_TRACE` 调试日志。日志显示系统只问最上层可见窗口的根 controller（YouTube 是启动动画窗口、`GOOModalWindow`），而且答的都是「锁」。
 - 2026-12-12（YTKACE 1.2.1-mav.10 / NeoFreeBird 7.4.2-mav.2）：修复 X、YouTube 卡在启动 logo。原因是 `NSUserDefaultsDidChangeNotification` 用主队列监听导致死锁（见第 3 节第 4 条），改为 `queue:nil` + 异步回主线程。用真机崩溃日志定位，调试签名副本验证两者都能进主页。
 - 2026-12-12：本文档建立。LiLite 的内屏锁定推广到 PureTieba、DouDuo、hupuX、YTKACE、NeoFreeBird（默认仅横屏）。真机确认后台切回变竖是系统限制（第 2 节），决定不加 `UIRequiresFullScreen`。
 - 2026-12-11（LiLite mav.14 / mav.15）：
