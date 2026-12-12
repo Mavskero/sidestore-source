@@ -386,6 +386,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.19-mav.23",
+          "buildVersion": "32",
+          "date": "2026-12-12T05:24:20Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.23（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.23/hupuX-1.8.19-mav.23-unsigned.ipa",
+          "size": 7855457,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "1.8.19-mav.22",
           "buildVersion": "32",
           "date": "2026-12-11T16:43:10Z",
@@ -420,23 +429,14 @@
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.19/hupuX-1.8.19-mav.19-unsigned.ipa",
           "size": 7809261,
           "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.18",
-          "buildVersion": "32",
-          "date": "2026-12-09T11:15:04Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.18（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix player detail top bar, avatar ghosting, and tab bar safe-area overflow",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.18/hupuX-1.8.19-mav.18-unsigned.ipa",
-          "size": 7799936,
-          "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.22",
+      "version": "1.8.19-mav.23",
       "buildVersion": "32",
-      "versionDate": "2026-12-11T16:43:10Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.22（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.22/hupuX-1.8.19-mav.22-unsigned.ipa",
-      "size": 7855365
+      "versionDate": "2026-12-12T05:24:20Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.23（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.23/hupuX-1.8.19-mav.23-unsigned.ipa",
+      "size": 7855457
     },
     {
       "name": "方寸 Fangcun",
