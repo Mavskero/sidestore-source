@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.26-mav.17",
+          "buildVersion": "43",
+          "date": "2026-12-12T05:19:45Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.17（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.17/LiLite-1.0.26-mav.17-unsigned.ipa",
+          "size": 23656648,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.26-mav.16",
           "buildVersion": "43",
           "date": "2026-12-11T16:52:12Z",
@@ -54,23 +63,14 @@
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.13/LiLite-1.0.26-mav.13-unsigned.ipa",
           "size": 23641347,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.12",
-          "buildVersion": "43",
-          "date": "2026-12-08T02:02:19Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.12（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Keep only the Dynamics tab badge and hide the home bell badge",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.12/LiLite-1.0.26-mav.12-unsigned.ipa",
-          "size": 23622914,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.16",
+      "version": "1.0.26-mav.17",
       "buildVersion": "43",
-      "versionDate": "2026-12-11T16:52:12Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.16（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Orientation probe for device debugging (inert unless PILI_ORIENT_TRACE is set)",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.16/LiLite-1.0.26-mav.16-unsigned.ipa",
-      "size": 23656595
+      "versionDate": "2026-12-12T05:19:45Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.17（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.17/LiLite-1.0.26-mav.17-unsigned.ipa",
+      "size": 23656648
     },
     {
       "name": "抖音",
@@ -148,6 +148,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "21.47.6.11",
+          "buildVersion": "1.2.1-mav.11",
+          "date": "2026-12-12T05:16:22Z",
+          "localizedDescription": "YTKACE fork 1.2.1-mav.11 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.11 (1.2.1-mav.11)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: declare iPhone orientations, learn the offset at launch",
+          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.11/YTKACE_1.2.1-mav.11_YouTube_21.47.6.ipa",
+          "size": 143585365,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6.10",
           "buildVersion": "1.2.1-mav.10",
           "date": "2026-12-12T01:21:12Z",
@@ -182,23 +191,14 @@
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.7/YTKACE_1.2.0-mav.7_YouTube_21.47.6.ipa",
           "size": 143570236,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.6",
-          "buildVersion": "1.2.0-mav.6",
-          "date": "2026-12-04T02:00:44Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.6 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.6 (1.2.0-mav.6)，YouTube 运行时仍上报 ��\n\n**Changes**\n- A swipe never becomes a tap",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.6/YTKACE_1.2.0-mav.6_YouTube_21.47.6.ipa",
-          "size": 143562019,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6.10",
-      "buildVersion": "1.2.1-mav.10",
-      "versionDate": "2026-12-12T01:21:12Z",
-      "versionDescription": "YTKACE fork 1.2.1-mav.10 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.10 (1.2.1-mav.10)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: stop deadlocking at launch",
-      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.10/YTKACE_1.2.1-mav.10_YouTube_21.47.6.ipa",
-      "size": 143584573
+      "version": "21.47.6.11",
+      "buildVersion": "1.2.1-mav.11",
+      "versionDate": "2026-12-12T05:16:22Z",
+      "versionDescription": "YTKACE fork 1.2.1-mav.11 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.11 (1.2.1-mav.11)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: declare iPhone orientations, learn the offset at launch",
+      "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.11/YTKACE_1.2.1-mav.11_YouTube_21.47.6.ipa",
+      "size": 143585365
     },
     {
       "name": "NeoFreeBird X (Mav)",
@@ -211,6 +211,15 @@
       "category": "social",
       "screenshots": [],
       "versions": [
+        {
+          "version": "12.51.3",
+          "buildVersion": "7.4.2-mav.3",
+          "date": "2026-12-12T05:18:15Z",
+          "localizedDescription": "NeoFreeBird fork 7.4.2-mav.3 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.3 (7.4.2-mav.3)，X 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch; opt-in trace",
+          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.3/NeoFreeBird-sideloaded-X_7.4.2-mav.3_12.51.ipa",
+          "size": 268533979,
+          "minOSVersion": "15.4"
+        },
         {
           "version": "12.51.2",
           "buildVersion": "7.4.2-mav.2",
@@ -246,23 +255,14 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.18/NeoFreeBird-sideloaded-X_7.4.0-mav.18_12.46.1.ipa",
           "size": 296131976,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.17",
-          "buildVersion": "7.4.0-mav.17",
-          "date": "2026-12-08T01:13:57Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.17 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.17 (7.4.0-mav.17)，X 运行时仍上报 ��\n\n**Changes**\n- Route back swipes to the visible tweet column and wait for reply navigation",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.17/NeoFreeBird-sideloaded-X_7.4.0-mav.17_12.46.1.ipa",
-          "size": 296126964,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "12.51.2",
-      "buildVersion": "7.4.2-mav.2",
-      "versionDate": "2026-12-12T01:21:47Z",
-      "versionDescription": "NeoFreeBird fork 7.4.2-mav.2 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.2 (7.4.2-mav.2)，X 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: stop deadlocking at launch",
-      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.2/NeoFreeBird-sideloaded-X_7.4.2-mav.2_12.51.ipa",
-      "size": 268534944
+      "version": "12.51.3",
+      "buildVersion": "7.4.2-mav.3",
+      "versionDate": "2026-12-12T05:18:15Z",
+      "versionDescription": "NeoFreeBird fork 7.4.2-mav.3 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.3 (7.4.2-mav.3)，X 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch; opt-in trace",
+      "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.3/NeoFreeBird-sideloaded-X_7.4.2-mav.3_12.51.ipa",
+      "size": 268533979
     },
     {
       "name": "PureTieba",

@@ -111,6 +111,13 @@
     "updated_at": "2026-12-11T16:52:11Z",
     "version": "1.0.26-mav.16"
   },
+  "RA_kwDOWC-5WM4zx5NO": {
+    "buildVersion": "43",
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-12T05:19:44Z",
+    "version": "1.0.26-mav.17"
+  },
   "RA_kwDOWCI7sc4x4lf-": {
     "buildVersion": "32",
     "bundleIdentifier": "com.hupux.HupuX",
@@ -405,6 +412,13 @@
     "updated_at": "2026-12-12T01:21:11Z",
     "version": "21.47.6.10"
   },
+  "RA_kwDOWDhLcM4zx27Y": {
+    "buildVersion": "1.2.1-mav.11",
+    "bundleIdentifier": "com.google.ios.youtube",
+    "minOSVersion": "17.0",
+    "updated_at": "2026-12-12T05:16:21Z",
+    "version": "21.47.6.11"
+  },
   "RA_kwDOWEaUEM4x7_fw": {
     "buildVersion": "7.4.0-mav.9",
     "bundleIdentifier": "com.atebits.Tweetie2",
@@ -551,6 +565,13 @@
     "minOSVersion": "15.4",
     "updated_at": "2026-12-12T01:21:46Z",
     "version": "12.51.2"
+  },
+  "RA_kwDOWEaUEM4zx4CG": {
+    "buildVersion": "7.4.2-mav.3",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "minOSVersion": "15.4",
+    "updated_at": "2026-12-12T05:18:14Z",
+    "version": "12.51.3"
   },
   "RA_kwDOWFaiMc4x4NnI": {
     "buildVersion": "59",
