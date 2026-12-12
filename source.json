@@ -84,6 +84,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.3.0-mav.3",
+          "buildVersion": "151",
+          "date": "2026-12-12T05:23:23Z",
+          "localizedDescription": "抖音 2.3.0-mav.3（build 151）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.3/DouDuo-2.3.0-mav.3-unsigned.ipa",
+          "size": 24005783,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.0-mav.2",
           "buildVersion": "151",
           "date": "2026-12-12T01:58:03Z",
@@ -118,23 +127,14 @@
           "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.5/DouDuo-2.0.6-mav.5-unsigned.ipa",
           "size": 23042868,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.6-mav.4",
-          "buildVersion": "139",
-          "date": "2026-12-04T04:22:28Z",
-          "localizedDescription": "抖音 2.0.6-mav.4（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Swipe guard: leave SwiftUI drags and views alone",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.4/DouDuo-2.0.6-mav.4-unsigned.ipa",
-          "size": 23018350,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "2.3.0-mav.2",
+      "version": "2.3.0-mav.3",
       "buildVersion": "151",
-      "versionDate": "2026-12-12T01:58:03Z",
-      "versionDescription": "抖音 2.3.0-mav.2（build 151）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- chore(源): 软件源更新到 v2.3.0\n- release: DouDuo 2.3.0（151）\n- docs(发行说明): 2.3.0 加通知\n- feat(通知): 统一通知，新通知弹一次，设置里看历史\n- release: DouDuo 2.3.0（149）\n- chore(工程): 构建号基线对齐 148\n- chore(工程): 登记画中画连播新文件\n- docs(发行说明): 2.3.0 发行说明\n- fix(画中画): 小窗片尾不暂停，切换时不弹播放键\n- fix(画中画): 小窗连播改同一播放器换片，跳过直播间和图文\n- fix(画中画): 连播时小窗留原画面层只换播放器，修黑屏\n- fix(画中画): 小窗跟自动连播设置走，连播时窗口交给下一条\n- fix(分享视频): 作品被隐藏时头像仍可进作者主页\n- fix(评论): 竖屏手机打开评论时横屏视频移到面板上方\n- fix(直播): 清晰度菜单补上原画档\n- feat(手势): 双指四个方向可在设置里自定义动作\n- fix(播放器): 沉浸模式横滑快进时显示预览和进度条\n- fix(画中画): 小窗开着时播完不切下一条，留在本条循环\n- fix(评论): 作者本人的评论和回复加「作者」标记\n- feat(关于): 关注我们和其他 App 改从官网 about.json 拉\n- fix(续火花): 登录态改查 WK 共享 cookie，不再误判需要先登录\n- fix(续火花): 网页登录没有原生票据也能发，票据改为发送时现取\n- chore: 按上游约定撤回构建号与测试包工作流\n- fix: 修正下载调用参数标签\n- feat: 流优先级与30条头部预取；续火花支持多选群聊\n- fix(播放): 弹幕刷新不再重算整页，修复更多菜单滚动被复位\n- fix(图集): 实况照片解析配套短视频并在图集中循环播放\n- fix(搜索): 未登录时不发搜索请求，直接提示先登录\n- fix(登录): 冷启动丢登录时用本机快照恢复\n- fix(缓存): 储存空间新增缓存上限，超出自动清理\n- chore(engine): build 149 + send gate (selfUID/hasTicket)\n- chore(工程): 构建号推进到 149，产物名与 project.yml 对齐\n- fix(续火花): 2.2.0 多选会话自动发送 + 发送能力闸门(selfUID/hasTicket)\n- fix(续火花): 2.2.0 多选会话自动发送 + 发送能力检查(imSendEnabled 默认开)\n- fix(直播): 简洁模式预览态横屏钮让开右侧功能栏\n- fix(直播弹幕): 黑描边改为单独底层绘制，不再压进白字\n- fix(直播): 顶部按钮取窗口安全区避开灵动岛\n- docs(README): 软件源统一为 OneDuo 总源\n- fix(续火花): 2.2.0 不发的根因是启动补做没入口 + 当天标记先落盘 + 对方可见兜底\n- docs(发行说明): 2.2.0 感谢 linmuxuan 的贡献",
-      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.2/DouDuo-2.3.0-mav.2-unsigned.ipa",
-      "size": 24005781
+      "versionDate": "2026-12-12T05:23:23Z",
+      "versionDescription": "抖音 2.3.0-mav.3（build 151）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
+      "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.3/DouDuo-2.3.0-mav.3-unsigned.ipa",
+      "size": 24005783
     },
     {
       "name": "YouTube",
