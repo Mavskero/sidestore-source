@@ -33,6 +33,7 @@
    - 场景将要进入前台、已激活；
    - 根 controller 的 `viewWillTransition` 转场完成（用 coordinator 的 completion，不依赖 App 自己的 scene delegate）；
    - 设置变了（Swift 用 `onChange`；tweak 监听 `NSUserDefaultsDidChangeNotification` 并比较值）。
+   - **这个监听必须 `queue:nil`，回调里只 `dispatch_async` 到主线程**，绝不能用 `NSOperationQueue.mainQueue`：发通知的线程会等队列里的回调跑完，而 App 常在后台线程、自己的锁里写 defaults；主线程正好要那把锁时就互相等死，App 卡在启动 logo，被看门狗 8badf00d 杀掉（2026-12-12 X / YouTube 实测）。凡是可能从后台线程发出的通知都照此处理；UIKit 的场景 / 窗口通知只在主线程发，可以用主队列。
 5. **后台与过渡状态**：场景不在前台（`activationState != foregroundActive`）或朝向未知时，沿用上一次的答案，不按后台截图时的竖屏重算。刚切回的 0.8 秒内，设备方向通知不算「转手机」。
 6. **左右翻转**：锁只能锁住当前方向，所以手机转到另一个允许的方向时：
    - 先临时放开（`turning`），等场景跟过去（`sceneTurned`）再锁回；1.5 秒没跟过去就放弃，重新锁住。
@@ -63,15 +64,17 @@ PureTieba 最低支持 iOS 16.4，设置里的 `onChange` 用单参数的旧写�
 
 1. 复制对应语言的共享实现（Swift：PureTieba 的 `InnerScreenRotation.swift`；ObjC：NeoFreeBird 的 `InnerScreenRotation.{h,m}`），启动时调用一次安装函数。
 2. 设置里加「内屏自动旋转」三选一，默认仅横屏，改动后立即生效（Swift 调 `InnerScreenRotation.refreshAll()`）；脚注写明第 1 节的已知限制。
-3. 检查 App 自己有没有覆盖 `prefersInterfaceOrientationLocked`，或者自己用 `requestGeometryUpdate` 控制全屏方向，避免和这套逻辑打架。
-4. 在 iPhone Duo 真机内屏上过一遍：
+3. 冷启动测一次：App 要能进主页（不卡 logo）。
+4. 检查 App 自己有没有覆盖 `prefersInterfaceOrientationLocked`，或者自己用 `requestGeometryUpdate` 控制全屏方向，避免和这套逻辑打架。
+5. 在 iPhone Duo 真机内屏上过一遍：
    - 横屏左 ↔ 右翻转有动画；
    - 竖着拿时进出全屏、点开页面、弹出页都不变竖；
    - 外屏行为不变。
-5. 把这个 App 加进上面的「各 App 的实现位置」表。
+6. 把这个 App 加进上面的「各 App 的实现位置」表。
 
 ## 变更记录
 
+- 2026-12-12（YTKACE 1.2.1-mav.10 / NeoFreeBird 7.4.2-mav.2）：修复 X、YouTube 卡在启动 logo。原因是 `NSUserDefaultsDidChangeNotification` 用主队列监听导致死锁（见第 3 节第 4 条），改为 `queue:nil` + 异步回主线程。用真机崩溃日志定位，调试签名副本验证两者都能进主页。
 - 2026-12-12：本文档建立。LiLite 的内屏锁定推广到 PureTieba、DouDuo、hupuX、YTKACE、NeoFreeBird（默认仅横屏）。真机确认后台切回变竖是系统限制（第 2 节），决定不加 `UIRequiresFullScreen`。
 - 2026-12-11（LiLite mav.14 / mav.15）：
   - 按 view controller 找 window（cover、push 过程中不再误答「不锁」）；
