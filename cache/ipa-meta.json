@@ -1,4 +1,39 @@
 {
+  "RA_kwDOU57S_c40Fe-_": {
+    "buildVersion": "5",
+    "bundleIdentifier": "com.liweimin.jmviewer",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-13T09:05:24Z",
+    "version": "1.0.5"
+  },
+  "RA_kwDOU57S_c4k12NQ": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.liweimin.jmviewer",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-10-07T08:38:06Z",
+    "version": "1.0"
+  },
+  "RA_kwDOU57S_c4m8IVr": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.liweimin.jmviewer",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-10-18T11:13:35Z",
+    "version": "1.0.1"
+  },
+  "RA_kwDOU57S_c4oLy7e": {
+    "buildVersion": "2",
+    "bundleIdentifier": "com.liweimin.jmviewer",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-10-25T05:23:06Z",
+    "version": "1.0.2"
+  },
+  "RA_kwDOU57S_c4xyhiI": {
+    "buildVersion": "4",
+    "bundleIdentifier": "com.liweimin.jmviewer",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-05T05:02:30Z",
+    "version": "1.0.4"
+  },
   "RA_kwDOWC-5WM4xEEDr": {
     "buildVersion": "43",
     "bundleIdentifier": "com.liuliuya.PiliNative",

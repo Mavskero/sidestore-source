@@ -297,6 +297,23 @@
       "category": "utilities"
     }
   ],
+  "upstreamApps": [
+    {
+      "id": "jmviewer",
+      "repo": "liweimin39/JmViewer",
+      "tagPattern": "^v\\d+\\.\\d+(?:\\.\\d+)*$",
+      "assetPattern": "^JmViewer-ios-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "JmViewer",
+      "bundleIdentifier": "com.liweimin.jmviewer",
+      "developerName": "liweimin39",
+      "subtitle": "跨平台漫画阅读器 · 上游自动同步",
+      "localizedDescription": "基于 Jmcomic-webUI 重构的跨平台漫画阅读器（Vue 3 + Vite + Capacitor），自动同步上游 liweimin39/JmViewer 正式版未签名 iOS IPA。支持首页推荐与分类检索、全屏连续阅读、章节导航、图源快捷测速、云端/本地账号收藏与历史、离线下载阅读、自定义主题与 API 代理，以及 iOS「文件」App 集成。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/jmviewer.png",
+      "tintColor": "#FF7EA4",
+      "category": "entertainment"
+    }
+  ],
   "pinnedApps": [
     {
       "id": "goldennugget-mobile",

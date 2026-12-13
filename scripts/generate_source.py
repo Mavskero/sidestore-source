@@ -183,9 +183,19 @@ def ipa_meta(asset: dict) -> dict:
 def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[dict]:
     pattern = re.compile(app["assetPattern"])
     # Only fork releases (v<base>-<suffix>.N) by default; apps.json may override with tagPattern.
-    suffix_tag = re.compile(app.get("tagPattern") or (r"-" + re.escape(cfg["versionSuffix"]) + r"\.\d+$"))
-    releases = list_releases(app["fork"], token)
-    releases = [r for r in releases if not r["draft"] and not r["prerelease"] and suffix_tag.search(r["tag_name"])]
+    # Upstream repos (using "repo" instead of "fork") accept any non-draft/non-prerelease tag unless tagPattern is set.
+    if "tagPattern" in app:
+        tag_re = re.compile(app["tagPattern"])
+    elif "fork" in app:
+        tag_re = re.compile(r"-" + re.escape(cfg["versionSuffix"]) + r"\.\d+$")
+    else:
+        tag_re = None
+    repo = app.get("repo") or app["fork"]
+    releases = list_releases(repo, token)
+    releases = [
+        r for r in releases
+        if not r["draft"] and not r["prerelease"] and (tag_re is None or tag_re.search(r["tag_name"]))
+    ]
     releases.sort(key=lambda r: r["published_at"] or "", reverse=True)
     versions = []
     for rel in releases:
@@ -195,7 +205,7 @@ def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[d
         key = str(asset["id"])
         meta = cache.get(key)
         if not meta or meta.get("updated_at") != asset["updated_at"]:
-            print(f"  reading {app['fork']} {rel['tag_name']} {asset['name']}", file=sys.stderr)
+            print(f"  reading {repo} {rel['tag_name']} {asset['name']}", file=sys.stderr)
             meta = cache[key] = ipa_meta(asset)
         if meta["bundleIdentifier"] != app["bundleIdentifier"]:
             print(f"  ! {asset['name']}: bundle id {meta['bundleIdentifier']} != {app['bundleIdentifier']}, skipped",
@@ -226,11 +236,11 @@ def build_source(cfg: dict, token: str | None, cache: dict) -> dict:
     out = {k: src[k] for k in ("name", "identifier", "subtitle", "description", "iconURL", "website",
                                "tintColor", "sourceURL") if src.get(k)}
     apps = []
-    for app in [*cfg["apps"], *cfg.get("pinnedApps", [])]:
-        print(f"{app['id']}: {app.get('fork', app['name'])}", file=sys.stderr)
+    for app in [*cfg["apps"], *cfg.get("upstreamApps", []), *cfg.get("pinnedApps", [])]:
+        print(f"{app['id']}: {app.get('fork') or app.get('repo') or app['name']}", file=sys.stderr)
         versions = app["versions"] if "versions" in app else app_versions(app, cfg, token, cache)
         if not versions:
-            print(f"  no {cfg['versionSuffix']} release with a matching IPA yet, app omitted", file=sys.stderr)
+            print(f"  no matching release with an IPA yet, app omitted", file=sys.stderr)
             continue
         entry = {k: app[k] for k in APP_KEYS if app.get(k)}
         entry["screenshots"] = app.get("screenshots", [])
