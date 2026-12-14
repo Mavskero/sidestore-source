@@ -1,6 +1,6 @@
 # 内屏旋转限制：标准与实现参考
 
-本源里的 fork（LiLite、PureTieba、DouDuo、hupuX、YTKACE、NeoFreeBird，以及以后新加的 App）在 iPhone Duo 内屏上的方向限制都按这份标准做。
+本源里的 fork（LiLite、PureTieba、DouDuo、hupuX、YTKACE、NeoFreeBird、SideStore，以及以后新加的 App）在 iPhone Duo 内屏上的方向限制都按这份标准做。
 新 App 接入时照「新 App 接入清单」逐条实现；**以后这套逻辑有任何新优化，都要同步写进这份文档**，并同步到各 App 的副本。
 
 最早在 LiLite 里做（界面与手势 → 自动旋转），2026-12-12 推广到其余五个 App。
@@ -45,7 +45,7 @@
 
 ## 各 App 的实现位置
 
-Swift 四个 App 的 `InnerScreenRotation.swift` 内容一致（PureTieba / DouDuo / hupuX 三份完全相同，可直接复制）；LiLite 是原始版本，和全屏播放的方向请求合在一起，在 `FullscreenPresentation.swift` 里。
+五个 Swift App 共用同一套旋转逻辑（PureTieba / DouDuo / hupuX 三份完全相同，可直接复制）；LiLite 是原始版本，和全屏播放的方向请求合在一起，在 `FullscreenPresentation.swift` 里。SideStore 兼容 iOS 15，调用 `requestGeometryUpdate` 前额外检查 iOS 16 可用性。
 ObjC 两个 tweak 的 `InnerScreenRotation.{h,m/mm}` 也完全相同（YTKACE 用 `.mm`），各自只多一个读设置的胶水文件。启动时环境变量 `ISR_TRACE=1` 会把锁定的问答过程打到 stderr（`devicectl device process launch --console -e '{"ISR_TRACE":"1"}'`）。
 
 | App | 实现 | 设置界面 | 键（默认值） |
@@ -54,6 +54,7 @@ ObjC 两个 tweak 的 `InnerScreenRotation.{h,m/mm}` 也完全相同（YTKACE �
 | PureTieba | `TiebaPure/Core/UI/InnerScreenRotation.swift`；在 `EdgeBack.swift` 的 `Marker.didMoveToWindow` 里 `install()` | `Features/Settings/SettingsView.swift` →「屏幕方向」 | `rotation.inner`（2） |
 | DouDuo | `DouDuo/InnerScreenRotation.swift`；`DouDuoApp.init` 里 `install()` | `DYSettingsScreen.swift` →「屏幕方向」 | `rotation.inner`（2） |
 | hupuX | `ios/HupuX/HupuX/Navigation/InnerScreenRotation.swift`；在 `EdgeBack.swift` 的 `Marker.didMoveToWindow` 里 `install()` | `SettingsView.swift` →「内屏自动旋转」卡片 | `rotation.inner`（2） |
+| SideStore | `SideStore/InnerScreenRotation.swift`，`AltStore/AppDelegate.swift` 启动时调用 `install()` | `SideStore/Views/Settings/InstallationSettingsView.swift` → 设置 → 安装与屏幕 → 内屏自动旋转 | `rotation.inner`（2） |
 | YTKACE | `Tweak/Features/Orientation/InnerScreenRotation.mm`；胶水 `InnerRotation.mm`（`YTKACEInstallInnerRotation`，在 `Entry.mm` 的模块列表里） | `Tweak/Settings/YTKACESettingsPages.mm` → General →「Inner Screen Rotation」 | `YTKACE.Preference.App.InnerScreenRotation`（2，`Preferences.mm` 注册默认值） |
 | NeoFreeBird | `src/Hooks/InnerRotation/InnerScreenRotation.m`；胶水 `InnerRotation.m`（构造函数） | `src/Settings/Pages/GeneralSettingsViewController.m`（选项表 `showInnerRotationPicker:`），注册表在 `src/Core/BHTSettings.m` | `inner_screen_rotation`（2） |
 
@@ -75,6 +76,8 @@ PureTieba 最低支持 iOS 16.4，设置里的 `onChange` 用单参数的旧写�
 7. 把这个 App 加进上面的「各 App 的实现位置」表。
 
 ## 变更记录
+
+- 2026-12-14（SideStore 0.7.0-mav.2）接入共享旋转限制。iPhone 的 Info.plist 允许四个方向，外屏保留原来的竖屏行为。半开时「安装与屏幕」按系统报告的分隔带分栏，摊平或合上时恢复单栏。已在 iPhone Duo 模拟器上检查冷启动、折叠、展开与转向，真机待验证。
 
 - 2026-12-12（YTKACE 1.2.1-mav.11、NeoFreeBird 7.4.2-mav.3、LiLite 1.0.26-mav.17、PureTieba 1.4.15-mav.17、DouDuo 2.3.0-mav.3、hupuX 1.8.19-mav.23）：
   - YouTube 内屏锁定不生效：Info.plist 补 iPhone 的 `UISupportedInterfaceOrientations`（推断的原因，见清单第 4 条，待真机确认）；
