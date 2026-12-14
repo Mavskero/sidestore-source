@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.7.0-mav.2",
+          "buildVersion": "0700",
+          "date": "2026-12-14T10:46:29Z",
+          "localizedDescription": "SideStore (Mav) 0.7.0-mav.2（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- fix: 以实际可读宽度计算 Duo 新闻和更新卡片高度，修复外屏冷启动截字\n- feat: 通过本机 HTTPS 安装与前台续签，适配 iPhone Duo 折叠和内屏旋转",
+          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.2/SideStore-0.7.0-mav.2-unsigned.ipa",
+          "size": 31370998,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.7.0-mav.1",
           "buildVersion": "0700",
           "date": "2026-12-08T20:00:00Z",
@@ -643,12 +652,12 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.7.0-mav.1",
+      "version": "0.7.0-mav.2",
       "buildVersion": "0700",
-      "versionDate": "2026-12-08T20:00:00Z",
-      "versionDescription": "SideStore (Mav) 0.7.0-mav.1（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: support wildcard provisioning profiles while preserving original bundle ID\n- fix: submodule pointing to wrong commit (followup to #1799) (#1810)\n- fix: iloader pairing file issues (#1799)\n- Update TextEditor foreground colors for better light mode support\n- Update SDK to 27.2 and runner to xcode-27\n- fix: revert the revert for now until actual investigation\n- fix: attempt to fix pairing file issues\n- fix: update SideSign\n- fix: should use session level delegate instead of task level delegate\n- fixes for markdown rendering in protcol mismatch vs preferred\n- cleanup + remprompt when loaded pairing isnt the one that is preferred + fixes for clearing\n- cleanup + remprompt when loaded pairing isnt the one that is preferred\n- fix: remove inadvertently overwriting preferred protocol\n- move hotswap into experimental for now\n- pairing flow refinements\n- boot manager cleanup to reflect new pairing flow\n- minimuxer wrapper layer cleanup\n- cleanup\n- split into view + vm\n- cleanup\n- cleanup: move name to separate row\n- reaname pairing file names to be of same length\n- fix: centralize pairing managment stuff into pairing file manager\n- cleanup move the supported pairing types into manager\n- cleanup: move deeplink handling into own files\n- implement dual pairing file support\n- move things around - restructure\n- updated minimuxer error handling\n- fix: updated pairing error message to reflect proper solution\n- fix: updated pairing error message to reflect proper solution\n- cleanup old stuff\n- added toggle to enable minimuxer backed hotswap in developer options\n- developer-option: dump profiles as zip\n- fetchUDID is now throwing if cannot fetch\n- cleanup of wrapper to reflect latest Minimuxer API changes\n- sidebackup: updated message to reflect current action items possible\n- cleanup - remove old stuff\n- restore resign option and keep reinstall as explicit submenu item\n- moved pairing managment into own row \"Pairing File Management\"\n- refine wireless pairing pin view with .sheet",
-      "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.1/SideStore-0.7.0-mav.1-unsigned.ipa",
-      "size": 30685364
+      "versionDate": "2026-12-14T10:46:29Z",
+      "versionDescription": "SideStore (Mav) 0.7.0-mav.2（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- fix: 以实际可读宽度计算 Duo 新闻和更新卡片高度，修复外屏冷启动截字\n- feat: 通过本机 HTTPS 安装与前台续签，适配 iPhone Duo 折叠和内屏旋转",
+      "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.2/SideStore-0.7.0-mav.2-unsigned.ipa",
+      "size": 31370998
     },
     {
       "name": "JmViewer",
