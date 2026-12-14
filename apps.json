@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck / SideStore 个人构建",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -271,6 +271,29 @@
       "localizedDescription": "专为 iPhone Duo 拍摄键（Camera Control）打造的 Windows Phone 8 纯黑沉浸拼接风快启工作台：支持自定义程序与 URL Scheme 磁贴（内置微信扫一扫、支付宝付款/乘车码、高德、Obsidian、AI、SSH、快捷指令等 18 款预设与剪贴板静默直达）；全部工具与场景切换收入 iPhone Duo 侧边 Liquid Glass 图标栏，支持纯图标模式与左右手翻转；内嵌 2×2 实时取景与智能扫码动态磁贴（挂接 AVCaptureSession + AVCaptureEventInteraction 物理快门），完整支持锁屏拍摄键呼出与 Touch ID 接力跳转，并配备 WP8 3D 倾压、Turnstile 旋转门瀑布入场、120Hz 自由网格重排与 Hero 全屏取景过渡动画。在 设置 → 相机 → 相机控制 中选择 DuoDeck 即可绑定拍摄键。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/duodeck.png",
       "tintColor": "#0078D7",
+      "category": "utilities"
+    },
+    {
+      "id": "musekit",
+      "dir": "forks/MuseKit",
+      "fork": "Mavskero/musekit-ios",
+      "sourceRepo": "local",
+      "releaseBranch": "feat/musekit-ios-mod",
+      "baseVersion": "2.6.0",
+      "versionKind": "expo-config",
+      "versionFiles": [
+        "apps/mobile/app.config.ts"
+      ],
+      "build": "local",
+      "assetPattern": "^MuseKit-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "MuseKit",
+      "bundleIdentifier": "app.musekit.mobile",
+      "developerName": "T3 Tools · mod by Mavskero",
+      "subtitle": "二次元看板娘 × Liquid Glass AI 编程客户端 · 基于 T3 Code",
+      "localizedDescription": "基于上游 pingdotgg/t3code 深度魔改的独立 iOS AI 编程客户端（Bundle ID 为 app.musekit.mobile，可与官方 T3 Code 共存，完整保留桌面小组件、灵动岛 Live Activity 与系统分享扩展）。内置六位二次元娘看板娘（Claude、GPT、Gemini、DeepSeek、Grok、Kimi，含头像 / 探头 / 立绘全套随包素材）并支持自定义导入角色包；收起键盘时角色自然探头在输入框上方，模型胶囊保留官方模型图标，弹出键盘或避让时以弹簧动画平滑「住进」胶囊（支持 4 种避让模式）；全面适配 iOS 26 / 27 Liquid Glass 液态玻璃材质、系统「降低透明度」无障碍模式与 iPhone Duo 内外屏展开布局。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/musekit.png",
+      "tintColor": "#8B5CF6",
       "category": "utilities"
     },
     {

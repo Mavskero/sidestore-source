@@ -18,6 +18,7 @@ TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或�
 | 方寸 Fangcun | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios) | 自研（源码私有：`Mavskero/harmony-kwgt`） | 本机 `scripts/release.sh fangcun` |
 | 方寸 Lite | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios)（`lite-v*` 标签） | 自研（同上，只含 iOS 玻璃系列组件） | 本机构建，见源码仓库 `docs/ios-port/lite-variant.md` |
 | Kazumi | [Mavskero/Kazumi-Swift](https://github.com/Mavskero/Kazumi-Swift) | LinkPass888/Kazumi-Swift | 本机 `scripts/release.sh kazumi` |
+| MuseKit | [Mavskero/musekit-ios](https://github.com/Mavskero/musekit-ios) | pingdotgg/t3code（独立改版） | 本机 Xcode Release 构建 |
 | SideStore | [Mavskero/SideStore](https://github.com/Mavskero/SideStore) | SideStore/SideStore（`develop` 分支） | 本机 `scripts/release.sh sidestore` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**

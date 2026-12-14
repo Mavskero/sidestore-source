@@ -45,6 +45,10 @@ PATTERNS = {
         (re.compile(r'^(?P<p>[ \t]*MARKETING_VERSION[ \t]*=[ \t]*)(?P<v>\S+)[ \t]*$', re.M),
          lambda m, v: f'{m.group("p")}{v}'),
     ],
+    "expo-config": [
+        (re.compile(r'(?P<p>T3CODE_MOBILE_VERSION\s*\?\?\s*")(?P<v>[^"]+)(?P<s>")'),
+         lambda m, v: f'{m.group("p")}{v}{m.group("s")}'),
+    ],
 }
 
 
