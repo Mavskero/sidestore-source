@@ -1000,6 +1000,13 @@
     "updated_at": "2026-12-14T16:59:03Z",
     "version": "0.7.0-mav.4"
   },
+  "RA_kwDOWL-hIc40gB4O": {
+    "buildVersion": "0700",
+    "bundleIdentifier": "com.SideStore.SideStore",
+    "minOSVersion": "15.0",
+    "updated_at": "2026-12-14T17:16:49Z",
+    "version": "0.7.0-mav.5"
+  },
   "RA_kwDOWL-hIc4yyYUM": {
     "buildVersion": "0700",
     "bundleIdentifier": "com.SideStore.SideStore",
