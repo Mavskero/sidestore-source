@@ -627,12 +627,21 @@
       "bundleIdentifier": "app.musekit.mobile",
       "developerName": "T3 Tools · mod by Mavskero",
       "subtitle": "二次元看板娘 × Liquid Glass AI 编程客户端 · 基于 T3 Code",
-      "localizedDescription": "基于上游 pingdotgg/t3code 深度魔改的独立 iOS AI 编程客户端（Bundle ID 为 app.musekit.mobile，可与官方 T3 Code 共存，完整保留桌面小组件、灵动岛 Live Activity 与系统分享扩展）。内置六位二次元娘看板娘（Claude、GPT、Gemini、DeepSeek、Grok、Kimi，含头像 / 探头 / 立绘全套随包素材）并支持自定义导入角色包；收起键盘时角色自然探头在输入框上方，模型胶囊保留官方模型图标，弹出键盘或避让时以弹簧动画平滑「住进」胶囊（支持 4 种避让模式）；全面适配 iOS 26 / 27 Liquid Glass 液态玻璃材质、系统「降低透明度」无障碍模式与 iPhone Duo 内外屏展开布局。",
+      "localizedDescription": "基于上游 pingdotgg/t3code 深度魔改的独立 iOS AI 编程客户端（Bundle ID 为 app.musekit.mobile，可与官方 T3 Code 共存，完整保留桌面小组件、灵动岛 Live Activity 与系统分享扩展）。内置六位二次元娘看板娘（Claude、GPT、Gemini、DeepSeek、Grok、Kimi，含头像 / 探头 / 立绘全套随包素材）并支持自定义导入角色包；收起键盘时角色自然探头在输入框上方，模型胶囊保留官方模型图标，弹出键盘或避让时以干脆利落的弹簧动画「住进」胶囊（支持 4 种避让模式）；聊天背景、消息气泡与输入对话框均带层次通透感并尊重系统「降低透明度」设置；外观设置内置「随模型配色」深浅双套克制高对比主题，以及看板娘显示模式、大小、位置（左/中/右与 X/Y 偏移）与静止开关；全面适配 iOS 26 / 27 Liquid Glass 与 iPhone Duo 内外屏展开布局。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/musekit.png",
       "tintColor": "#8B5CF6",
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.6.0-mav.2",
+          "buildVersion": "2",
+          "date": "2026-12-14T18:58:55Z",
+          "localizedDescription": "MuseKit 2.6.0-mav.2（build 2）\n\n基于上游 pingdotgg/t3code 2.6.0 魔改（未签名 IPA，供 SideStore 签名安装，可覆盖 `2.6.0-mav.1` 并保留本地数据）。\n\n**实机 Bug 修复**\n- **修复点击输入框弹不出的问题**：根治键盘弹出时动画 `zIndex` 触发原生父视图重排导致 `UITextView` 失焦退出编辑的 Bug，改为固定原生层级 + 非交互叠加层，已通过 iOS 27.2 UIKit 模拟器实测验证\n- **修复翻到底部反复回弹**：彻底解耦底部滚动按钮（`isAtEnd`）与看板娘底部预留间距，避免滚动到底部时 `contentInset` 反复跳变回弹\n\n**新增与体验优化**\n- **对话界面通透半透明**：移除列表不透明遮罩，聊天消息气泡、代码块与输入对话框采用克制通透透明度（自动适配深浅色与系统「降低透明度」），背景二次元角色清晰可见且保证 WCAG AA 阅读对比度\n- **外观主题新增「随模型配色」**：在 设置 → 外观 → 主题 中可选「随模型配色」，按 Claude / GPT / Gemini / DeepSeek / Grok / Kimi 六位角色自动切换克制协调的深浅双套配色\n- **设置项统一与扩展**：从对话面板移除探头 / 舞台 / 专注按钮统一收归 设置 → 外观 → MuseKit 看板娘，并新增看板娘**大小缩放**、**位置（左 / 中 / 右 + X/Y 微调偏移）**与**保持静止**开关\n- **小人弹出更干脆 + 切角色自动选默认配置**：大幅提速看板娘弹出与「住进胶囊」动效；在选角面板切换角色时自动预选其默认模型与默认推理强度，点击「完成」或点击框外均可直接生效",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.2/MuseKit-2.6.0-mav.2-unsigned.ipa",
+          "size": 61922242,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.6.0-mav.1",
           "buildVersion": "1",
@@ -643,12 +652,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.1",
-      "buildVersion": "1",
-      "versionDate": "2026-12-14T17:52:34Z",
-      "versionDescription": "MuseKit 2.6.0-mav.1（build 1）\n\n基于上游 pingdotgg/t3code 2.6.0 魔改的独立客户端（未签名 IPA，供 SideStore 签名安装）。独立 Bundle ID `app.musekit.mobile`，可与官方 T3 Code 并存，完整保留桌面小组件、Live Activity 灵动岛与系统分享扩展。\n\n**主要特性**\n- **六位内置二次元娘看板娘**：Claude、GPT、Gemini、DeepSeek、Grok、Kimi（每角色随包内嵌头像 / 探头 / 立绘三套 PNG 资源），并支持自定义导入角色包\n- **输入框探头与胶囊「住进去」动画**：收起键盘时二次元娘自然探头于输入框上方，模型胶囊保留官方模型图标；弹出键盘或触发避让时，角色以弹簧过渡动画平滑「住进」模型胶囊（支持 4 种避让模式）\n- **iOS 26 / 27 Liquid Glass 适配**：输入栏、模型胶囊、角色面板全面接入原生液态玻璃材质，并兼容系统「降低透明度」与深浅色主题\n- **iPhone Duo 折叠屏适配**：外屏 / 内屏展开自适应双栏布局与侧栏角色常驻位\n- **小组件与 Live Activity**：桌面小组件、系统分享菜单与灵动岛实时活动按模型自动联动角色主题色",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.1/MuseKit-2.6.0-mav.1-unsigned.ipa",
-      "size": 61897996
+      "version": "2.6.0-mav.2",
+      "buildVersion": "2",
+      "versionDate": "2026-12-14T18:58:55Z",
+      "versionDescription": "MuseKit 2.6.0-mav.2（build 2）\n\n基于上游 pingdotgg/t3code 2.6.0 魔改（未签名 IPA，供 SideStore 签名安装，可覆盖 `2.6.0-mav.1` 并保留本地数据）。\n\n**实机 Bug 修复**\n- **修复点击输入框弹不出的问题**：根治键盘弹出时动画 `zIndex` 触发原生父视图重排导致 `UITextView` 失焦退出编辑的 Bug，改为固定原生层级 + 非交互叠加层，已通过 iOS 27.2 UIKit 模拟器实测验证\n- **修复翻到底部反复回弹**：彻底解耦底部滚动按钮（`isAtEnd`）与看板娘底部预留间距，避免滚动到底部时 `contentInset` 反复跳变回弹\n\n**新增与体验优化**\n- **对话界面通透半透明**：移除列表不透明遮罩，聊天消息气泡、代码块与输入对话框采用克制通透透明度（自动适配深浅色与系统「降低透明度」），背景二次元角色清晰可见且保证 WCAG AA 阅读对比度\n- **外观主题新增「随模型配色」**：在 设置 → 外观 → 主题 中可选「随模型配色」，按 Claude / GPT / Gemini / DeepSeek / Grok / Kimi 六位角色自动切换克制协调的深浅双套配色\n- **设置项统一与扩展**：从对话面板移除探头 / 舞台 / 专注按钮统一收归 设置 → 外观 → MuseKit 看板娘，并新增看板娘**大小缩放**、**位置（左 / 中 / 右 + X/Y 微调偏移）**与**保持静止**开关\n- **小人弹出更干脆 + 切角色自动选默认配置**：大幅提速看板娘弹出与「住进胶囊」动效；在选角面板切换角色时自动预选其默认模型与默认推理强度，点击「完成」或点击框外均可直接生效",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.2/MuseKit-2.6.0-mav.2-unsigned.ipa",
+      "size": 61922242
     },
     {
       "name": "SideStore (Mav)",

@@ -291,7 +291,7 @@
       "bundleIdentifier": "app.musekit.mobile",
       "developerName": "T3 Tools · mod by Mavskero",
       "subtitle": "二次元看板娘 × Liquid Glass AI 编程客户端 · 基于 T3 Code",
-      "localizedDescription": "基于上游 pingdotgg/t3code 深度魔改的独立 iOS AI 编程客户端（Bundle ID 为 app.musekit.mobile，可与官方 T3 Code 共存，完整保留桌面小组件、灵动岛 Live Activity 与系统分享扩展）。内置六位二次元娘看板娘（Claude、GPT、Gemini、DeepSeek、Grok、Kimi，含头像 / 探头 / 立绘全套随包素材）并支持自定义导入角色包；收起键盘时角色自然探头在输入框上方，模型胶囊保留官方模型图标，弹出键盘或避让时以弹簧动画平滑「住进」胶囊（支持 4 种避让模式）；全面适配 iOS 26 / 27 Liquid Glass 液态玻璃材质、系统「降低透明度」无障碍模式与 iPhone Duo 内外屏展开布局。",
+      "localizedDescription": "基于上游 pingdotgg/t3code 深度魔改的独立 iOS AI 编程客户端（Bundle ID 为 app.musekit.mobile，可与官方 T3 Code 共存，完整保留桌面小组件、灵动岛 Live Activity 与系统分享扩展）。内置六位二次元娘看板娘（Claude、GPT、Gemini、DeepSeek、Grok、Kimi，含头像 / 探头 / 立绘全套随包素材）并支持自定义导入角色包；收起键盘时角色自然探头在输入框上方，模型胶囊保留官方模型图标，弹出键盘或避让时以干脆利落的弹簧动画「住进」胶囊（支持 4 种避让模式）；聊天背景、消息气泡与输入对话框均带层次通透感并尊重系统「降低透明度」设置；外观设置内置「随模型配色」深浅双套克制高对比主题，以及看板娘显示模式、大小、位置（左/中/右与 X/Y 偏移）与静止开关；全面适配 iOS 26 / 27 Liquid Glass 与 iPhone Duo 内外屏展开布局。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/musekit.png",
       "tintColor": "#8B5CF6",
       "category": "utilities"
