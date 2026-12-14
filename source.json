@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.7.0-mav.4",
+          "buildVersion": "0700",
+          "date": "2026-12-14T16:59:05Z",
+          "localizedDescription": "SideStore (Mav) 0.7.0-mav.4（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- OTA: serve manifests under a public loopback name",
+          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.4/SideStore-0.7.0-mav.4-unsigned.ipa",
+          "size": 31376508,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.7.0-mav.3",
           "buildVersion": "0700",
           "date": "2026-12-14T12:10:53Z",
@@ -661,12 +670,12 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.7.0-mav.3",
+      "version": "0.7.0-mav.4",
       "buildVersion": "0700",
-      "versionDate": "2026-12-14T12:10:53Z",
-      "versionDescription": "SideStore (Mav) 0.7.0-mav.3（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: 全部刷新时自动换用更新的通配符描述文件，保留原 Bundle ID",
-      "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.3/SideStore-0.7.0-mav.3-unsigned.ipa",
-      "size": 31375335
+      "versionDate": "2026-12-14T16:59:05Z",
+      "versionDescription": "SideStore (Mav) 0.7.0-mav.4（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- OTA: serve manifests under a public loopback name",
+      "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.4/SideStore-0.7.0-mav.4-unsigned.ipa",
+      "size": 31376508
     },
     {
       "name": "JmViewer",
