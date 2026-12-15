@@ -909,6 +909,13 @@
     "updated_at": "2026-12-05T15:16:15Z",
     "version": "3.1.6-mav.1"
   },
+  "RA_kwDOWK8rS8401jVG": {
+    "buildVersion": "1",
+    "bundleIdentifier": "com.duodeck.app",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-15T18:07:25Z",
+    "version": "1.0-mav.13"
+  },
   "RA_kwDOWK8rS840xTsQ": {
     "buildVersion": "1",
     "bundleIdentifier": "com.duodeck.app",

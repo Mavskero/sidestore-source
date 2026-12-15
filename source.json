@@ -570,6 +570,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.13",
+          "buildVersion": "1",
+          "date": "2026-12-15T18:07:26Z",
+          "localizedDescription": "DuoDeck 1.0-mav.13（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 修复拍照键 10 秒闪退与进入应用后二次点击无响应问题",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.13/DuoDeck-1.0-mav.13-unsigned.ipa",
+          "size": 1702467,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.12",
           "buildVersion": "1",
           "date": "2026-12-15T13:48:55Z",
@@ -604,23 +613,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.9/DuoDeck-1.0-mav.9-unsigned.ipa",
           "size": 1142896,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.8",
-          "buildVersion": "1",
-          "date": "2026-12-08T09:16:16Z",
-          "localizedDescription": "DuoDeck 1.0-mav.8（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: eliminate Lock Screen flicker and enable Face ID/Touch ID handoff via NSUserActivityTypeLockedCameraCapture",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.8/DuoDeck-1.0-mav.8-unsigned.ipa",
-          "size": 1121045,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.12",
+      "version": "1.0-mav.13",
       "buildVersion": "1",
-      "versionDate": "2026-12-15T13:48:55Z",
-      "versionDescription": "DuoDeck 1.0-mav.12（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: 新增 6 套主题皮肤并支持单页强制铺满与缩放自动补位",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.12/DuoDeck-1.0-mav.12-unsigned.ipa",
-      "size": 1709007
+      "versionDate": "2026-12-15T18:07:26Z",
+      "versionDescription": "DuoDeck 1.0-mav.13（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 修复拍照键 10 秒闪退与进入应用后二次点击无响应问题",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.13/DuoDeck-1.0-mav.13-unsigned.ipa",
+      "size": 1702467
     },
     {
       "name": "MuseKit",
