@@ -570,6 +570,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.12",
+          "buildVersion": "1",
+          "date": "2026-12-15T13:48:55Z",
+          "localizedDescription": "DuoDeck 1.0-mav.12（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: 新增 6 套主题皮肤并支持单页强制铺满与缩放自动补位",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.12/DuoDeck-1.0-mav.12-unsigned.ipa",
+          "size": 1709007,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.11",
           "buildVersion": "1",
           "date": "2026-12-09T01:41:50Z",
@@ -604,23 +613,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.8/DuoDeck-1.0-mav.8-unsigned.ipa",
           "size": 1121045,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.7",
-          "buildVersion": "1",
-          "date": "2026-12-08T08:54:36Z",
-          "localizedDescription": "DuoDeck 1.0-mav.7（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: eliminate long-press tap leak, indestructible Edit Mode jiggle, background resume flicker, and rapid Camera Control double-click",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.7/DuoDeck-1.0-mav.7-unsigned.ipa",
-          "size": 1109540,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.11",
+      "version": "1.0-mav.12",
       "buildVersion": "1",
-      "versionDate": "2026-12-09T01:41:50Z",
-      "versionDescription": "DuoDeck 1.0-mav.11（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: 锁屏冷启动不再被主程序后台启动打断，扩展首帧沿用上次布局",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.11/DuoDeck-1.0-mav.11-unsigned.ipa",
-      "size": 1151771
+      "versionDate": "2026-12-15T13:48:55Z",
+      "versionDescription": "DuoDeck 1.0-mav.12（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: 新增 6 套主题皮肤并支持单页强制铺满与缩放自动补位",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.12/DuoDeck-1.0-mav.12-unsigned.ipa",
+      "size": 1709007
     },
     {
       "name": "MuseKit",
