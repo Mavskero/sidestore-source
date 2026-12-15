@@ -1034,5 +1034,12 @@
     "minOSVersion": "18.0",
     "updated_at": "2026-12-14T18:58:53Z",
     "version": "2.6.0-mav.2"
+  },
+  "RA_kwDOWTXsb840xSFl": {
+    "buildVersion": "3",
+    "bundleIdentifier": "app.musekit.mobile",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-15T13:47:32Z",
+    "version": "2.6.0-mav.3"
   }
 }
