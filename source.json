@@ -570,6 +570,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.19",
+          "buildVersion": "1",
+          "date": "2026-12-16T13:29:17Z",
+          "localizedDescription": "DuoDeck 1.0-mav.19（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- perf(camera): run the camera on demand to cut foreground power",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.19/DuoDeck-1.0-mav.19-unsigned.ipa",
+          "size": 2798445,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.18",
           "buildVersion": "1",
           "date": "2026-12-16T10:05:43Z",
@@ -604,23 +613,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.15/DuoDeck-1.0-mav.15-unsigned.ipa",
           "size": 2450876,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.14",
-          "buildVersion": "1",
-          "date": "2026-12-15T19:34:02Z",
-          "localizedDescription": "DuoDeck 1.0-mav.14（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix(edit): lift tiles immediately and stabilize mixed-size reordering\n- fix: 加固相机预览层 isPreviewing KVO 回调的 Swift 6 跨线程安全\n- fix: 稳定锁屏拍照键启动首帧和工作台接力过渡\n- feat: 支持 App Store 搜应用与自定义 DeepLink，新增 75+ 快捷路径与 56 枚 SVG 矢量图标\n- fix: 修复拍下照片保存相册时 Swift 6 主线程断言闪退",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.14/DuoDeck-1.0-mav.14-unsigned.ipa",
-          "size": 2035535,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.18",
+      "version": "1.0-mav.19",
       "buildVersion": "1",
-      "versionDate": "2026-12-16T10:05:43Z",
-      "versionDescription": "DuoDeck 1.0-mav.18（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: unify icon/text placement editor, scrollable size-preserving edit mode with single-page save gate, and per-page edit lock",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.18/DuoDeck-1.0-mav.18-unsigned.ipa",
-      "size": 2768893
+      "versionDate": "2026-12-16T13:29:17Z",
+      "versionDescription": "DuoDeck 1.0-mav.19（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- perf(camera): run the camera on demand to cut foreground power",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.19/DuoDeck-1.0-mav.19-unsigned.ipa",
+      "size": 2798445
     },
     {
       "name": "MuseKit",
