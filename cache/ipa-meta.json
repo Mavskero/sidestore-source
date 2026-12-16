@@ -1090,5 +1090,12 @@
     "minOSVersion": "18.0",
     "updated_at": "2026-12-16T08:20:09Z",
     "version": "2.6.0-mav.5"
+  },
+  "RA_kwDOWTXsb841BF5P": {
+    "buildVersion": "6",
+    "bundleIdentifier": "app.musekit.mobile",
+    "minOSVersion": "18.0",
+    "updated_at": "2026-12-16T08:34:32Z",
+    "version": "2.6.0-mav.6"
   }
 }

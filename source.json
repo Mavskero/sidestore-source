@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0-mav.6",
+          "buildVersion": "6",
+          "date": "2026-12-16T08:34:34Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.6 (Build 6)\n\n- **二次元娘弹出/弹入速率调节**：在「外观 → MuseKit Persona」设置中新增「弹出/弹入速率」控制区，支持 `0.7×` / `1.0×` / `1.3×` / `1.6×` 一键预设，以及弹出速率与弹入速率 `0.5×–2.0×`（步进 `0.1×`）独立微调与一键重置，持久化保存并实时缩放四段弹出与三段弹入动效时长。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.6/MuseKit-2.6.0-mav.6-unsigned.ipa",
+          "size": 71146279,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.6.0-mav.5",
           "buildVersion": "5",
           "date": "2026-12-16T08:20:10Z",
@@ -668,23 +677,14 @@
           "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.2/MuseKit-2.6.0-mav.2-unsigned.ipa",
           "size": 61922242,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.1",
-          "buildVersion": "1",
-          "date": "2026-12-14T17:52:34Z",
-          "localizedDescription": "MuseKit 2.6.0-mav.1（build 1）\n\n基于上游 pingdotgg/t3code 2.6.0 魔改的独立客户端（未签名 IPA，供 SideStore 签名安装）。独立 Bundle ID `app.musekit.mobile`，可与官方 T3 Code 并存，完整保留桌面小组件、Live Activity 灵动岛与系统分享扩展。\n\n**主要特性**\n- **六位内置二次元娘看板娘**：Claude、GPT、Gemini、DeepSeek、Grok、Kimi（每角色随包内嵌头像 / 探头 / 立绘三套 PNG 资源），并支持自定义导入角色包\n- **输入框探头与胶囊「住进去」动画**：收起键盘时二次元娘自然探头于输入框上方，模型胶囊保留官方模型图标；弹出键盘或触发避让时，角色以弹簧过渡动画平滑「住进」模型胶囊（支持 4 种避让模式）\n- **iOS 26 / 27 Liquid Glass 适配**：输入栏、模型胶囊、角色面板全面接入原生液态玻璃材质，并兼容系统「降低透明度」与深浅色主题\n- **iPhone Duo 折叠屏适配**：外屏 / 内屏展开自适应双栏布局与侧栏角色常驻位\n- **小组件与 Live Activity**：桌面小组件、系统分享菜单与灵动岛实时活动按模型自动联动角色主题色",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.1/MuseKit-2.6.0-mav.1-unsigned.ipa",
-          "size": 61897996,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.5",
-      "buildVersion": "5",
-      "versionDate": "2026-12-16T08:20:10Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.5 (Build 5)\n\n- **二次元娘拉起动画补齐帧数与细节**：将弹出动画升级为 520ms 四段完整缓动（柔顺探出 → +12pt 拉伸越界 → +4pt 软弹挤压 → 轻柔落位），细节与帧感对齐收起动画，并加固快速反转与点击叠加防裁切。\n- **修复全入口长按新建无所属项目会话**：新增独立原生 Liquid Glass 按钮组件 `T3ComposeButtonView` 并全量覆盖顶栏、底栏与折叠/外屏新建会话键，解决栏内手势竞争、拇指微移防误取消与跨标签无项目会话跳转问题。\n- **优化会话列表常态标题对比度**：现存会话列表常态标题改为实色主前景色（浅色下实近黑、深色下亮白）+ 中等字重，未读/待处理使用加粗区分，已搞定栏保持柔和降权以突出分界。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.5/MuseKit-2.6.0-mav.5-unsigned.ipa",
-      "size": 71140513
+      "version": "2.6.0-mav.6",
+      "buildVersion": "6",
+      "versionDate": "2026-12-16T08:34:34Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.6 (Build 6)\n\n- **二次元娘弹出/弹入速率调节**：在「外观 → MuseKit Persona」设置中新增「弹出/弹入速率」控制区，支持 `0.7×` / `1.0×` / `1.3×` / `1.6×` 一键预设，以及弹出速率与弹入速率 `0.5×–2.0×`（步进 `0.1×`）独立微调与一键重置，持久化保存并实时缩放四段弹出与三段弹入动效时长。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.6/MuseKit-2.6.0-mav.6-unsigned.ipa",
+      "size": 71146279
     },
     {
       "name": "SideStore (Mav)",
