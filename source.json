@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0-mav.5",
+          "buildVersion": "5",
+          "date": "2026-12-16T08:20:10Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.5 (Build 5)\n\n- **二次元娘拉起动画补齐帧数与细节**：将弹出动画升级为 520ms 四段完整缓动（柔顺探出 → +12pt 拉伸越界 → +4pt 软弹挤压 → 轻柔落位），细节与帧感对齐收起动画，并加固快速反转与点击叠加防裁切。\n- **修复全入口长按新建无所属项目会话**：新增独立原生 Liquid Glass 按钮组件 `T3ComposeButtonView` 并全量覆盖顶栏、底栏与折叠/外屏新建会话键，解决栏内手势竞争、拇指微移防误取消与跨标签无项目会话跳转问题。\n- **优化会话列表常态标题对比度**：现存会话列表常态标题改为实色主前景色（浅色下实近黑、深色下亮白）+ 中等字重，未读/待处理使用加粗区分，已搞定栏保持柔和降权以突出分界。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.5/MuseKit-2.6.0-mav.5-unsigned.ipa",
+          "size": 71140513,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.6.0-mav.4",
           "buildVersion": "4",
           "date": "2026-12-15T19:34:29Z",
@@ -670,12 +679,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.4",
-      "buildVersion": "4",
-      "versionDate": "2026-12-15T19:34:29Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.4 (Build 4)\n\n- **Plan A 果冻探头动画（Jelly Pop & Anticipation）**：二次元娘弹出时带底部锚点弹性拉伸与 +10pt 轻越界回落，收起时先 +7pt 预备轻提再顺滑收入 Liquid Glass 边缘，支持左右侧倾角镜像与快速连续切换防跳变。\n- **输入框聚焦主题光环**：打开软键盘聚焦、二次元娘缩回时，输入框外圈同步亮起当前角色主题色细边与柔光光晕，收起键盘时平滑消退。\n- **宽松上拉收起阈值**：放宽对话列表上拉收起二次元娘的距离并加入迟滞（上拉满 190pt 收起，回到底部 96pt 内重新弹出）。\n- **长按新建会话直开无项目会话**：长按底部 Liquid Glass 新建会话键触发 120Hz 环形充能光弧、图标切换 `sparkles`、双段震动与外扩散波纹，直接新建无所属项目的快速会话。\n- **点击二次元娘弹性互动**：轻点露在输入框上方的二次元娘触发底部锚点 Q 弹回弹动效与轻震动反馈（320ms 冷却防连点）。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.4/MuseKit-2.6.0-mav.4-unsigned.ipa",
-      "size": 71131823
+      "version": "2.6.0-mav.5",
+      "buildVersion": "5",
+      "versionDate": "2026-12-16T08:20:10Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.5 (Build 5)\n\n- **二次元娘拉起动画补齐帧数与细节**：将弹出动画升级为 520ms 四段完整缓动（柔顺探出 → +12pt 拉伸越界 → +4pt 软弹挤压 → 轻柔落位），细节与帧感对齐收起动画，并加固快速反转与点击叠加防裁切。\n- **修复全入口长按新建无所属项目会话**：新增独立原生 Liquid Glass 按钮组件 `T3ComposeButtonView` 并全量覆盖顶栏、底栏与折叠/外屏新建会话键，解决栏内手势竞争、拇指微移防误取消与跨标签无项目会话跳转问题。\n- **优化会话列表常态标题对比度**：现存会话列表常态标题改为实色主前景色（浅色下实近黑、深色下亮白）+ 中等字重，未读/待处理使用加粗区分，已搞定栏保持柔和降权以突出分界。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.5/MuseKit-2.6.0-mav.5-unsigned.ipa",
+      "size": 71140513
     },
     {
       "name": "SideStore (Mav)",
