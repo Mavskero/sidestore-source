@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0-mav.8",
+          "buildVersion": "8",
+          "date": "2026-12-17T02:08:28Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.8（Build 8）\n\n- 会话列表新增橙黄色小笔和「草稿」标记，替代最后执行时间。发送或清空文字后恢复时间显示，工作中和待审批等状态仍会保留。\n- 修复从新建会话返回列表时，右栏先出现搜索按钮、随后才出现新建按钮的问题。长按新建仍可直接打开无项目会话。\n- 改善打开和切换会话时的首屏排版，减少长消息换行和列表定位引起的内容跳动。\n- 修复输入多行文字后收起键盘时，右侧收键盘按钮短暂残留、看板娘先缩成小点再突然放大的问题。\n- 清理 Claude 看板娘发丝间残留的背景。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.8/MuseKit-2.6.0-mav.8-unsigned.ipa",
+          "size": 71038639,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.6.0-mav.6",
           "buildVersion": "6",
           "date": "2026-12-16T08:34:34Z",
@@ -668,23 +677,14 @@
           "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.3/MuseKit-2.6.0-mav.3-unsigned.ipa",
           "size": 71108031,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.2",
-          "buildVersion": "2",
-          "date": "2026-12-14T18:58:55Z",
-          "localizedDescription": "MuseKit 2.6.0-mav.2（build 2）\n\n基于上游 pingdotgg/t3code 2.6.0 魔改（未签名 IPA，供 SideStore 签名安装，可覆盖 `2.6.0-mav.1` 并保留本地数据）。\n\n**实机 Bug 修复**\n- **修复点击输入框弹不出的问题**：根治键盘弹出时动画 `zIndex` 触发原生父视图重排导致 `UITextView` 失焦退出编辑的 Bug，改为固定原生层级 + 非交互叠加层，已通过 iOS 27.2 UIKit 模拟器实测验证\n- **修复翻到底部反复回弹**：彻底解耦底部滚动按钮（`isAtEnd`）与看板娘底部预留间距，避免滚动到底部时 `contentInset` 反复跳变回弹\n\n**新增与体验优化**\n- **对话界面通透半透明**：移除列表不透明遮罩，聊天消息气泡、代码块与输入对话框采用克制通透透明度（自动适配深浅色与系统「降低透明度」），背景二次元角色清晰可见且保证 WCAG AA 阅读对比度\n- **外观主题新增「随模型配色」**：在 设置 → 外观 → 主题 中可选「随模型配色」，按 Claude / GPT / Gemini / DeepSeek / Grok / Kimi 六位角色自动切换克制协调的深浅双套配色\n- **设置项统一与扩展**：从对话面板移除探头 / 舞台 / 专注按钮统一收归 设置 → 外观 → MuseKit 看板娘，并新增看板娘**大小缩放**、**位置（左 / 中 / 右 + X/Y 微调偏移）**与**保持静止**开关\n- **小人弹出更干脆 + 切角色自动选默认配置**：大幅提速看板娘弹出与「住进胶囊」动效；在选角面板切换角色时自动预选其默认模型与默认推理强度，点击「完成」或点击框外均可直接生效",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.2/MuseKit-2.6.0-mav.2-unsigned.ipa",
-          "size": 61922242,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.6",
-      "buildVersion": "6",
-      "versionDate": "2026-12-16T08:34:34Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.6 (Build 6)\n\n- **二次元娘弹出/弹入速率调节**：在「外观 → MuseKit Persona」设置中新增「弹出/弹入速率」控制区，支持 `0.7×` / `1.0×` / `1.3×` / `1.6×` 一键预设，以及弹出速率与弹入速率 `0.5×–2.0×`（步进 `0.1×`）独立微调与一键重置，持久化保存并实时缩放四段弹出与三段弹入动效时长。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.6/MuseKit-2.6.0-mav.6-unsigned.ipa",
-      "size": 71146279
+      "version": "2.6.0-mav.8",
+      "buildVersion": "8",
+      "versionDate": "2026-12-17T02:08:28Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.8（Build 8）\n\n- 会话列表新增橙黄色小笔和「草稿」标记，替代最后执行时间。发送或清空文字后恢复时间显示，工作中和待审批等状态仍会保留。\n- 修复从新建会话返回列表时，右栏先出现搜索按钮、随后才出现新建按钮的问题。长按新建仍可直接打开无项目会话。\n- 改善打开和切换会话时的首屏排版，减少长消息换行和列表定位引起的内容跳动。\n- 修复输入多行文字后收起键盘时，右侧收键盘按钮短暂残留、看板娘先缩成小点再突然放大的问题。\n- 清理 Claude 看板娘发丝间残留的背景。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.8/MuseKit-2.6.0-mav.8-unsigned.ipa",
+      "size": 71038639
     },
     {
       "name": "SideStore (Mav)",
