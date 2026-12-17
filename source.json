@@ -570,6 +570,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.24",
+          "buildVersion": "1",
+          "date": "2026-12-17T07:48:08Z",
+          "localizedDescription": "DuoDeck 1.0-mav.24（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: bundle a URL scheme library and launch sideloaded apps via SideStore schemes",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.24/DuoDeck-1.0-mav.24-unsigned.ipa",
+          "size": 2920527,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.23",
           "buildVersion": "1",
           "date": "2026-12-17T07:06:48Z",
@@ -604,23 +613,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.20/DuoDeck-1.0-mav.20-unsigned.ipa",
           "size": 2758348,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.19",
-          "buildVersion": "1",
-          "date": "2026-12-16T13:29:17Z",
-          "localizedDescription": "DuoDeck 1.0-mav.19（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- perf(camera): run the camera on demand to cut foreground power",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.19/DuoDeck-1.0-mav.19-unsigned.ipa",
-          "size": 2798445,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.23",
+      "version": "1.0-mav.24",
       "buildVersion": "1",
-      "versionDate": "2026-12-17T07:06:48Z",
-      "versionDescription": "DuoDeck 1.0-mav.23（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix(camera): treat in-app Camera Control presses as the secondary action\n- feat: launch uncatalogued App Store apps directly by bundle ID",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.23/DuoDeck-1.0-mav.23-unsigned.ipa",
-      "size": 2895290
+      "versionDate": "2026-12-17T07:48:08Z",
+      "versionDescription": "DuoDeck 1.0-mav.24（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: bundle a URL scheme library and launch sideloaded apps via SideStore schemes",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.24/DuoDeck-1.0-mav.24-unsigned.ipa",
+      "size": 2920527
     },
     {
       "name": "MuseKit",
