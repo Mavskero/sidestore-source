@@ -195,6 +195,13 @@
     "updated_at": "2026-12-12T05:19:44Z",
     "version": "1.0.26-mav.17"
   },
+  "RA_kwDOWCI7sc41ftw8": {
+    "buildVersion": "32",
+    "bundleIdentifier": "com.hupux.HupuX",
+    "minOSVersion": "26.5",
+    "updated_at": "2026-12-17T19:42:25Z",
+    "version": "1.8.19-mav.24"
+  },
   "RA_kwDOWCI7sc4x4lf-": {
     "buildVersion": "32",
     "bundleIdentifier": "com.hupux.HupuX",
