@@ -634,6 +634,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0-mav.10",
+          "buildVersion": "10",
+          "date": "2026-12-17T20:24:29Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.10（Build 10）\n\n- **模型选择面板极简重构**：移除顶部「召唤缪斯」标题、说明文案与冗余模型摘要文字，仅保留顶部「全部模型」与「完成」操作胶囊，打开即直达二次元立绘与模型选项。\n- **Codex 风格思考等级动效横条**：在模型子选项下方新增支持点按与跟手横滑的思考等级横条，动态适配每个模型的真实档位（支持 2 档布尔开关、Opus 3 档 `Low→High`、Claude 4/5 档、GPT-6.2-Astra 6 档与 GPT-6.3-Astra 7 档 `Low→Max→Ultra→Persistent`），并针对窄屏多档自动防重叠排布。\n- **六位二次元娘专属动效主题**：拉得越靠右动效越华丽（含渐进触觉反馈），且每种角色专属定制——GPT「星轨星辰」、Claude「曦光金页」、Gemini「双子棱镜」、DeepSeek「深渊鲸汐」、Grok「猩红电弧」、Kimi「月影虹镜」；`Persistent` 档额外触发恒星超频压轴光环，系统「减弱动态效果」与静态模式自动退回静态色带。\n- **新建会话看板娘持续显示（含 Build 9 修复）**：修复新建 Session 后二次元看板娘在工作区/分支按钮加载后闪现消失的问题，使其稳定常驻输入框上方。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.10/MuseKit-2.6.0-mav.10-unsigned.ipa",
+          "size": 71073648,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.6.0-mav.8",
           "buildVersion": "8",
           "date": "2026-12-17T02:08:28Z",
@@ -668,23 +677,14 @@
           "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.4/MuseKit-2.6.0-mav.4-unsigned.ipa",
           "size": 71131823,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.3",
-          "buildVersion": "3",
-          "date": "2026-12-15T13:47:33Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.3 (Build 3)\n\n### 本次更新\n1. **输入框模型图标保持官方原样式 + 重做收起动画**：打开输入框时模型胶囊始终保持官方模型图标；二次元娘改为平滑收进输入框玻璃边缘背后，收起/弹出过渡更自然流畅，且保持键盘焦点稳定。\n2. **背景 Stage 立绘锁定大小与位置**：背景立绘锚定在固定屏幕静止位置，不再随输入框弹出、草稿增高、浮层出现或滚动拖拽改变位置和缩放。\n3. **内外屏统一布局**：移除展开内屏（iPhone Duo / iPad）的左侧二次元停靠栏，与外屏统一在输入框上方显示二次元娘与模型切换胶囊。\n4. **全员高分辨率重绘抗锯齿立绘**：6 位角色（Claude / GPT / Gemini / DeepSeek / Grok / Kimi）全套重绘至 Retina 高清分辨率并精确去绿边抗锯齿，消除颗粒感与锯齿。\n5. **精简右侧导航栏**：移除右侧导航栏中的 PR 图标，保持界面清爽。\n6. **左侧会话列表重构**：移除「工作中」独立分栏，仅保留「现存」与「已搞定」两栏并强化分界视觉；现存会话按 **已完成未读 → 工作中 → 其余会话** 分层并按最后活动时间倒序排列；`No project` 会话自动隐藏项目字段。\n7. **恢复上翻隐藏 / 触底弹出（零回弹）**：任意水平位置（左 / 中 / 右）上翻页面时二次元娘平滑隐藏，回到底部时干脆弹回，同时保持底部 inset 恒定不抖动。\n8. **回到底部箭头动画 + 思考中图标转圈**：为回到底部箭头补齐弹性弹出与收起动画；移除与箭头重叠的「思考中」小气泡，改为输入框内官方模型图标外圈平滑旋转过渡动画。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.3/MuseKit-2.6.0-mav.3-unsigned.ipa",
-          "size": 71108031,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.8",
-      "buildVersion": "8",
-      "versionDate": "2026-12-17T02:08:28Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.8（Build 8）\n\n- 会话列表新增橙黄色小笔和「草稿」标记，替代最后执行时间。发送或清空文字后恢复时间显示，工作中和待审批等状态仍会保留。\n- 修复从新建会话返回列表时，右栏先出现搜索按钮、随后才出现新建按钮的问题。长按新建仍可直接打开无项目会话。\n- 改善打开和切换会话时的首屏排版，减少长消息换行和列表定位引起的内容跳动。\n- 修复输入多行文字后收起键盘时，右侧收键盘按钮短暂残留、看板娘先缩成小点再突然放大的问题。\n- 清理 Claude 看板娘发丝间残留的背景。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.8/MuseKit-2.6.0-mav.8-unsigned.ipa",
-      "size": 71038639
+      "version": "2.6.0-mav.10",
+      "buildVersion": "10",
+      "versionDate": "2026-12-17T20:24:29Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.10（Build 10）\n\n- **模型选择面板极简重构**：移除顶部「召唤缪斯」标题、说明文案与冗余模型摘要文字，仅保留顶部「全部模型」与「完成」操作胶囊，打开即直达二次元立绘与模型选项。\n- **Codex 风格思考等级动效横条**：在模型子选项下方新增支持点按与跟手横滑的思考等级横条，动态适配每个模型的真实档位（支持 2 档布尔开关、Opus 3 档 `Low→High`、Claude 4/5 档、GPT-6.2-Astra 6 档与 GPT-6.3-Astra 7 档 `Low→Max→Ultra→Persistent`），并针对窄屏多档自动防重叠排布。\n- **六位二次元娘专属动效主题**：拉得越靠右动效越华丽（含渐进触觉反馈），且每种角色专属定制——GPT「星轨星辰」、Claude「曦光金页」、Gemini「双子棱镜」、DeepSeek「深渊鲸汐」、Grok「猩红电弧」、Kimi「月影虹镜」；`Persistent` 档额外触发恒星超频压轴光环，系统「减弱动态效果」与静态模式自动退回静态色带。\n- **新建会话看板娘持续显示（含 Build 9 修复）**：修复新建 Session 后二次元看板娘在工作区/分支按钮加载后闪现消失的问题，使其稳定常驻输入框上方。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.10/MuseKit-2.6.0-mav.10-unsigned.ipa",
+      "size": 71073648
     },
     {
       "name": "SideStore (Mav)",
