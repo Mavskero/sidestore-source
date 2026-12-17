@@ -815,6 +815,70 @@
       "size": 3236136
     },
     {
+      "name": "PicaX",
+      "bundleIdentifier": "moye.PicaX",
+      "developerName": "youshen2",
+      "subtitle": "SwiftUI 液态玻璃多源漫画阅读器 · 上游自动同步",
+      "localizedDescription": "原生 SwiftUI 构建的多漫画源 iOS 客户端（支持 iOS 26+ Liquid Glass 与 iPhone Duo 适配），自动同步上游 youshen2/PicaX 正式版未签名 iOS IPA（不含 Watch 扩展）。集成 PicACG（哔咔漫画）、JMComic（禁漫天堂）、E-Hentai / ExHentai、NHentai、Hitomi、绅士漫画、拷贝漫画等多平台浏览、聚合搜索、收藏、离线下载与灵动岛下载进度通知。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/picax.png",
+      "tintColor": "#DB5C64",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "2612121",
+          "date": "2026-12-12T08:59:55Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.0`\n- Commit：`9ef1f5e9b7c698058fcb71b4b57621e1c5598e36`\n- 构建编号：`73`\n\n## 更新内容\n\n- 增加了对拷贝漫画的支持，Apple Watch 上也能搜索和阅读\n- 修复了 iPhone Duo 未能在编译后适配的问题\n- 修复了 JMComic 频繁要求重新登录的问题\n- 修复了绅士漫画部分图片无法加载的问题\n- 优化了 JMComic 的默认访问线路\n\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.0/PicaX-unsigned.ipa",
+          "size": 16712824,
+          "minOSVersion": "15.2"
+        },
+        {
+          "version": "1.3.0",
+          "buildVersion": "2610161",
+          "date": "2026-12-05T02:33:12Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.3.0`\n- Commit：`6f173e15d3bfcda512c0bf93c53b75a2c30323e1`\n- 构建编号：`70`\n\n## 更新内容\n\n- 重构了 macOS 桌面端界面，提供带「浏览 / 资料库」分组的侧边栏、独立系统设置窗口（`⌘,`）、完整菜单栏与快捷键导航，并统一优化了引导页、协议确认、更新日志、漫画详情页、设置页与各类弹窗的桌面排版\n- 增加了 macOS 多窗口阅读与详情浏览功能，支持在独立窗口中并排阅读多部漫画、阅读窗口置顶与全屏切换，并在右键菜单中提供“在新窗口中打开详情 / 在新窗口中阅读”\n- 增加了 macOS 专属桌面集成与设置项，支持程序坞图标显示下载与追更角标、拖放 ZIP/CBZ/PDF 本地导入或拖入链接直达、在访达中直接定位已下载漫画与缓存目录，以及支持触控 ID 与 Mac 密码的应用锁（`⌃⌘L` 立即锁定）\n- 增加了 macOS 阅读器桌面交互支持，支持触控板捏合、双击、Option + 滚轮与 `⌘+` / `⌘-` / `⌘0` 缩放、平滑自动翻页、滚动自动隐藏控制栏、阅读时保持显示器常亮，以及已下载列表多选批量删除\n- 增加了对 iPhone Duo 的初步适配，支持动态窗口尺寸变化时的阅读位置与缩放焦点保持\n- 增加了 iPhone Duo 与大屏双页跨页阅读模式，支持单章与整卷横向翻页自动切换、封面单页、宽幅跨页原图自适应单页，以及默认无缝贴合中缝（像实体书一样连在一起）与“半折避让 / 固定微缝”中缝样式设置\n- 增加了 E-Hentai / ExHentai、NHentai、绅士漫画、JMComic、Hitomi 的 Cookie 登录功能，支持快捷字段与多格式（Cookie 头、多行键值、TSV、cookies.txt、JSON）粘贴导入、联网验证及一键复制已保存 Cookie\n- 增加了连续滚动阅读宽屏居中宽度设置与阅读器/全局折叠屏与大屏适配设置项\n- 增加了漫画详情页在 iPhone Duo 展开内屏与书本折叠姿态下的左右双栏自适应布局（iOS 27.1+ 使用原生 ArrangementView）\n- 增加了阅读器底部页码进度滑块与快捷阅读设置面板，支持阅读背景、护眼压暗强度、屏幕常亮和滚动自动隐藏控制栏\n- 增加了阅读器外接键盘快捷键支持\n- 增加了漫画列表滑动快捷操作，支持快速收藏、加入稍后再读与移除\n- 增加了漫画列表与浏览页分页加载失败后的页脚重试\n- 增加了漫画详情页本地收藏夹一键移除、章节已读/已下载状态徽标、章节搜索与定位当前章节\n- 增加了漫画封面双击缩放、下拉关闭与系统分享功能\n- 增加了默认启动页面设置\n- 增加了首页追更未读角标与追更左滑标为已读\n- 增加了历史记录搜索与一键清空功能\n- 增加了本地收藏排序选项，以及发现、收藏与标签页的列表/瀑布流一键切换\n- 增加了下载队列状态横幅、批量暂停/继续/重试失败及错误详情复制\n- 增加了已下载列表搜索、容量统计、多选批量删除与选章批量全选/反选\n- 增加了图片内存缓存档位设置与手动释放内存缓存入口\n- 增加了原生触感反馈开关\n- 增加了非阻塞轻提示（Toast）反馈\n- 增加了 Apple Watch 互联连接状态诊断与手动“立即同步”功能\n- 修复了 macOS 下漫画详情页未能触发宽屏左右双栏布局的问题\n- 修复了搜索框展开后工具栏选项消失的问题\n- 修复了 iOS 15.2–16.x 环境下阅读器分页滚动失效、暗色工具栏外观异常与失效图标的问题\n- 修复了应用锁界面未跟随深浅色外观设置的问题\n- 修复了数字设置项在输入过程中实时截断历史记录或缓存数据的问题\n- 修复了评论发送失败时清空已加载评论列表的问题\n- 修复了图片缓存并发锁隐患\n- 修复了分类页取消加载误报失败的问题\n- 修复了收藏加载更多失败时清空已有列表的问题\n- 修复了下载引擎并发队列竞态及暂停或移除后无法即时取消任务的问题\n- 修复了无详情缓存时离线章节状态错位的问题\n- 修复了 iPhone Duo 展开或合上切换窗口尺寸时，分页阅读器滚动位置偏移到跨页中间的问题\n- 修复了 E-Hentai 发现、搜索与订阅页未携带登录账号 Cookie 导致 ExHentai 及订阅访问失败的问题\n- 优化了 SQLite 存储性能，启用 WAL 模式与批量事务写入，消除阅读翻页与稍后再读时的重复全表重载\n- 优化了屏蔽词、E-Hentai 标签检索速度与网络请求重试退避策略\n- 优化了阅读器离屏图片内存回收、JM 图片单次重排、正向优先并发预加载与 120Hz 平滑自动滚动\n- 优化了阅读器章节选择器自动定位、搜索筛选与章节评论失败重试体验\n- 优化了漫画列表与详情页的布局性能、原生流式标签排版及动态封面像素计算\n- 优化了聚合搜索节流刷新、常用搜索一键直达及首页、搜索与分类页的下拉刷新体验\n- 优化了离线详情支持点击已下载章节直接阅读、下载列表封面缓存及 PDF/ZIP 导出取消清理\n- 优化了阅读器设置分组与预览裁切，完善新功能设置入口与设置搜索关键词，并在 macOS 隐藏仅 iOS 可用的 Watch 互联选项\n- 优化了 iPhone Duo 系统侧边竖向栏、非对称容器边距及硬件保留区域避让，使主标签栏、阅读器工具栏、页码滑块、浮层、Toast、瀑布流与引导页自动避开摄像头遮挡与物理折痕\n\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.3.0/PicaX-unsigned.ipa",
+          "size": 13053895,
+          "minOSVersion": "15.2"
+        },
+        {
+          "version": "1.2.5",
+          "buildVersion": "2610161",
+          "date": "2026-10-16T12:14:42Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.5`\n- Commit：`04a9f1b93158605a6f92f250e09e079bb6c9f2fa`\n- 构建编号：`64`\n\n## 更新内容\n\n- 修改了搜索页UI\n- 增加了阅读器内放大后的跨页支持\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.5/PicaX-unsigned.ipa",
+          "size": 12107911,
+          "minOSVersion": "15.2"
+        },
+        {
+          "version": "1.2.4",
+          "buildVersion": "2609261",
+          "date": "2026-09-26T14:17:23Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.4`\n- Commit：`6be06e2d598643e07e8dcaddd2962d1aa1a62ea2`\n- 构建编号：`63`\n\n## 更新内容\n\n- 修改了应用图标并适配了深色图标\n- 增加了多书籍纵向连续阅读开关\n- 增加了默认开启本地阅后即焚开关\n- 修复了JMComic登录功能实现的问题\n- 优化了搜索页面的控件\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.4/PicaX-unsigned.ipa",
+          "size": 12107403,
+          "minOSVersion": "15.2"
+        },
+        {
+          "version": "1.2.3",
+          "buildVersion": "2609051",
+          "date": "2026-09-05T07:56:16Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.3`\n- Commit：`ae2e34f7349c259e99142c05429f249c4c4ed84a`\n- 构建编号：`61`\n\n## 更新内容\n\n- 增加了搜索组合预览、逐平台请求进度、结果分批展示和失败平台重试\n- 增加了可命名、编辑和置顶的常用搜索\n- 增加了临时查看屏蔽内容功能\n- 增加了多源版本查看、详情页其他来源入口\n- 增加了下载完整性检查及缺失、损坏页面的单独修复\n- 增加了支持页面缩略图、备注和跨章节跳转的阅读书签\n- 增加了 ZIP、CBZ、PDF 本地漫画导入及 PDF 阅读分辨率设置\n- 增加了 iOS 应用锁，支持 Face ID、Touch ID、设备密码和后台锁定时间设置\n- 增加了常用搜索、书签和版本分组的备份合并支持\n- 增加了搜索关键词 /、& 表达式的括号嵌套支持\n- 增加了内置的Clash代理功能\n- 修复了 NHentai、E-Hentai 和 Hitomi 等平台的标签屏蔽词未生效的问题\n- 修复了漫画详情高级过渡未完成时右滑返回导致底部标签栏消失的问题\n- 修复了部分情况下阅读器连续滚动时画面抖动的问题\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.3/PicaX-unsigned.ipa",
+          "size": 11241040,
+          "minOSVersion": "15.2"
+        }
+      ],
+      "version": "1.4.0",
+      "buildVersion": "2612121",
+      "versionDate": "2026-12-12T08:59:55Z",
+      "versionDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.0`\n- Commit：`9ef1f5e9b7c698058fcb71b4b57621e1c5598e36`\n- 构建编号：`73`\n\n## 更新内容\n\n- 增加了对拷贝漫画的支持，Apple Watch 上也能搜索和阅读\n- 修复了 iPhone Duo 未能在编译后适配的问题\n- 修复了 JMComic 频繁要求重新登录的问题\n- 修复了绅士漫画部分图片无法加载的问题\n- 优化了 JMComic 的默认访问线路\n\n\n---\n\n由 GitHub Actions 自动发布。",
+      "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.0/PicaX-unsigned.ipa",
+      "size": 16712824
+    },
+    {
       "name": "GoldenNugget Mobile",
       "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
       "developerName": "GoldensHQ",

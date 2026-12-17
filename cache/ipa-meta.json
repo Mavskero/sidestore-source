@@ -1,4 +1,39 @@
 {
+  "RA_kwDOTG5-7s4ghEvL": {
+    "buildVersion": "2609051",
+    "bundleIdentifier": "moye.PicaX",
+    "minOSVersion": "15.2",
+    "updated_at": "2026-09-05T07:56:17Z",
+    "version": "1.2.3"
+  },
+  "RA_kwDOTG5-7s4jNtoD": {
+    "buildVersion": "2609261",
+    "bundleIdentifier": "moye.PicaX",
+    "minOSVersion": "15.2",
+    "updated_at": "2026-09-26T14:17:25Z",
+    "version": "1.2.4"
+  },
+  "RA_kwDOTG5-7s4mlATh": {
+    "buildVersion": "2610161",
+    "bundleIdentifier": "moye.PicaX",
+    "minOSVersion": "15.2",
+    "updated_at": "2026-10-16T12:14:44Z",
+    "version": "1.2.5"
+  },
+  "RA_kwDOTG5-7s4xxALH": {
+    "buildVersion": "2610161",
+    "bundleIdentifier": "moye.PicaX",
+    "minOSVersion": "15.2",
+    "updated_at": "2026-12-05T02:33:13Z",
+    "version": "1.3.0"
+  },
+  "RA_kwDOTG5-7s4z0T_U": {
+    "buildVersion": "2612121",
+    "bundleIdentifier": "moye.PicaX",
+    "minOSVersion": "15.2",
+    "updated_at": "2026-12-12T08:59:57Z",
+    "version": "1.4.0"
+  },
   "RA_kwDOU57S_c40Fe-_": {
     "buildVersion": "5",
     "bundleIdentifier": "com.liweimin.jmviewer",

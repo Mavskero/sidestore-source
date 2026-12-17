@@ -335,6 +335,21 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/jmviewer.png",
       "tintColor": "#FF7EA4",
       "category": "entertainment"
+    },
+    {
+      "id": "picax",
+      "repo": "youshen2/PicaX",
+      "tagPattern": "^v\\d+\\.\\d+(?:\\.\\d+)*$",
+      "assetPattern": "^PicaX-unsigned\\.ipa$",
+      "versionSource": "ipa",
+      "name": "PicaX",
+      "bundleIdentifier": "moye.PicaX",
+      "developerName": "youshen2",
+      "subtitle": "SwiftUI 液态玻璃多源漫画阅读器 · 上游自动同步",
+      "localizedDescription": "原生 SwiftUI 构建的多漫画源 iOS 客户端（支持 iOS 26+ Liquid Glass 与 iPhone Duo 适配），自动同步上游 youshen2/PicaX 正式版未签名 iOS IPA（不含 Watch 扩展）。集成 PicACG（哔咔漫画）、JMComic（禁漫天堂）、E-Hentai / ExHentai、NHentai、Hitomi、绅士漫画、拷贝漫画等多平台浏览、聚合搜索、收藏、离线下载与灵动岛下载进度通知。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/picax.png",
+      "tintColor": "#DB5C64",
+      "category": "entertainment"
     }
   ],
   "pinnedApps": [
