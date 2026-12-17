@@ -570,6 +570,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0-mav.22",
+          "buildVersion": "1",
+          "date": "2026-12-17T06:52:22Z",
+          "localizedDescription": "DuoDeck 1.0-mav.22（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: render watermark/line-art icons from 1024px App Store master for crisp enlargement",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.22/DuoDeck-1.0-mav.22-unsigned.ipa",
+          "size": 2879428,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0-mav.21",
           "buildVersion": "1",
           "date": "2026-12-17T04:33:36Z",
@@ -604,23 +613,14 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.18/DuoDeck-1.0-mav.18-unsigned.ipa",
           "size": 2768893,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.17",
-          "buildVersion": "1",
-          "date": "2026-12-16T09:21:55Z",
-          "localizedDescription": "DuoDeck 1.0-mav.17（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(tiles): add custom fonts/text layout, +8% corner presets, 512px AA icons, decoration controls & fix camera edit tap",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.17/DuoDeck-1.0-mav.17-unsigned.ipa",
-          "size": 2681509,
-          "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.21",
+      "version": "1.0-mav.22",
       "buildVersion": "1",
-      "versionDate": "2026-12-17T04:33:36Z",
-      "versionDescription": "DuoDeck 1.0-mav.21（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: isolate workbench drafts and preserve tile geometry across editing and capture\n- feat: support iOS 18-style free grid placement with snap ghost and coordinate persistence",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.21/DuoDeck-1.0-mav.21-unsigned.ipa",
-      "size": 2871509
+      "versionDate": "2026-12-17T06:52:22Z",
+      "versionDescription": "DuoDeck 1.0-mav.22（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: render watermark/line-art icons from 1024px App Store master for crisp enlargement",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.22/DuoDeck-1.0-mav.22-unsigned.ipa",
+      "size": 2879428
     },
     {
       "name": "MuseKit",
