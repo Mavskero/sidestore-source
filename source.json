@@ -272,21 +272,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.6.0-mav.11",
-          "buildVersion": "11",
-          "date": "2026-12-18T04:32:52Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.11（Build 11）\n\n- 修复上翻长会话时，加载更早的消息或重新计算消息高度可能把阅读位置拉回底部的问题。回到最下方后继续自动跟随新回复。\n- 角色面板和「全部模型」共用本机的思考等级记录。切换模型后再切回来，会恢复该模型上次使用的档位。不同提供方实例和不同子模型分别保存，重启后仍保留。\n- 切换角色时优先选回上次使用的可用子模型。重复点击当前角色会保留本会话的选择。已下线的模型或不再支持的档位会回退到可用选项。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.11/MuseKit-2.6.0-mav.11-unsigned.ipa",
-          "size": 71074972,
+          "version": "2.6.0-mav.12",
+          "buildVersion": "12",
+          "date": "2026-12-18T08:49:35Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.12（Build 12）\n\n- 修复部分会话上翻时，长消息突然覆盖当前内容、短暂白屏并跳回底部的问题。\n- 长消息进入屏幕前就按折叠后的高度占位。短消息仍完整显示，长消息仍可手动展开和收起。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.12/MuseKit-2.6.0-mav.12-unsigned.ipa",
+          "size": 71077388,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.11",
-      "buildVersion": "11",
-      "versionDate": "2026-12-18T04:32:52Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.11（Build 11）\n\n- 修复上翻长会话时，加载更早的消息或重新计算消息高度可能把阅读位置拉回底部的问题。回到最下方后继续自动跟随新回复。\n- 角色面板和「全部模型」共用本机的思考等级记录。切换模型后再切回来，会恢复该模型上次使用的档位。不同提供方实例和不同子模型分别保存，重启后仍保留。\n- 切换角色时优先选回上次使用的可用子模型。重复点击当前角色会保留本会话的选择。已下线的模型或不再支持的档位会回退到可用选项。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.11/MuseKit-2.6.0-mav.11-unsigned.ipa",
-      "size": 71074972
+      "version": "2.6.0-mav.12",
+      "buildVersion": "12",
+      "versionDate": "2026-12-18T08:49:35Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.12（Build 12）\n\n- 修复部分会话上翻时，长消息突然覆盖当前内容、短暂白屏并跳回底部的问题。\n- 长消息进入屏幕前就按折叠后的高度占位。短消息仍完整显示，长消息仍可手动展开和收起。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.12/MuseKit-2.6.0-mav.12-unsigned.ipa",
+      "size": 71077388
     },
     {
       "name": "SideStore (Mav)",
