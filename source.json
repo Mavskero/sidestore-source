@@ -328,21 +328,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4.0",
-          "buildVersion": "2612121",
-          "date": "2026-12-12T08:59:55Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.0`\n- Commit：`9ef1f5e9b7c698058fcb71b4b57621e1c5598e36`\n- 构建编号：`73`\n\n## 更新内容\n\n- 增加了对拷贝漫画的支持，Apple Watch 上也能搜索和阅读\n- 修复了 iPhone Duo 未能在编译后适配的问题\n- 修复了 JMComic 频繁要求重新登录的问题\n- 修复了绅士漫画部分图片无法加载的问题\n- 优化了 JMComic 的默认访问线路\n\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.0/PicaX-unsigned.ipa",
-          "size": 16712824,
+          "version": "1.4.1",
+          "buildVersion": "2612191",
+          "date": "2026-12-18T17:31:05Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`85baa43557b82f0cf4a541cb61dc99942b5ad32b`\n- 构建编号：`76`\n\n## 更新内容\n\n- 增加了「搜图bot酱」的搜图结果的应用内跳转\n- 增加了本地的阅读器的 Waifu2x 画质增强能力\n- 修复了滚动时单击屏幕停止滚动后会触发UI切换的问题\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.1/PicaX-unsigned.ipa",
+          "size": 18825293,
           "minOSVersion": "15.2"
         }
       ],
-      "version": "1.4.0",
-      "buildVersion": "2612121",
-      "versionDate": "2026-12-12T08:59:55Z",
-      "versionDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.0`\n- Commit：`9ef1f5e9b7c698058fcb71b4b57621e1c5598e36`\n- 构建编号：`73`\n\n## 更新内容\n\n- 增加了对拷贝漫画的支持，Apple Watch 上也能搜索和阅读\n- 修复了 iPhone Duo 未能在编译后适配的问题\n- 修复了 JMComic 频繁要求重新登录的问题\n- 修复了绅士漫画部分图片无法加载的问题\n- 优化了 JMComic 的默认访问线路\n\n\n---\n\n由 GitHub Actions 自动发布。",
-      "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.0/PicaX-unsigned.ipa",
-      "size": 16712824
+      "version": "1.4.1",
+      "buildVersion": "2612191",
+      "versionDate": "2026-12-18T17:31:05Z",
+      "versionDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`85baa43557b82f0cf4a541cb61dc99942b5ad32b`\n- 构建编号：`76`\n\n## 更新内容\n\n- 增加了「搜图bot酱」的搜图结果的应用内跳转\n- 增加了本地的阅读器的 Waifu2x 画质增强能力\n- 修复了滚动时单击屏幕停止滚动后会触发UI切换的问题\n\n---\n\n由 GitHub Actions 自动发布。",
+      "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.1/PicaX-unsigned.ipa",
+      "size": 18825293
     },
     {
       "name": "Facet",
