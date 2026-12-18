@@ -328,21 +328,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4.1",
-          "buildVersion": "2612191",
-          "date": "2026-12-18T17:31:05Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`85baa43557b82f0cf4a541cb61dc99942b5ad32b`\n- 构建编号：`76`\n\n## 更新内容\n\n- 增加了「搜图bot酱」的搜图结果的应用内跳转\n- 增加了本地的阅读器的 Waifu2x 画质增强能力\n- 修复了滚动时单击屏幕停止滚动后会触发UI切换的问题\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.1/PicaX-unsigned.ipa",
-          "size": 18825293,
+          "version": "1.4.2",
+          "buildVersion": "2612192",
+          "date": "2026-12-18T18:33:09Z",
+          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.2`\n- Commit：`c9f54ae328754041e91adaf0306d71410fbf3dec`\n- 构建编号：`79`\n\n## 更新内容\n\n- 新增了 [PicaX 应用源](https://raw.githubusercontent.com/youshen2/PicaX/main/app.json)，可在 LiveContainer 中直接安装和更新 iOS 独立版\n- 阅读器工具栏新增实时画质增强开关，可一键开启或关闭 Waifu2x\n- Waifu2x 新增漫画纯放大、漫画强力降噪和照片轻度降噪模型，可在阅读设置和阅读器快捷设置中切换\n- 支持为已下载和本地导入的漫画批量增强画质，也可在下载时自动增强。保留原图，随时可移除增强副本\n- 修复了新版 iOS 中搜索标签与其他标签合并显示的问题\n- 修复了阅读器底部翻页面板与进度、电量胶囊重叠的问题\n- 修复了绅士漫画账号密码登录失败、网页登录后云端收藏显示为空的问题，并在云端收藏中增加了「全部」入口\n- 修复了登录 ExHentai 后站点测速仍显示失败、封面缩略图无法加载的问题\n\n\n---\n\n由 GitHub Actions 自动发布。",
+          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.2/PicaX-unsigned.ipa",
+          "size": 25113002,
           "minOSVersion": "15.2"
         }
       ],
-      "version": "1.4.1",
-      "buildVersion": "2612191",
-      "versionDate": "2026-12-18T17:31:05Z",
-      "versionDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`85baa43557b82f0cf4a541cb61dc99942b5ad32b`\n- 构建编号：`76`\n\n## 更新内容\n\n- 增加了「搜图bot酱」的搜图结果的应用内跳转\n- 增加了本地的阅读器的 Waifu2x 画质增强能力\n- 修复了滚动时单击屏幕停止滚动后会触发UI切换的问题\n\n---\n\n由 GitHub Actions 自动发布。",
-      "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.1/PicaX-unsigned.ipa",
-      "size": 18825293
+      "version": "1.4.2",
+      "buildVersion": "2612192",
+      "versionDate": "2026-12-18T18:33:09Z",
+      "versionDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.4.2`\n- Commit：`c9f54ae328754041e91adaf0306d71410fbf3dec`\n- 构建编号：`79`\n\n## 更新内容\n\n- 新增了 [PicaX 应用源](https://raw.githubusercontent.com/youshen2/PicaX/main/app.json)，可在 LiveContainer 中直接安装和更新 iOS 独立版\n- 阅读器工具栏新增实时画质增强开关，可一键开启或关闭 Waifu2x\n- Waifu2x 新增漫画纯放大、漫画强力降噪和照片轻度降噪模型，可在阅读设置和阅读器快捷设置中切换\n- 支持为已下载和本地导入的漫画批量增强画质，也可在下载时自动增强。保留原图，随时可移除增强副本\n- 修复了新版 iOS 中搜索标签与其他标签合并显示的问题\n- 修复了阅读器底部翻页面板与进度、电量胶囊重叠的问题\n- 修复了绅士漫画账号密码登录失败、网页登录后云端收藏显示为空的问题，并在云端收藏中增加了「全部」入口\n- 修复了登录 ExHentai 后站点测速仍显示失败、封面缩略图无法加载的问题\n\n\n---\n\n由 GitHub Actions 自动发布。",
+      "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.2/PicaX-unsigned.ipa",
+      "size": 25113002
     },
     {
       "name": "Facet",
