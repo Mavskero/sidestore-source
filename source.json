@@ -132,21 +132,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4.15-mav.18",
+          "version": "1.4.15-mav.19",
           "buildVersion": "59",
-          "date": "2026-12-14T16:29:35Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.18（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.18/TiebaPure-1.4.15-mav.18-unsigned.ipa",
-          "size": 5342924,
+          "date": "2026-12-18T10:12:32Z",
+          "localizedDescription": "PureTieba 1.4.15-mav.19（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n- 在「我的 → 设置 → 启动页」选择首页、进吧或我的，下次启动生效。\n- 在这三个页面中间左右滑动即可切换标签，屏幕边缘仍可侧滑返回。\n- 进吧的吧名输入框固定在底部，滚动列表时也能直接搜索。\n- 冷启动优先显示缓存的首页帖子和关注的吧，同时后台刷新。断网时保留已有内容，退出账号时清除缓存。",
+          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.19/TiebaPure-1.4.15-mav.19-unsigned.ipa",
+          "size": 5359125,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "1.4.15-mav.18",
+      "version": "1.4.15-mav.19",
       "buildVersion": "59",
-      "versionDate": "2026-12-14T16:29:35Z",
-      "versionDescription": "PureTieba 1.4.15-mav.18（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**",
-      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.18/TiebaPure-1.4.15-mav.18-unsigned.ipa",
-      "size": 5342924
+      "versionDate": "2026-12-18T10:12:32Z",
+      "versionDescription": "PureTieba 1.4.15-mav.19（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n- 在「我的 → 设置 → 启动页」选择首页、进吧或我的，下次启动生效。\n- 在这三个页面中间左右滑动即可切换标签，屏幕边缘仍可侧滑返回。\n- 进吧的吧名输入框固定在底部，滚动列表时也能直接搜索。\n- 冷启动优先显示缓存的首页帖子和关注的吧，同时后台刷新。断网时保留已有内容，退出账号时清除缓存。",
+      "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.19/TiebaPure-1.4.15-mav.19-unsigned.ipa",
+      "size": 5359125
     },
     {
       "name": "hupuX (Mav)",
