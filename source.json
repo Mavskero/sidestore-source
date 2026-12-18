@@ -1,7 +1,7 @@
 {
   "name": "Mavskero Forks",
   "identifier": "io.github.mavskero.forks",
-  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
+  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
   "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
   "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
   "website": "https://github.com/Mavskero/sidestore-source",
@@ -26,42 +26,6 @@
           "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.18（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复从视频返回首页后，因侧滑中断或频道错位导致其他视频无法点开的问题",
           "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.18/LiLite-1.0.26-mav.18-unsigned.ipa",
           "size": 23659496,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.17",
-          "buildVersion": "43",
-          "date": "2026-12-12T05:19:45Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.17（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.17/LiLite-1.0.26-mav.17-unsigned.ipa",
-          "size": 23656648,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.16",
-          "buildVersion": "43",
-          "date": "2026-12-11T16:52:12Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.16（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Orientation probe for device debugging (inert unless PILI_ORIENT_TRACE is set)",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.16/LiLite-1.0.26-mav.16-unsigned.ipa",
-          "size": 23656595,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.15",
-          "buildVersion": "43",
-          "date": "2026-12-11T13:48:48Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.15（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Inner-screen landscape lock: turn back on returning from the background",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.15/LiLite-1.0.26-mav.15-unsigned.ipa",
-          "size": 23650674,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.26-mav.14",
-          "buildVersion": "43",
-          "date": "2026-12-11T12:53:34Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.14（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- Inner-screen landscape lock holds through fullscreen, page pushes and the background; swipe into fullscreen while the video loads",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.14/LiLite-1.0.26-mav.14-unsigned.ipa",
-          "size": 23645674,
           "minOSVersion": "17.0"
         }
       ],
@@ -91,42 +55,6 @@
           "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.3/DouDuo-2.3.0-mav.3-unsigned.ipa",
           "size": 24005783,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.0-mav.2",
-          "buildVersion": "151",
-          "date": "2026-12-12T01:58:03Z",
-          "localizedDescription": "抖音 2.3.0-mav.2（build 151）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- chore(源): 软件源更新到 v2.3.0\n- release: DouDuo 2.3.0（151）\n- docs(发行说明): 2.3.0 加通知\n- feat(通知): 统一通知，新通知弹一次，设置里看历史\n- release: DouDuo 2.3.0（149）\n- chore(工程): 构建号基线对齐 148\n- chore(工程): 登记画中画连播新文件\n- docs(发行说明): 2.3.0 发行说明\n- fix(画中画): 小窗片尾不暂停，切换时不弹播放键\n- fix(画中画): 小窗连播改同一播放器换片，跳过直播间和图文\n- fix(画中画): 连播时小窗留原画面层只换播放器，修黑屏\n- fix(画中画): 小窗跟自动连播设置走，连播时窗口交给下一条\n- fix(分享视频): 作品被隐藏时头像仍可进作者主页\n- fix(评论): 竖屏手机打开评论时横屏视频移到面板上方\n- fix(直播): 清晰度菜单补上原画档\n- feat(手势): 双指四个方向可在设置里自定义动作\n- fix(播放器): 沉浸模式横滑快进时显示预览和进度条\n- fix(画中画): 小窗开着时播完不切下一条，留在本条循环\n- fix(评论): 作者本人的评论和回复加「作者」标记\n- feat(关于): 关注我们和其他 App 改从官网 about.json 拉\n- fix(续火花): 登录态改查 WK 共享 cookie，不再误判需要先登录\n- fix(续火花): 网页登录没有原生票据也能发，票据改为发送时现取\n- chore: 按上游约定撤回构建号与测试包工作流\n- fix: 修正下载调用参数标签\n- feat: 流优先级与30条头部预取；续火花支持多选群聊\n- fix(播放): 弹幕刷新不再重算整页，修复更多菜单滚动被复位\n- fix(图集): 实况照片解析配套短视频并在图集中循环播放\n- fix(搜索): 未登录时不发搜索请求，直接提示先登录\n- fix(登录): 冷启动丢登录时用本机快照恢复\n- fix(缓存): 储存空间新增缓存上限，超出自动清理\n- chore(engine): build 149 + send gate (selfUID/hasTicket)\n- chore(工程): 构建号推进到 149，产物名与 project.yml 对齐\n- fix(续火花): 2.2.0 多选会话自动发送 + 发送能力闸门(selfUID/hasTicket)\n- fix(续火花): 2.2.0 多选会话自动发送 + 发送能力检查(imSendEnabled 默认开)\n- fix(直播): 简洁模式预览态横屏钮让开右侧功能栏\n- fix(直播弹幕): 黑描边改为单独底层绘制，不再压进白字\n- fix(直播): 顶部按钮取窗口安全区避开灵动岛\n- docs(README): 软件源统一为 OneDuo 总源\n- fix(续火花): 2.2.0 不发的根因是启动补做没入口 + 当天标记先落盘 + 对方可见兜底\n- docs(发行说明): 2.2.0 感谢 linmuxuan 的贡献",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.2/DouDuo-2.3.0-mav.2-unsigned.ipa",
-          "size": 24005781,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.0-mav.1",
-          "buildVersion": "139",
-          "date": "2026-12-11T16:42:10Z",
-          "localizedDescription": "抖音 2.3.0-mav.1（build 139）\n\n基于上游 81199000/DouDuo 2.3.0。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.3.0-mav.1/DouDuo-2.3.0-mav.1-unsigned.ipa",
-          "size": 23080277,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.6-mav.6",
-          "buildVersion": "139",
-          "date": "2026-12-05T14:26:42Z",
-          "localizedDescription": "抖音 2.0.6-mav.6（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Edge swipe closes the comments, from either side",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.6/DouDuo-2.0.6-mav.6-unsigned.ipa",
-          "size": 23049593,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.6-mav.5",
-          "buildVersion": "139",
-          "date": "2026-12-04T13:07:08Z",
-          "localizedDescription": "抖音 2.0.6-mav.5（build 139）\n\n基于上游 81199000/DouDuo 2.0.6。\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-          "downloadURL": "https://github.com/Mavskero/DouDuo/releases/download/v2.0.6-mav.5/DouDuo-2.0.6-mav.5-unsigned.ipa",
-          "size": 23042868,
-          "minOSVersion": "26.0"
         }
       ],
       "version": "2.3.0-mav.3",
@@ -154,42 +82,6 @@
           "localizedDescription": "YTKACE fork 1.2.1-mav.11 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.11 (1.2.1-mav.11)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: declare iPhone orientations, learn the offset at launch",
           "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.11/YTKACE_1.2.1-mav.11_YouTube_21.47.6.ipa",
           "size": 143585365,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.10",
-          "buildVersion": "1.2.1-mav.10",
-          "date": "2026-12-12T01:21:12Z",
-          "localizedDescription": "YTKACE fork 1.2.1-mav.10 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.10 (1.2.1-mav.10)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: stop deadlocking at launch",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.10/YTKACE_1.2.1-mav.10_YouTube_21.47.6.ipa",
-          "size": 143584573,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.9",
-          "buildVersion": "1.2.1-mav.9",
-          "date": "2026-12-11T17:36:06Z",
-          "localizedDescription": "YTKACE fork 1.2.1-mav.9 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.9 (1.2.1-mav.9)，YouTube 运行时仍上报 21.47.6。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Edge back: \"swipe back again to exit\" only on the very next touch",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.1-mav.9/YTKACE_1.2.1-mav.9_YouTube_21.47.6.ipa",
-          "size": 143583901,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.8",
-          "buildVersion": "1.2.0-mav.8",
-          "date": "2026-12-05T18:46:03Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.8 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.8 (1.2.0-mav.8)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Edge back: \"swipe back again to exit\" only on the very next touch",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.8/YTKACE_1.2.0-mav.8_YouTube_21.47.6.ipa",
-          "size": 143571365,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6.7",
-          "buildVersion": "1.2.0-mav.7",
-          "date": "2026-12-04T13:31:42Z",
-          "localizedDescription": "YTKACE fork 1.2.0-mav.7 · YouTube 21.47.6\n\nSideStore 显示为 21.47.6.7 (1.2.0-mav.7)，YouTube 运行时仍上报 ��\n\n**Changes**\n- Back swipe: per-edge, per-screen widths and a trigger distance",
-          "downloadURL": "https://github.com/Mavskero/ytkace/releases/download/v1.2.0-mav.7/YTKACE_1.2.0-mav.7_YouTube_21.47.6.ipa",
-          "size": 143570236,
           "minOSVersion": "17.0"
         }
       ],
@@ -219,42 +111,6 @@
           "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.3/NeoFreeBird-sideloaded-X_7.4.2-mav.3_12.51.ipa",
           "size": 268533979,
           "minOSVersion": "15.4"
-        },
-        {
-          "version": "12.51.2",
-          "buildVersion": "7.4.2-mav.2",
-          "date": "2026-12-12T01:21:47Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.2-mav.2 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.2 (7.4.2-mav.2)，X 运行时仍上报 ��\n\n**Changes**\n- Inner-screen rotation: stop deadlocking at launch",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.2/NeoFreeBird-sideloaded-X_7.4.2-mav.2_12.51.ipa",
-          "size": 268534944,
-          "minOSVersion": "15.4"
-        },
-        {
-          "version": "12.51.1",
-          "buildVersion": "7.4.2-mav.1",
-          "date": "2026-12-11T17:31:49Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.2-mav.1 · X 12.51\n\n基于上游 NeoFreeBird/app v7.4.2 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.51.1 (7.4.2-mav.1)，X 运行时仍上报 12.51。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default\n- Show sensitive accounts with warnings off; back one page from either edge\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.2-mav.1/NeoFreeBird-sideloaded-X_7.4.2-mav.1_12.51.ipa",
-          "size": 268540805,
-          "minOSVersion": "15.4"
-        },
-        {
-          "version": "12.46.1.19",
-          "buildVersion": "7.4.0-mav.19",
-          "date": "2026-12-09T09:59:05Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.19 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.19 (7.4.0-mav.19)，X 运行时仍上报 12.46.1。\n\n**Changes**\n- 开启「关闭敏感内容警告」时，敏感账号和敏感帖子直接显示：网页登录不会刷新 App 缓存的「显示敏感内容」设置，所以在网页里改了设置 App 里也没用，现在按已开启处理。\n- 分栏以外，评论和楼中楼左右两侧侧滑都逐级返回，不再一下子退回帖子列表。\n\n> GitHub 的 macOS 构建机连续两次排不到，这个包是在本机用同一套步骤（`make SIDELOADED=1` + `.github/fork/repack-ipa.sh`）编译打包的，代码就是本 Release 指向的提交。",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.19/NeoFreeBird-sideloaded-X_7.4.0-mav.19_12.46.1.ipa",
-          "size": 296134722,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.46.1.18",
-          "buildVersion": "7.4.0-mav.18",
-          "date": "2026-12-09T00:56:12Z",
-          "localizedDescription": "NeoFreeBird fork 7.4.0-mav.18 · X 12.46.1\n\n基于上游 NeoFreeBird/app v7.4.0 的 NeoFreeBird-sideloaded-X，SideStore 显示为 12.46.1.18 (7.4.0-mav.18)，X 运行时仍上报 ��\n\n**Changes**\n- fix: Redirect group.* NSUserDefaults to app container under wildcard profiles",
-          "downloadURL": "https://github.com/Mavskero/NeoFreeBird/releases/download/v7.4.0-mav.18/NeoFreeBird-sideloaded-X_7.4.0-mav.18_12.46.1.ipa",
-          "size": 296131976,
-          "minOSVersion": "15.0"
         }
       ],
       "version": "12.51.3",
@@ -283,42 +139,6 @@
           "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.18/TiebaPure-1.4.15-mav.18-unsigned.ipa",
           "size": 5342924,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.17",
-          "buildVersion": "59",
-          "date": "2026-12-12T05:21:16Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.17（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.17/TiebaPure-1.4.15-mav.17-unsigned.ipa",
-          "size": 5342924,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.16",
-          "buildVersion": "59",
-          "date": "2026-12-11T16:39:02Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.16（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.16/TiebaPure-1.4.15-mav.16-unsigned.ipa",
-          "size": 5342932,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.15",
-          "buildVersion": "59",
-          "date": "2026-12-06T13:46:07Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.15（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Animate Duo split list width smoothly without opacity flash",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.15/TiebaPure-1.4.15-mav.15-unsigned.ipa",
-          "size": 5324740,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.15-mav.14",
-          "buildVersion": "59",
-          "date": "2026-12-06T13:17:21Z",
-          "localizedDescription": "PureTieba 1.4.15-mav.14（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**\n- Collapse Duo inner-screen detail pane until a thread is opened",
-          "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.14/TiebaPure-1.4.15-mav.14-unsigned.ipa",
-          "size": 5323383,
-          "minOSVersion": "16.4"
         }
       ],
       "version": "1.4.15-mav.18",
@@ -327,52 +147,6 @@
       "versionDescription": "PureTieba 1.4.15-mav.18（build 59）\n\n基于上游 infinityf4p/TiebaPure-iOS 1.4.15。\n\n**Changes**",
       "downloadURL": "https://github.com/Mavskero/TiebaPure-iOS/releases/download/v1.4.15-mav.18/TiebaPure-1.4.15-mav.18-unsigned.ipa",
       "size": 5342924
-    },
-    {
-      "name": "SnapSwitch",
-      "bundleIdentifier": "com.kylewhirl.SnapSwitch",
-      "developerName": "kylewhirl · fork by Mavskero",
-      "subtitle": "相机控制键直接打开 App / 运行快捷指令",
-      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻跳转。两种模式：URL Scheme 直接打开任意 App 链接（例如 weixin://scanqrcode 微信扫一扫），不经过快捷指令；或者像上游一样运行你设定的快捷指令。跳转时只闪一下空白页，不显示设置界面。在 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
-      "tintColor": "#3B82F6",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0-mav.3",
-          "buildVersion": "1",
-          "date": "2026-12-04T00:43:01Z",
-          "localizedDescription": "SnapSwitch 1.0-mav.3（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- feat: URL scheme mode, open the target app without Shortcuts",
-          "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.3/SnapSwitch-1.0-mav.3-unsigned.ipa",
-          "size": 4355229,
-          "minOSVersion": "18.2"
-        },
-        {
-          "version": "1.0-mav.2",
-          "buildVersion": "1",
-          "date": "2026-12-04T00:27:42Z",
-          "localizedDescription": "SnapSwitch 1.0-mav.2（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**",
-          "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.2/SnapSwitch-1.0-mav.2-unsigned.ipa",
-          "size": 4339230,
-          "minOSVersion": "18.2"
-        },
-        {
-          "version": "1.0-mav.1",
-          "buildVersion": "1",
-          "date": "2026-12-04T00:15:50Z",
-          "localizedDescription": "SnapSwitch 1.0-mav.1（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- Add MIT license and preserve Feather icon attribution\n- Add SnapSwitch privacy policy for App Store release\n- Rewrite README with project overview and setup\n- Fix CI IPA build by using AppIcon in GitHub runner\n- Initial SnapSwitch app with camera control extensions and release workflow\n- Initial Commit",
-          "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.1/SnapSwitch-1.0-mav.1-unsigned.ipa",
-          "size": 4339221,
-          "minOSVersion": "18.2"
-        }
-      ],
-      "version": "1.0-mav.3",
-      "buildVersion": "1",
-      "versionDate": "2026-12-04T00:43:01Z",
-      "versionDescription": "SnapSwitch 1.0-mav.3（build 1）\n\n基于上游 kylewhirl/SnapSwitch 1.0。\n\n**Changes**\n- feat: URL scheme mode, open the target app without Shortcuts",
-      "downloadURL": "https://github.com/Mavskero/SnapSwitch/releases/download/v1.0-mav.3/SnapSwitch-1.0-mav.3-unsigned.ipa",
-      "size": 4355229
     },
     {
       "name": "hupuX (Mav)",
@@ -392,42 +166,6 @@
           "localizedDescription": "hupuX (Mav) 1.8.19-mav.24（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Keep the reading position when returning from replies, open threads from text and swipe between Discover categories",
           "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.24/hupuX-1.8.19-mav.24-unsigned.ipa",
           "size": 7878434,
-          "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.23",
-          "buildVersion": "32",
-          "date": "2026-12-12T05:24:20Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.23（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen rotation: learn the device offset at launch",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.23/hupuX-1.8.19-mav.23-unsigned.ipa",
-          "size": 7855457,
-          "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.22",
-          "buildVersion": "32",
-          "date": "2026-12-11T16:43:10Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.22（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Inner-screen rotation lock, landscape only by default",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.22/hupuX-1.8.19-mav.22-unsigned.ipa",
-          "size": 7855365,
-          "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.21",
-          "buildVersion": "32",
-          "date": "2026-12-11T13:22:07Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.21（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Add wide-screen single-column layout option and refine player game-log table",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.21/hupuX-1.8.19-mav.21-unsigned.ipa",
-          "size": 7821474,
-          "minOSVersion": "26.5"
-        },
-        {
-          "version": "1.8.19-mav.20",
-          "buildVersion": "32",
-          "date": "2026-12-10T03:51:41Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.20（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- Fix zone swipe direction unit mismatch breaking horizontal tab swipe and vertical scroll",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.20/hupuX-1.8.19-mav.20-unsigned.ipa",
-          "size": 7810506,
           "minOSVersion": "26.5"
         }
       ],
@@ -457,42 +195,6 @@
           "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.17/Fangcun-1.0-mav.17-unsigned.ipa",
           "size": 482459006,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.16",
-          "buildVersion": "16",
-          "date": "2026-12-10T12:41:34Z",
-          "localizedDescription": "主屏双击确认新增 1.5 秒宽限：系统换回原图的画面常比 2 秒截止时间晚出现。这段时间里卡片仍亮着，再点同一格会直接打开，不再当成重新选中。编辑器预览仍按设定的截止时间。四格启动台与图片卡的其余交互保持 1.0-mav.15。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.16（build 16）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 16。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。主屏实测第二下在 1.0–3.2 秒点下时 8/8 打开，3.8 秒和 4.4 秒 0/4 打开。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.16/Fangcun-1.0-mav.16-unsigned.ipa",
-          "size": 482460158,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.15",
-          "buildVersion": "15",
-          "date": "2026-12-10T09:31:57Z",
-          "localizedDescription": "毛绒贴纸和澄境画廊的点击图片改为一次切换，由系统直接渐变：淡入 0.35 秒，2 秒后淡回 0.5 秒。不再分段插入中间图，消除 1.0-mav.13 的跳帧感。布偶和画廊仍分别双击直开 Muse 和 Immich。\n\n四格启动台维持 1.0-mav.14 的按钮实现。实测首次高亮的耗时绝大部分来自系统派发和刷新，组件自身处理约 1 ms。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.15（build 15）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 15。 | iPhone 17 / iOS 27.2 上运行 46 项专项测试，45 项通过，1 项可选联网地图测试跳过。模拟器主屏不播放组件动画，淡入效果需在真机确认。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.15/Fangcun-1.0-mav.15-unsigned.ipa",
-          "size": 482456924,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.14",
-          "buildVersion": "14",
-          "date": "2026-12-10T08:05:35Z",
-          "localizedDescription": "此版本将四格启动台的首点反馈与双击确认、毛绒贴纸和澄境画廊的图片切换恢复到 1.0-mav.12。布偶和画廊仍分别双击直开 Muse 和 Immich。\n\n已安装 1.0-mav.13 的用户可以在 SideStore 刷新源，直接覆盖更新至 1.0-mav.14（build 14）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已从恢复后的源码构建。主 App 和组件扩展均为 build 14。 | iPhone 17 / iOS 27.2 上运行 46 项专项测试，45 项通过，1 项可选联网地图测试跳过。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.14/Fangcun-1.0-mav.14-unsigned.ipa",
-          "size": 482456418,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.13",
-          "buildVersion": "13",
-          "date": "2026-12-10T07:42:51Z",
-          "localizedDescription": "毛绒贴纸和澄境画廊在主屏单点后，布偶渐变为眨眼图，彩虹包渐变为半开图，两秒确认期结束后淡回原图。有效期内再次点按就请求直开 Muse from Meta 或 Immich。开启「减弱动态效果」时直接切换画面。\n\n四格启动台的直开卡槽在首次短点后先浅亮，再进入持续高亮。快双击可以立即确认。模拟器主屏从开始合成短点到第一次可见反馈，中位数由上一版 186 ms（4 次）降至 112 ms（6 次）。本版最慢一次为 501 ms，按住的试次仍在松手后才看到反馈。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 13。 | 71 项通过，1 项可选联网测试跳过。iOS 27.2 主屏已录到两张卡淡入和淡回的中间帧，并验证四格闲置双击、跨格确认和返回复位。跳转使用与目标 App 相同标识的本地测试接收器。 | 未验证。请在已安装对应 App 的 iPhone 上复验。 |\n\n在 SideStore 刷新源后覆盖更新方寸，打开方寸一次，再回桌面。查看图片过渡时请先确认「设置 → 辅助功能 → 动态效果 → 减弱动态效果」已关闭。",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.13/Fangcun-1.0-mav.13-unsigned.ipa",
-          "size": 482490984,
-          "minOSVersion": "18.0"
         }
       ],
       "version": "1.0-mav.17",
@@ -501,34 +203,6 @@
       "versionDescription": "毛绒贴纸和澄境画廊的图片切换不再在中间变暗或闪烁：选中图盖在原图上淡入，原图保持不透明，被盖住后才撤掉；切回时原图先回到下层，选中图再淡出。淡入从 0.35 秒缩短到 0.25 秒，切回从 0.5 秒缩短到 0.3 秒。主屏 1.5 秒确认宽限和四格启动台保持 1.0-mav.16。\n\n在 SideStore 刷新源，直接覆盖更新至 1.0-mav.17（build 17）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17。 | iPhone 17 / iOS 27.2 上运行 47 项专项测试：46 项通过，1 项可选联网地图测试跳过。App 内像素测试确认切换过程中重叠处保持不透明，只属于原图的边缘在新图淡入期间保持原色。模拟器主屏不播放组件动画。 | 未验证。 |",
       "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.17/Fangcun-1.0-mav.17-unsigned.ipa",
       "size": 482459006
-    },
-    {
-      "name": "方寸 Lite",
-      "bundleIdentifier": "com.yukarii.widgetstudio.lite",
-      "developerName": "Yukarii · Mavskero",
-      "subtitle": "方寸瘦身版：仅含 iOS 玻璃系列组件，可与完整版并存",
-      "localizedDescription": "方寸（纸间工坊）iOS 瘦身版：只含 iOS 玻璃系列组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板，安装包约 104 MB。代码与同版本号的方寸完整版相同，使用独立的 Bundle ID 与 App Group，可以和完整版同时安装，作品与桌面组件状态互不共享。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
-      "tintColor": "#CEDA9A",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0-mav.17",
-          "buildVersion": "17",
-          "date": "2026-12-11T11:18:41Z",
-          "localizedDescription": "方寸 Lite：方寸的瘦身版，只含 iOS 玻璃系列 5 款组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板。安装包约 104 MB（完整版 482 MB）。代码与方寸 1.0-mav.17 相同，包括毛绒与画廊新的图片切换。\n\nLite 版是独立 App（`com.yukarii.widgetstudio.lite`），可以和完整版同时安装。作品和桌面组件状态不与完整版互通，需要在桌面重新添加组件。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17，两份目录各 5 款，字体与图片引用无缺失。 | 同一份代码的完整版在 iPhone 17 / iOS 27.2 上跑 51 项专项测试：50 项通过，1 项可选联网地图测试跳过。玻璃版模拟器构建可正常打开，首页显示 1 个主题、5 款组件。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/lite-v1.0-mav.17/FangcunLite-1.0-mav.17-unsigned.ipa",
-          "size": 103522977,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "1.0-mav.17",
-      "buildVersion": "17",
-      "versionDate": "2026-12-11T11:18:41Z",
-      "versionDescription": "方寸 Lite：方寸的瘦身版，只含 iOS 玻璃系列 5 款组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板。安装包约 104 MB（完整版 482 MB）。代码与方寸 1.0-mav.17 相同，包括毛绒与画廊新的图片切换。\n\nLite 版是独立 App（`com.yukarii.widgetstudio.lite`），可以和完整版同时安装。作品和桌面组件状态不与完整版互通，需要在桌面重新添加组件。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 17，两份目录各 5 款，字体与图片引用无缺失。 | 同一份代码的完整版在 iPhone 17 / iOS 27.2 上跑 51 项专项测试：50 项通过，1 项可选联网地图测试跳过。玻璃版模拟器构建可正常打开，首页显示 1 个主题、5 款组件。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/lite-v1.0-mav.17/FangcunLite-1.0-mav.17-unsigned.ipa",
-      "size": 103522977
     },
     {
       "name": "Kazumi (Mav)",
@@ -577,42 +251,6 @@
           "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.26/DuoDeck-1.0-mav.26-unsigned.ipa",
           "size": 4295576,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.25",
-          "buildVersion": "1",
-          "date": "2026-12-17T08:42:36Z",
-          "localizedDescription": "DuoDeck 1.0-mav.25（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(lock): hand full tile artwork to the Lock Screen extension via session content directories",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.25/DuoDeck-1.0-mav.25-unsigned.ipa",
-          "size": 3027158,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.24",
-          "buildVersion": "1",
-          "date": "2026-12-17T07:48:08Z",
-          "localizedDescription": "DuoDeck 1.0-mav.24（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: bundle a URL scheme library and launch sideloaded apps via SideStore schemes",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.24/DuoDeck-1.0-mav.24-unsigned.ipa",
-          "size": 2920527,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.23",
-          "buildVersion": "1",
-          "date": "2026-12-17T07:06:48Z",
-          "localizedDescription": "DuoDeck 1.0-mav.23（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix(camera): treat in-app Camera Control presses as the secondary action\n- feat: launch uncatalogued App Store apps directly by bundle ID",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.23/DuoDeck-1.0-mav.23-unsigned.ipa",
-          "size": 2895290,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0-mav.22",
-          "buildVersion": "1",
-          "date": "2026-12-17T06:52:22Z",
-          "localizedDescription": "DuoDeck 1.0-mav.22（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix: render watermark/line-art icons from 1024px App Store master for crisp enlargement",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.22/DuoDeck-1.0-mav.22-unsigned.ipa",
-          "size": 2879428,
-          "minOSVersion": "18.0"
         }
       ],
       "version": "1.0-mav.26",
@@ -640,42 +278,6 @@
           "localizedDescription": "MuseKit iOS 2.6.0-mav.10（Build 10）\n\n- **模型选择面板极简重构**：移除顶部「召唤缪斯」标题、说明文案与冗余模型摘要文字，仅保留顶部「全部模型」与「完成」操作胶囊，打开即直达二次元立绘与模型选项。\n- **Codex 风格思考等级动效横条**：在模型子选项下方新增支持点按与跟手横滑的思考等级横条，动态适配每个模型的真实档位（支持 2 档布尔开关、Opus 3 档 `Low→High`、Claude 4/5 档、GPT-6.2-Astra 6 档与 GPT-6.3-Astra 7 档 `Low→Max→Ultra→Persistent`），并针对窄屏多档自动防重叠排布。\n- **六位二次元娘专属动效主题**：拉得越靠右动效越华丽（含渐进触觉反馈），且每种角色专属定制——GPT「星轨星辰」、Claude「曦光金页」、Gemini「双子棱镜」、DeepSeek「深渊鲸汐」、Grok「猩红电弧」、Kimi「月影虹镜」；`Persistent` 档额外触发恒星超频压轴光环，系统「减弱动态效果」与静态模式自动退回静态色带。\n- **新建会话看板娘持续显示（含 Build 9 修复）**：修复新建 Session 后二次元看板娘在工作区/分支按钮加载后闪现消失的问题，使其稳定常驻输入框上方。",
           "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.10/MuseKit-2.6.0-mav.10-unsigned.ipa",
           "size": 71073648,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.8",
-          "buildVersion": "8",
-          "date": "2026-12-17T02:08:28Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.8（Build 8）\n\n- 会话列表新增橙黄色小笔和「草稿」标记，替代最后执行时间。发送或清空文字后恢复时间显示，工作中和待审批等状态仍会保留。\n- 修复从新建会话返回列表时，右栏先出现搜索按钮、随后才出现新建按钮的问题。长按新建仍可直接打开无项目会话。\n- 改善打开和切换会话时的首屏排版，减少长消息换行和列表定位引起的内容跳动。\n- 修复输入多行文字后收起键盘时，右侧收键盘按钮短暂残留、看板娘先缩成小点再突然放大的问题。\n- 清理 Claude 看板娘发丝间残留的背景。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.8/MuseKit-2.6.0-mav.8-unsigned.ipa",
-          "size": 71038639,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.6",
-          "buildVersion": "6",
-          "date": "2026-12-16T08:34:34Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.6 (Build 6)\n\n- **二次元娘弹出/弹入速率调节**：在「外观 → MuseKit Persona」设置中新增「弹出/弹入速率」控制区，支持 `0.7×` / `1.0×` / `1.3×` / `1.6×` 一键预设，以及弹出速率与弹入速率 `0.5×–2.0×`（步进 `0.1×`）独立微调与一键重置，持久化保存并实时缩放四段弹出与三段弹入动效时长。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.6/MuseKit-2.6.0-mav.6-unsigned.ipa",
-          "size": 71146279,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.5",
-          "buildVersion": "5",
-          "date": "2026-12-16T08:20:10Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.5 (Build 5)\n\n- **二次元娘拉起动画补齐帧数与细节**：将弹出动画升级为 520ms 四段完整缓动（柔顺探出 → +12pt 拉伸越界 → +4pt 软弹挤压 → 轻柔落位），细节与帧感对齐收起动画，并加固快速反转与点击叠加防裁切。\n- **修复全入口长按新建无所属项目会话**：新增独立原生 Liquid Glass 按钮组件 `T3ComposeButtonView` 并全量覆盖顶栏、底栏与折叠/外屏新建会话键，解决栏内手势竞争、拇指微移防误取消与跨标签无项目会话跳转问题。\n- **优化会话列表常态标题对比度**：现存会话列表常态标题改为实色主前景色（浅色下实近黑、深色下亮白）+ 中等字重，未读/待处理使用加粗区分，已搞定栏保持柔和降权以突出分界。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.5/MuseKit-2.6.0-mav.5-unsigned.ipa",
-          "size": 71140513,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.6.0-mav.4",
-          "buildVersion": "4",
-          "date": "2026-12-15T19:34:29Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.4 (Build 4)\n\n- **Plan A 果冻探头动画（Jelly Pop & Anticipation）**：二次元娘弹出时带底部锚点弹性拉伸与 +10pt 轻越界回落，收起时先 +7pt 预备轻提再顺滑收入 Liquid Glass 边缘，支持左右侧倾角镜像与快速连续切换防跳变。\n- **输入框聚焦主题光环**：打开软键盘聚焦、二次元娘缩回时，输入框外圈同步亮起当前角色主题色细边与柔光光晕，收起键盘时平滑消退。\n- **宽松上拉收起阈值**：放宽对话列表上拉收起二次元娘的距离并加入迟滞（上拉满 190pt 收起，回到底部 96pt 内重新弹出）。\n- **长按新建会话直开无项目会话**：长按底部 Liquid Glass 新建会话键触发 120Hz 环形充能光弧、图标切换 `sparkles`、双段震动与外扩散波纹，直接新建无所属项目的快速会话。\n- **点击二次元娘弹性互动**：轻点露在输入框上方的二次元娘触发底部锚点 Q 弹回弹动效与轻震动反馈（320ms 冷却防连点）。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.4/MuseKit-2.6.0-mav.4-unsigned.ipa",
-          "size": 71131823,
           "minOSVersion": "18.0"
         }
       ],
@@ -705,42 +307,6 @@
           "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.5/SideStore-0.7.0-mav.5-unsigned.ipa",
           "size": 31378422,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.0-mav.4",
-          "buildVersion": "0700",
-          "date": "2026-12-14T16:59:05Z",
-          "localizedDescription": "SideStore (Mav) 0.7.0-mav.4（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- OTA: serve manifests under a public loopback name",
-          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.4/SideStore-0.7.0-mav.4-unsigned.ipa",
-          "size": 31376508,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.0-mav.3",
-          "buildVersion": "0700",
-          "date": "2026-12-14T12:10:53Z",
-          "localizedDescription": "SideStore (Mav) 0.7.0-mav.3（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: 全部刷新时自动换用更新的通配符描述文件，保留原 Bundle ID",
-          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.3/SideStore-0.7.0-mav.3-unsigned.ipa",
-          "size": 31375335,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.0-mav.2",
-          "buildVersion": "0700",
-          "date": "2026-12-14T10:46:29Z",
-          "localizedDescription": "SideStore (Mav) 0.7.0-mav.2（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- fix: 以实际可读宽度计算 Duo 新闻和更新卡片高度，修复外屏冷启动截字\n- feat: 通过本机 HTTPS 安装与前台续签，适配 iPhone Duo 折叠和内屏旋转",
-          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.2/SideStore-0.7.0-mav.2-unsigned.ipa",
-          "size": 31370998,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.0-mav.1",
-          "buildVersion": "0700",
-          "date": "2026-12-08T20:00:00Z",
-          "localizedDescription": "SideStore (Mav) 0.7.0-mav.1（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- feat: support wildcard provisioning profiles while preserving original bundle ID\n- fix: submodule pointing to wrong commit (followup to #1799) (#1810)\n- fix: iloader pairing file issues (#1799)\n- Update TextEditor foreground colors for better light mode support\n- Update SDK to 27.2 and runner to xcode-27\n- fix: revert the revert for now until actual investigation\n- fix: attempt to fix pairing file issues\n- fix: update SideSign\n- fix: should use session level delegate instead of task level delegate\n- fixes for markdown rendering in protcol mismatch vs preferred\n- cleanup + remprompt when loaded pairing isnt the one that is preferred + fixes for clearing\n- cleanup + remprompt when loaded pairing isnt the one that is preferred\n- fix: remove inadvertently overwriting preferred protocol\n- move hotswap into experimental for now\n- pairing flow refinements\n- boot manager cleanup to reflect new pairing flow\n- minimuxer wrapper layer cleanup\n- cleanup\n- split into view + vm\n- cleanup\n- cleanup: move name to separate row\n- reaname pairing file names to be of same length\n- fix: centralize pairing managment stuff into pairing file manager\n- cleanup move the supported pairing types into manager\n- cleanup: move deeplink handling into own files\n- implement dual pairing file support\n- move things around - restructure\n- updated minimuxer error handling\n- fix: updated pairing error message to reflect proper solution\n- fix: updated pairing error message to reflect proper solution\n- cleanup old stuff\n- added toggle to enable minimuxer backed hotswap in developer options\n- developer-option: dump profiles as zip\n- fetchUDID is now throwing if cannot fetch\n- cleanup of wrapper to reflect latest Minimuxer API changes\n- sidebackup: updated message to reflect current action items possible\n- cleanup - remove old stuff\n- restore resign option and keep reinstall as explicit submenu item\n- moved pairing managment into own row \"Pairing File Management\"\n- refine wireless pairing pin view with .sheet",
-          "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.1/SideStore-0.7.0-mav.1-unsigned.ipa",
-          "size": 30685364,
-          "minOSVersion": "15.0"
         }
       ],
       "version": "0.7.0-mav.5",
@@ -749,70 +315,6 @@
       "versionDescription": "SideStore (Mav) 0.7.0-mav.5（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- OTA: confirm installs by LaunchServices stamp and short version",
       "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.5/SideStore-0.7.0-mav.5-unsigned.ipa",
       "size": 31378422
-    },
-    {
-      "name": "JmViewer",
-      "bundleIdentifier": "com.liweimin.jmviewer",
-      "developerName": "liweimin39",
-      "subtitle": "跨平台漫画阅读器 · 上游自动同步",
-      "localizedDescription": "基于 Jmcomic-webUI 重构的跨平台漫画阅读器（Vue 3 + Vite + Capacitor），自动同步上游 liweimin39/JmViewer 正式版未签名 iOS IPA。支持首页推荐与分类检索、全屏连续阅读、章节导航、图源快捷测速、云端/本地账号收藏与历史、离线下载阅读、自定义主题与 API 代理，以及 iOS「文件」App 集成。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/jmviewer.png",
-      "tintColor": "#FF7EA4",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.5",
-          "buildVersion": "5",
-          "date": "2026-12-13T09:05:24Z",
-          "localizedDescription": "# JmViewer v1.0.5（正式版）\n\n> 本次为正式版本，覆盖安装即可，设置、收藏、历史与下载记录都会保留。\n\n## 新增功能\n\n### 1. 首页推荐板块「查看更多」\n\n- 推荐板块标题右侧新增「查看更多」入口\n- 连载更新、C108、去码全彩等特别推荐板块进入独立的完整列表页，支持无限滚动与返回\n- 韩漫更新、其他更新、禁漫汉化组跳转分类页，并自动定位到对应分类\n- 禁漫书库、禁漫小说保持原样，不显示入口\n\n### 2. 阅读页章节导航与全屏连续阅读\n\n- 全屏阅读底栏新增「上一章 / 返回顶部 / 下一章」，首末章自动置灰\n- 普通阅读模式在图片列表末尾同样提供这组导航\n- 全屏阅读中切换章节不再退出全屏，新章节从第一张图开始，加载时显示提示\n- 离线章节切换保持在离线阅读页，不发起网络请求\n\n### 3. 图源快捷测速\n\n- 图源浮窗新增「快捷测速」，并行测速全部图源并实时显示耗时\n- 自动切换并记住最快图源，封面与章节图片即时生效\n- API 代理模式下同样可用\n\n## 修复\n\n- 修复禁漫汉化组「查看更多」跳转分类页后未定位到对应分类的问题（空筛选值与中文分类名匹配）\n- 修复云端账号收藏 / 追踪 / 信箱加载失败后无法重试的问题，错误提示下方新增「重新加载」\n- 修复代理服务缺少 `/promote_list` 接口导致推荐板块无法分页加载的问题\n\n## 调整与优化\n\n- 设置页按「阅读与显示 / 网络与数据 / 其他」重新分组，高频项前置\n- 漫画图片加载完成按宽高比平滑展开，减少长章节滚动时的页面跳动\n- 空图片列表章节重试次数由 3 次提升至 6 次，降低偶发失败\n- 同步更新 README 与开发文档，变更归档纳入版本管理\n\n## 升级说明\n\n- 版本号：Android `versionCode 5` / `versionName 1.0.5`，iOS `MARKETING_VERSION 1.0.5`\n- 产物：Android 签名 APK、iOS 未签名 IPA（需 TrollStore 等工具自签）、Web 静态包（zip）\n- 覆盖安装不会清除本地数据\n\n**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.4...v1.0.5",
-          "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.5/JmViewer-ios-v1.0.5-unsigned.ipa",
-          "size": 3236136,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.4",
-          "buildVersion": "4",
-          "date": "2026-12-05T05:02:31Z",
-          "localizedDescription": "# JmViewer v1.0.4（正式版）\n\n> 本次为正式版本，覆盖安装即可，设置、收藏、历史与下载记录都会保留。\n\n## 新增功能\n\n### 1. 清理缓存文件\n\n- 设置页「临时文件」改为「缓存文件」，显示总占用，并拆分展示「临时文件 / 网页缓存」明细\n- 一键清理会删除临时目录（保留日志）与 WebView 网页缓存图片，不影响漫画文件、账号登录状态与阅读记录\n- Android 与 iOS 均支持网页缓存大小统计\n\n### 2. 深橙主题与自定义主题\n\n- 新增深橙主题（移植自 Jmcomic WebUI）\n- 新增自定义主题编辑器：可视化调色 + 十六进制颜色输入（如 `#12161D`）\n- 自定义配色写入全局主题变量并通过 localStorage 持久化，全体页面跟随\n- 修复按钮文字与按钮背景对比度不足的问题，清理硬编码颜色，统一跟随主题\n\n### 3. 阅读页评论增强\n\n- 点击「评论已锁定」可展开全部评论\n- 评论列表支持无限滚动，加载到最后一页或数量达到总数时显示「已经到底了」\n\n### 4. 版本检查\n\n- 关于页新增「检查更新」，以 GitHub Releases 最新正式版为来源\n- 支持版本号比较，发现新版本时可查看更新说明并跳转下载页\n\n## 修复\n\n- 修复部分手机分辨率下收藏 / 追踪列表布局异常：卡片改为自适应网格，窄屏自动调整列数，不再出现单列或留白不均\n- 修复账号接口「数据解密失败」：识别 `data` 直接返回布尔值（`true` / `false`）的情况，不再误当密文解密；同时统一请求令牌与解密密钥，刷新密钥后使用新令牌重试\n- 修复断点续传任务显示已完成但图片未下载完全：校验空章节、跳过已完整章节、逐张校验图片、图片原子写入并在启动后后台校验\n- 修复下载任务文件非原子写入、图片加载失败不重试的问题\n- 修复已存在目录重复创建导致的 `OS-PLUG-FILE-0010` 错误\n- 修复设置页移动端「临时文件 / 日志」操作行换行错位\n- 修复日志落盘失败时的频繁重试：改为指数退避，生产环境 debug 日志不落盘并限制单条长度\n\n## 调整与优化\n\n- 接口请求容错增强：服务器列表按天缓存并在失败时回退、校验 HTTP 状态码、统一重试与令牌刷新\n- 图片加载优化：加载队列自动补位，失败时切换图源重试；封面跟随所选图源并可换源\n- 分页加载稳定性优化，加载到末尾时正确显示「没有更多了」\n- 移除整包响应日志，减少无效输出与敏感信息暴露\n- 设置项排序与主题配色细节优化\n\n## 升级说明\n\n- 版本号：Android `versionCode 4` / `versionName 1.0.4`，iOS `MARKETING_VERSION 1.0.4`\n- 产物：Android 签名 APK、iOS 未签名 IPA（需 TrollStore 等工具自签）、Web 静态包（zip）\n- 覆盖安装不会清除本地数据；如遇异常可先清理缓存文件再试\n\n**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.3-beta...v1.0.4",
-          "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.4/JmViewer-ios-v1.0.4-unsigned.ipa",
-          "size": 3224115,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "2",
-          "date": "2026-10-24T16:30:33Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.1...v1.0.2\n\n**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.1...v1.0.2",
-          "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.2/JmViewer-ios-v1.0.2-unsigned.ipa",
-          "size": 3175148,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "1",
-          "date": "2026-10-18T11:13:35Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.0...v1.0.1",
-          "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.1/JmViewer-ios-v1.0.1-unsigned.ipa",
-          "size": 1976976,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-10-07T08:38:07Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/liweimin39/JmViewer/commits/v1.0.0",
-          "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.0/JmViewer-ios-v1.0.0-unsigned.ipa",
-          "size": 1969464,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.0.5",
-      "buildVersion": "5",
-      "versionDate": "2026-12-13T09:05:24Z",
-      "versionDescription": "# JmViewer v1.0.5（正式版）\n\n> 本次为正式版本，覆盖安装即可，设置、收藏、历史与下载记录都会保留。\n\n## 新增功能\n\n### 1. 首页推荐板块「查看更多」\n\n- 推荐板块标题右侧新增「查看更多」入口\n- 连载更新、C108、去码全彩等特别推荐板块进入独立的完整列表页，支持无限滚动与返回\n- 韩漫更新、其他更新、禁漫汉化组跳转分类页，并自动定位到对应分类\n- 禁漫书库、禁漫小说保持原样，不显示入口\n\n### 2. 阅读页章节导航与全屏连续阅读\n\n- 全屏阅读底栏新增「上一章 / 返回顶部 / 下一章」，首末章自动置灰\n- 普通阅读模式在图片列表末尾同样提供这组导航\n- 全屏阅读中切换章节不再退出全屏，新章节从第一张图开始，加载时显示提示\n- 离线章节切换保持在离线阅读页，不发起网络请求\n\n### 3. 图源快捷测速\n\n- 图源浮窗新增「快捷测速」，并行测速全部图源并实时显示耗时\n- 自动切换并记住最快图源，封面与章节图片即时生效\n- API 代理模式下同样可用\n\n## 修复\n\n- 修复禁漫汉化组「查看更多」跳转分类页后未定位到对应分类的问题（空筛选值与中文分类名匹配）\n- 修复云端账号收藏 / 追踪 / 信箱加载失败后无法重试的问题，错误提示下方新增「重新加载」\n- 修复代理服务缺少 `/promote_list` 接口导致推荐板块无法分页加载的问题\n\n## 调整与优化\n\n- 设置页按「阅读与显示 / 网络与数据 / 其他」重新分组，高频项前置\n- 漫画图片加载完成按宽高比平滑展开，减少长章节滚动时的页面跳动\n- 空图片列表章节重试次数由 3 次提升至 6 次，降低偶发失败\n- 同步更新 README 与开发文档，变更归档纳入版本管理\n\n## 升级说明\n\n- 版本号：Android `versionCode 5` / `versionName 1.0.5`，iOS `MARKETING_VERSION 1.0.5`\n- 产物：Android 签名 APK、iOS 未签名 IPA（需 TrollStore 等工具自签）、Web 静态包（zip）\n- 覆盖安装不会清除本地数据\n\n**Full Changelog**: https://github.com/liweimin39/JmViewer/compare/v1.0.4...v1.0.5",
-      "downloadURL": "https://github.com/liweimin39/JmViewer/releases/download/v1.0.5/JmViewer-ios-v1.0.5-unsigned.ipa",
-      "size": 3236136
     },
     {
       "name": "PicaX",
@@ -833,42 +335,6 @@
           "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.4.0/PicaX-unsigned.ipa",
           "size": 16712824,
           "minOSVersion": "15.2"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "2610161",
-          "date": "2026-12-05T02:33:12Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.3.0`\n- Commit：`6f173e15d3bfcda512c0bf93c53b75a2c30323e1`\n- 构建编号：`70`\n\n## 更新内容\n\n- 重构了 macOS 桌面端界面，提供带「浏览 / 资料库」分组的侧边栏、独立系统设置窗口（`⌘,`）、完整菜单栏与快捷键导航，并统一优化了引导页、协议确认、更新日志、漫画详情页、设置页与各类弹窗的桌面排版\n- 增加了 macOS 多窗口阅读与详情浏览功能，支持在独立窗口中并排阅读多部漫画、阅读窗口置顶与全屏切换，并在右键菜单中提供“在新窗口中打开详情 / 在新窗口中阅读”\n- 增加了 macOS 专属桌面集成与设置项，支持程序坞图标显示下载与追更角标、拖放 ZIP/CBZ/PDF 本地导入或拖入链接直达、在访达中直接定位已下载漫画与缓存目录，以及支持触控 ID 与 Mac 密码的应用锁（`⌃⌘L` 立即锁定）\n- 增加了 macOS 阅读器桌面交互支持，支持触控板捏合、双击、Option + 滚轮与 `⌘+` / `⌘-` / `⌘0` 缩放、平滑自动翻页、滚动自动隐藏控制栏、阅读时保持显示器常亮，以及已下载列表多选批量删除\n- 增加了对 iPhone Duo 的初步适配，支持动态窗口尺寸变化时的阅读位置与缩放焦点保持\n- 增加了 iPhone Duo 与大屏双页跨页阅读模式，支持单章与整卷横向翻页自动切换、封面单页、宽幅跨页原图自适应单页，以及默认无缝贴合中缝（像实体书一样连在一起）与“半折避让 / 固定微缝”中缝样式设置\n- 增加了 E-Hentai / ExHentai、NHentai、绅士漫画、JMComic、Hitomi 的 Cookie 登录功能，支持快捷字段与多格式（Cookie 头、多行键值、TSV、cookies.txt、JSON）粘贴导入、联网验证及一键复制已保存 Cookie\n- 增加了连续滚动阅读宽屏居中宽度设置与阅读器/全局折叠屏与大屏适配设置项\n- 增加了漫画详情页在 iPhone Duo 展开内屏与书本折叠姿态下的左右双栏自适应布局（iOS 27.1+ 使用原生 ArrangementView）\n- 增加了阅读器底部页码进度滑块与快捷阅读设置面板，支持阅读背景、护眼压暗强度、屏幕常亮和滚动自动隐藏控制栏\n- 增加了阅读器外接键盘快捷键支持\n- 增加了漫画列表滑动快捷操作，支持快速收藏、加入稍后再读与移除\n- 增加了漫画列表与浏览页分页加载失败后的页脚重试\n- 增加了漫画详情页本地收藏夹一键移除、章节已读/已下载状态徽标、章节搜索与定位当前章节\n- 增加了漫画封面双击缩放、下拉关闭与系统分享功能\n- 增加了默认启动页面设置\n- 增加了首页追更未读角标与追更左滑标为已读\n- 增加了历史记录搜索与一键清空功能\n- 增加了本地收藏排序选项，以及发现、收藏与标签页的列表/瀑布流一键切换\n- 增加了下载队列状态横幅、批量暂停/继续/重试失败及错误详情复制\n- 增加了已下载列表搜索、容量统计、多选批量删除与选章批量全选/反选\n- 增加了图片内存缓存档位设置与手动释放内存缓存入口\n- 增加了原生触感反馈开关\n- 增加了非阻塞轻提示（Toast）反馈\n- 增加了 Apple Watch 互联连接状态诊断与手动“立即同步”功能\n- 修复了 macOS 下漫画详情页未能触发宽屏左右双栏布局的问题\n- 修复了搜索框展开后工具栏选项消失的问题\n- 修复了 iOS 15.2–16.x 环境下阅读器分页滚动失效、暗色工具栏外观异常与失效图标的问题\n- 修复了应用锁界面未跟随深浅色外观设置的问题\n- 修复了数字设置项在输入过程中实时截断历史记录或缓存数据的问题\n- 修复了评论发送失败时清空已加载评论列表的问题\n- 修复了图片缓存并发锁隐患\n- 修复了分类页取消加载误报失败的问题\n- 修复了收藏加载更多失败时清空已有列表的问题\n- 修复了下载引擎并发队列竞态及暂停或移除后无法即时取消任务的问题\n- 修复了无详情缓存时离线章节状态错位的问题\n- 修复了 iPhone Duo 展开或合上切换窗口尺寸时，分页阅读器滚动位置偏移到跨页中间的问题\n- 修复了 E-Hentai 发现、搜索与订阅页未携带登录账号 Cookie 导致 ExHentai 及订阅访问失败的问题\n- 优化了 SQLite 存储性能，启用 WAL 模式与批量事务写入，消除阅读翻页与稍后再读时的重复全表重载\n- 优化了屏蔽词、E-Hentai 标签检索速度与网络请求重试退避策略\n- 优化了阅读器离屏图片内存回收、JM 图片单次重排、正向优先并发预加载与 120Hz 平滑自动滚动\n- 优化了阅读器章节选择器自动定位、搜索筛选与章节评论失败重试体验\n- 优化了漫画列表与详情页的布局性能、原生流式标签排版及动态封面像素计算\n- 优化了聚合搜索节流刷新、常用搜索一键直达及首页、搜索与分类页的下拉刷新体验\n- 优化了离线详情支持点击已下载章节直接阅读、下载列表封面缓存及 PDF/ZIP 导出取消清理\n- 优化了阅读器设置分组与预览裁切，完善新功能设置入口与设置搜索关键词，并在 macOS 隐藏仅 iOS 可用的 Watch 互联选项\n- 优化了 iPhone Duo 系统侧边竖向栏、非对称容器边距及硬件保留区域避让，使主标签栏、阅读器工具栏、页码滑块、浮层、Toast、瀑布流与引导页自动避开摄像头遮挡与物理折痕\n\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.3.0/PicaX-unsigned.ipa",
-          "size": 13053895,
-          "minOSVersion": "15.2"
-        },
-        {
-          "version": "1.2.5",
-          "buildVersion": "2610161",
-          "date": "2026-10-16T12:14:42Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.5`\n- Commit：`04a9f1b93158605a6f92f250e09e079bb6c9f2fa`\n- 构建编号：`64`\n\n## 更新内容\n\n- 修改了搜索页UI\n- 增加了阅读器内放大后的跨页支持\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.5/PicaX-unsigned.ipa",
-          "size": 12107911,
-          "minOSVersion": "15.2"
-        },
-        {
-          "version": "1.2.4",
-          "buildVersion": "2609261",
-          "date": "2026-09-26T14:17:23Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.4`\n- Commit：`6be06e2d598643e07e8dcaddd2962d1aa1a62ea2`\n- 构建编号：`63`\n\n## 更新内容\n\n- 修改了应用图标并适配了深色图标\n- 增加了多书籍纵向连续阅读开关\n- 增加了默认开启本地阅后即焚开关\n- 修复了JMComic登录功能实现的问题\n- 优化了搜索页面的控件\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.4/PicaX-unsigned.ipa",
-          "size": 12107403,
-          "minOSVersion": "15.2"
-        },
-        {
-          "version": "1.2.3",
-          "buildVersion": "2609051",
-          "date": "2026-09-05T07:56:16Z",
-          "localizedDescription": "这是由 GitHub Actions 自动构建的发行版本。\n\n## 下载说明\n\n请在下方 Assets 中下载对应平台的构建产物。\n\n- `PicaX-unsigned.ipa`：iOS 未签名 IPA\n- `PicaX-with-watch-unsigned.ipa`：iOS + Watch 未签名 IPA\n- `PicaX-WatchApp-unsigned.zip`：Watch App 未签名 ZIP\n- `PicaX.dmg`：macOS 未签名 DMG\n\n## 安装说明\n\n这些产物均为未签名构建，不能像 App Store 应用一样直接安装。\n\niOS 版本通常需要自行签名后安装。\nWatch 版本通常需要自行通过XCode编译安装到Apple Watch。\nmacOS 版本如遇到系统安全拦截，需要在系统设置中手动允许打开，或自行重新签名。\n\n## 版本信息\n\n- 版本：`v1.2.3`\n- Commit：`ae2e34f7349c259e99142c05429f249c4c4ed84a`\n- 构建编号：`61`\n\n## 更新内容\n\n- 增加了搜索组合预览、逐平台请求进度、结果分批展示和失败平台重试\n- 增加了可命名、编辑和置顶的常用搜索\n- 增加了临时查看屏蔽内容功能\n- 增加了多源版本查看、详情页其他来源入口\n- 增加了下载完整性检查及缺失、损坏页面的单独修复\n- 增加了支持页面缩略图、备注和跨章节跳转的阅读书签\n- 增加了 ZIP、CBZ、PDF 本地漫画导入及 PDF 阅读分辨率设置\n- 增加了 iOS 应用锁，支持 Face ID、Touch ID、设备密码和后台锁定时间设置\n- 增加了常用搜索、书签和版本分组的备份合并支持\n- 增加了搜索关键词 /、& 表达式的括号嵌套支持\n- 增加了内置的Clash代理功能\n- 修复了 NHentai、E-Hentai 和 Hitomi 等平台的标签屏蔽词未生效的问题\n- 修复了漫画详情高级过渡未完成时右滑返回导致底部标签栏消失的问题\n- 修复了部分情况下阅读器连续滚动时画面抖动的问题\n\n---\n\n由 GitHub Actions 自动发布。",
-          "downloadURL": "https://github.com/youshen2/PicaX/releases/download/v1.2.3/PicaX-unsigned.ipa",
-          "size": 11241040,
-          "minOSVersion": "15.2"
         }
       ],
       "version": "1.4.0",
@@ -879,44 +345,32 @@
       "size": 16712824
     },
     {
-      "name": "GoldenNugget Mobile",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "developerName": "GoldensHQ",
-      "subtitle": "iOS 系统定制工具 · 官方发行版",
-      "localizedDescription": "GoldensHQ 发布的 iPhone 和 iPad 系统定制工具，提供墙纸、状态栏等选项。可用功能取决于设备和系统版本。",
-      "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS 钱包卡面与系统定制工具 · 上游自动同步",
+      "localizedDescription": "开源 iOS 系统与外观定制工具（支持 iOS 16.0–27.3 RC，免配对文件与 App Group），自动同步上游 huami1314/Facet 正式版未签名 iOS IPA。支持 Apple Wallet 钱包卡面替换与备份还原、自定义桌面图标、应用红点角标、状态栏覆盖、原生相机隐藏开关、系统调整、通话录音提示音静音、AI 整理桌面、快捷指令与 iOS 18+ 控制中心小组件。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/facet.png",
+      "tintColor": "#2DD4A8",
       "category": "utilities",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.iokit-user-client-class",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "GoldenNugget publishes an iOS 27 wireless pairing service on the local network so this iPhone can pair with itself and generate its own pairing file without a computer.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "GoldenNugget uses background location events to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
-          "NSLocationWhenInUseUsageDescription": "GoldenNugget uses background location events only to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
-          "NSPhotoLibraryAddUsageDescription": "GoldenNugget restores your backed-up photos and videos into the photo library.",
-          "NSPhotoLibraryUsageDescription": "GoldenNugget backs up your photos and videos into this app's container so they can be restored after a reset."
-        }
-      },
       "screenshots": [],
       "versions": [
         {
-          "version": "9.7.12",
-          "buildVersion": "14",
-          "date": "2026-12-05T20:00:41Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
-          "size": 15863939,
-          "minOSVersion": "26.0"
+          "version": "0.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-16T08:44:08Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "minOSVersion": "16.0"
         }
       ],
-      "version": "9.7.12",
-      "buildVersion": "14",
-      "versionDate": "2026-12-05T20:00:41Z",
-      "versionDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
-      "size": 15863939
+      "version": "0.2.5",
+      "buildVersion": "1",
+      "versionDate": "2026-12-16T08:44:08Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "size": 1621341
     },
     {
       "name": "TikTok (InfiniTok)",
@@ -978,26 +432,6 @@
           "size": 548392538,
           "sha256": "ea94fcb39d847af7aae8a9d6f8b205f3d4e79d1977fb8c16bc2c2133412a20a4",
           "minOSVersion": "27.1"
-        },
-        {
-          "version": "48.0.0",
-          "buildVersion": "480032",
-          "date": "2026-12-01",
-          "localizedDescription": "更新至 TikTok 48.0.0，内置 InfiniTok 1.0.1 和 OpenTikTok Safari 扩展。",
-          "downloadURL": "https://tg.printedwaste.com/download/ipavault/1615?v=4931851580958839072",
-          "size": 548731232,
-          "sha256": "c2b9441ac3da73b1326199d35da906aa594a1471f70fd3258467788588c88b00",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.6.0",
-          "buildVersion": "476038",
-          "date": "2026-11-05T20:47:08Z",
-          "localizedDescription": "ASJTok 1.4.1（TikTok 47.6.0），用于对比测试：在这里安装旧版，看看点进 up 主主页能不能正常加载。已移除 TikTok 的 App 扩展，不含 Duo 全屏补丁。",
-          "downloadURL": "https://github.com/asjrx/ASJTok/releases/download/v1.4.1/ASJTok-1.4.1_47.6.0.ipa",
-          "size": 518393006,
-          "sha256": "cb1469662134513b9faaa8f517a4138538da807346e083b599968e8e836b9344",
-          "minOSVersion": "15.0"
         }
       ],
       "version": "48.0.0.1",

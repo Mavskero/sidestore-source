@@ -180,7 +180,7 @@ def ipa_meta(asset: dict) -> dict:
 
 # --------------------------------------------------------------------------- source assembly
 
-def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[dict]:
+def app_versions(app: dict, cfg: dict, token: str | None, cache: dict, used_keys: set[str] | None = None) -> list[dict]:
     pattern = re.compile(app["assetPattern"])
     # Only fork releases (v<base>-<suffix>.N) by default; apps.json may override with tagPattern.
     # Upstream repos (using "repo" instead of "fork") accept any non-draft/non-prerelease tag unless tagPattern is set.
@@ -207,6 +207,8 @@ def app_versions(app: dict, cfg: dict, token: str | None, cache: dict) -> list[d
         if not meta or meta.get("updated_at") != asset["updated_at"]:
             print(f"  reading {repo} {rel['tag_name']} {asset['name']}", file=sys.stderr)
             meta = cache[key] = ipa_meta(asset)
+        if used_keys is not None:
+            used_keys.add(key)
         if meta["bundleIdentifier"] != app["bundleIdentifier"]:
             print(f"  ! {asset['name']}: bundle id {meta['bundleIdentifier']} != {app['bundleIdentifier']}, skipped",
                   file=sys.stderr)
@@ -231,14 +233,14 @@ APP_KEYS = ("name", "bundleIdentifier", "developerName", "subtitle", "localizedD
             "iconURL", "tintColor", "category", "appPermissions")
 
 
-def build_source(cfg: dict, token: str | None, cache: dict) -> dict:
+def build_source(cfg: dict, token: str | None, cache: dict, used_keys: set[str] | None = None) -> dict:
     src = cfg["source"]
     out = {k: src[k] for k in ("name", "identifier", "subtitle", "description", "iconURL", "website",
                                "tintColor", "sourceURL") if src.get(k)}
     apps = []
     for app in [*cfg["apps"], *cfg.get("upstreamApps", []), *cfg.get("pinnedApps", [])]:
         print(f"{app['id']}: {app.get('fork') or app.get('repo') or app['name']}", file=sys.stderr)
-        versions = app["versions"] if "versions" in app else app_versions(app, cfg, token, cache)
+        versions = app["versions"] if "versions" in app else app_versions(app, cfg, token, cache, used_keys)
         if not versions:
             print(f"  no matching release with an IPA yet, app omitted", file=sys.stderr)
             continue
@@ -278,7 +280,8 @@ def main() -> int:
 
     cfg = json.loads((ROOT / "apps.json").read_text())
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    source = build_source(cfg, github_token(), cache)
+    used_keys: set[str] = set()
+    source = build_source(cfg, github_token(), cache, used_keys)
     text = json.dumps(source, ensure_ascii=False, indent=2) + "\n"
 
     out = Path(args.out)
@@ -287,7 +290,8 @@ def main() -> int:
         return 0 if old == text else 1
     out.write_text(text)
     CACHE.parent.mkdir(exist_ok=True)
-    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
+    pruned_cache = {k: cache[k] for k in used_keys if k in cache}
+    CACHE.write_text(json.dumps(pruned_cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
     print(("updated " if old != text else "unchanged ") + str(out), file=sys.stderr)
     return 0
 

@@ -1,6 +1,6 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源分发个人构建和上游发行版。上游自动同步 [JmViewer](https://github.com/liweimin39/JmViewer) 与 [PicaX](https://github.com/youshen2/PicaX) 正式版未签名 iOS IPA（每 15 分钟随 `update-source.yml` 自动检测新版本）；源中固定提供 [GoldenNugget Mobile 9.7.12（14）](https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/9.7.12) 和 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的基础 IPA 由 IPA Vault 提供。
+SideStore / AltStore 软件源分发个人构建和上游发行版（每个 App 仅保留最新版）。上游自动同步 [PicaX](https://github.com/youshen2/PicaX) 与 [Facet](https://github.com/huami1314/Facet) 正式版未签名 iOS IPA（每 15 分钟随 `update-source.yml` 自动检测新版本）；源中固定提供 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的基础 IPA 由 IPA Vault 提供。
 
 TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或更高版本。SideStore 显示为 `48.0.0.1`，基础版本为 48.0.0。 [Duo 全屏构建](https://github.com/Mavskero/sidestore-source/releases/tag/tiktok-48.0.0.1-duo-v5)
 
@@ -13,10 +13,8 @@ TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或�
 | YTKACE | [Mavskero/ytkace](https://github.com/Mavskero/ytkace) | itzzace/ytkace | fork 的 GitHub Actions（`fork-release.yml`） |
 | NeoFreeBird X | [Mavskero/NeoFreeBird](https://github.com/Mavskero/NeoFreeBird) | NeoFreeBird/app（`v7` 分支） | fork 的 GitHub Actions（`fork-release.yml`） |
 | PureTieba | [Mavskero/TiebaPure-iOS](https://github.com/Mavskero/TiebaPure-iOS) | infinityf4p/TiebaPure-iOS | 本机 `scripts/release.sh tiebapure` |
-| SnapSwitch | [Mavskero/SnapSwitch](https://github.com/Mavskero/SnapSwitch) | kylewhirl/SnapSwitch | 本机 `scripts/release.sh snapswitch` |
 | hupuX | [Mavskero/hupuX](https://github.com/Mavskero/hupuX) | bidabrain/hupuX | 本机 `scripts/release.sh hupux` |
 | 方寸 Fangcun | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios) | 自研（源码私有：`Mavskero/harmony-kwgt`） | 本机 `scripts/release.sh fangcun` |
-| 方寸 Lite | [Mavskero/fangcun-ios](https://github.com/Mavskero/fangcun-ios)（`lite-v*` 标签） | 自研（同上，只含 iOS 玻璃系列组件） | 本机构建，见源码仓库 `docs/ios-port/lite-variant.md` |
 | Kazumi | [Mavskero/Kazumi-Swift](https://github.com/Mavskero/Kazumi-Swift) | LinkPass888/Kazumi-Swift | 本机 `scripts/release.sh kazumi` |
 | MuseKit | [Mavskero/musekit-ios](https://github.com/Mavskero/musekit-ios) | pingdotgg/t3code（独立改版） | 本机 Xcode Release 构建 |
 | SideStore | [Mavskero/SideStore](https://github.com/Mavskero/SideStore) | SideStore/SideStore（`develop` 分支） | 本机 `scripts/release.sh sidestore` |

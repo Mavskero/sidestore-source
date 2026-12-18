@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / SnapSwitch / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -10,7 +10,7 @@
     "tintColor": "#5E5CE6"
   },
   "versionSuffix": "mav",
-  "maxVersions": 5,
+  "maxVersions": 1,
   "apps": [
     {
       "id": "lilite",
@@ -132,29 +132,6 @@
       "category": "social"
     },
     {
-      "id": "snapswitch",
-      "dir": "forks/SnapSwitch",
-      "fork": "Mavskero/SnapSwitch",
-      "upstream": "kylewhirl/SnapSwitch",
-      "releaseBranch": "main",
-      "upstreamBranch": "main",
-      "versionKind": "xcodegen",
-      "versionFiles": [
-        "SnapSwitch.xcodeproj/project.pbxproj"
-      ],
-      "build": "local",
-      "assetPattern": "^SnapSwitch-.+\\.ipa$",
-      "versionSource": "ipa",
-      "name": "SnapSwitch",
-      "bundleIdentifier": "com.kylewhirl.SnapSwitch",
-      "developerName": "kylewhirl · fork by Mavskero",
-      "subtitle": "相机控制键直接打开 App / 运行快捷指令",
-      "localizedDescription": "SnapSwitch 的个人 fork：按下 iPhone 的相机控制键（Camera Control）即打开 SnapSwitch 并立刻跳转。两种模式：URL Scheme 直接打开任意 App 链接（例如 weixin://scanqrcode 微信扫一扫），不经过快捷指令；或者像上游一样运行你设定的快捷指令。跳转时只闪一下空白页，不显示设置界面。在 设置 → 相机 → 相机控制 里把启动动作选为 SnapSwitch。需要带相机控制键的 iPhone（iPhone 16 及以后）和 iOS 18.2 以上。基于上游主分支，版本号带 -mav.N 后缀。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/snapswitch.png",
-      "tintColor": "#3B82F6",
-      "category": "utilities"
-    },
-    {
       "id": "hupux",
       "dir": "forks/hupuX",
       "fork": "Mavskero/hupuX",
@@ -197,31 +174,6 @@
       "developerName": "Yukarii · Mavskero",
       "subtitle": "原生桌面小组件创作工坊（含原生透明背景与免会员调试）",
       "localizedDescription": "方寸（纸间工坊）iOS 移植版：531 款桌面组件模板、简易编辑与 PRO 图层编辑器、原生 WidgetKit 小/中/大号桌面小组件与全量随包编辑字体。内置「设置 → 调试工具 → 免会员调试」开关（一键解锁永久会员 / PRO 会员并同步桌面组件）；升级「设置 → 透明背景」统一背景模式（支持默认背景、原生透明免截图实时透出壁纸、原生玻璃实时模糊，以及壁纸截图裁剪兼容方案），在系统默认全彩主屏保留 PNG 抠图与文字完整原色，更换壁纸、移动位置及 iPhone Duo 内外屏自动适应，并自动适配 SideStore 重签后的 App Group 共享容器。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
-      "tintColor": "#CEDA9A",
-      "category": "utilities"
-    },
-    {
-      "id": "fangcun-lite",
-      "dir": "forks/Fangcun",
-      "fork": "Mavskero/fangcun-ios",
-      "sourceRepo": "Mavskero/harmony-kwgt",
-      "releaseBranch": "komponent-atomic-layers",
-      "baseVersion": "1.0",
-      "versionKind": "info-plist",
-      "versionFiles": [
-        "ios/Config/App.plist",
-        "ios/Config/Widgets.plist"
-      ],
-      "build": "local",
-      "assetPattern": "^FangcunLite-.+\\.ipa$",
-      "tagPattern": "^lite-v.+-mav\\.\\d+$",
-      "versionSource": "ipa",
-      "name": "方寸 Lite",
-      "bundleIdentifier": "com.yukarii.widgetstudio.lite",
-      "developerName": "Yukarii · Mavskero",
-      "subtitle": "方寸瘦身版：仅含 iOS 玻璃系列组件，可与完整版并存",
-      "localizedDescription": "方寸（纸间工坊）iOS 瘦身版：只含 iOS 玻璃系列组件（毛绒贴纸、澄境画廊、四格启动台、天气、地图），不含从鸿蒙移植的 531 款模板，安装包约 104 MB。代码与同版本号的方寸完整版相同，使用独立的 Bundle ID 与 App Group，可以和完整版同时安装，作品与桌面组件状态互不共享。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/fangcun.png",
       "tintColor": "#CEDA9A",
       "category": "utilities"
@@ -322,21 +274,6 @@
   ],
   "upstreamApps": [
     {
-      "id": "jmviewer",
-      "repo": "liweimin39/JmViewer",
-      "tagPattern": "^v\\d+\\.\\d+(?:\\.\\d+)*$",
-      "assetPattern": "^JmViewer-ios-.+\\.ipa$",
-      "versionSource": "ipa",
-      "name": "JmViewer",
-      "bundleIdentifier": "com.liweimin.jmviewer",
-      "developerName": "liweimin39",
-      "subtitle": "跨平台漫画阅读器 · 上游自动同步",
-      "localizedDescription": "基于 Jmcomic-webUI 重构的跨平台漫画阅读器（Vue 3 + Vite + Capacitor），自动同步上游 liweimin39/JmViewer 正式版未签名 iOS IPA。支持首页推荐与分类检索、全屏连续阅读、章节导航、图源快捷测速、云端/本地账号收藏与历史、离线下载阅读、自定义主题与 API 代理，以及 iOS「文件」App 集成。",
-      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/jmviewer.png",
-      "tintColor": "#FF7EA4",
-      "category": "entertainment"
-    },
-    {
       "id": "picax",
       "repo": "youshen2/PicaX",
       "tagPattern": "^v\\d+\\.\\d+(?:\\.\\d+)*$",
@@ -350,43 +287,24 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/picax.png",
       "tintColor": "#DB5C64",
       "category": "entertainment"
+    },
+    {
+      "id": "facet",
+      "repo": "huami1314/Facet",
+      "tagPattern": "^v\\d+\\.\\d+(?:\\.\\d+)*$",
+      "assetPattern": "^Facet_.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS 钱包卡面与系统定制工具 · 上游自动同步",
+      "localizedDescription": "开源 iOS 系统与外观定制工具（支持 iOS 16.0–27.3 RC，免配对文件与 App Group），自动同步上游 huami1314/Facet 正式版未签名 iOS IPA。支持 Apple Wallet 钱包卡面替换与备份还原、自定义桌面图标、应用红点角标、状态栏覆盖、原生相机隐藏开关、系统调整、通话录音提示音静音、AI 整理桌面、快捷指令与 iOS 18+ 控制中心小组件。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/facet.png",
+      "tintColor": "#2DD4A8",
+      "category": "utilities"
     }
   ],
   "pinnedApps": [
-    {
-      "id": "goldennugget-mobile",
-      "name": "GoldenNugget Mobile",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "developerName": "GoldensHQ",
-      "subtitle": "iOS 系统定制工具 · 官方发行版",
-      "localizedDescription": "GoldensHQ 发布的 iPhone 和 iPad 系统定制工具，提供墙纸、状态栏等选项。可用功能取决于设备和系统版本。",
-      "iconURL": "https://goldenshq.github.io/assets/icons/goldennugget.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.iokit-user-client-class",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "GoldenNugget publishes an iOS 27 wireless pairing service on the local network so this iPhone can pair with itself and generate its own pairing file without a computer.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "GoldenNugget uses background location events to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
-          "NSLocationWhenInUseUsageDescription": "GoldenNugget uses background location events only to keep a tweak apply running after you leave the app. Your location is not stored or sent anywhere.",
-          "NSPhotoLibraryAddUsageDescription": "GoldenNugget restores your backed-up photos and videos into the photo library.",
-          "NSPhotoLibraryUsageDescription": "GoldenNugget backs up your photos and videos into this app's container so they can be restored after a reset."
-        }
-      },
-      "versions": [
-        {
-          "version": "9.7.12",
-          "buildVersion": "14",
-          "date": "2026-12-05T20:00:41Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
-          "size": 15863939,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
     {
       "id": "infinitok",
       "name": "TikTok (InfiniTok)",
@@ -447,26 +365,6 @@
           "size": 548392538,
           "sha256": "ea94fcb39d847af7aae8a9d6f8b205f3d4e79d1977fb8c16bc2c2133412a20a4",
           "minOSVersion": "27.1"
-        },
-        {
-          "version": "48.0.0",
-          "buildVersion": "480032",
-          "date": "2026-12-01",
-          "localizedDescription": "更新至 TikTok 48.0.0，内置 InfiniTok 1.0.1 和 OpenTikTok Safari 扩展。",
-          "downloadURL": "https://tg.printedwaste.com/download/ipavault/1615?v=4931851580958839072",
-          "size": 548731232,
-          "sha256": "c2b9441ac3da73b1326199d35da906aa594a1471f70fd3258467788588c88b00",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.6.0",
-          "buildVersion": "476038",
-          "date": "2026-11-05T20:47:08Z",
-          "localizedDescription": "ASJTok 1.4.1（TikTok 47.6.0），用于对比测试：在这里安装旧版，看看点进 up 主主页能不能正常加载。已移除 TikTok 的 App 扩展，不含 Duo 全屏补丁。",
-          "downloadURL": "https://github.com/asjrx/ASJTok/releases/download/v1.4.1/ASJTok-1.4.1_47.6.0.ipa",
-          "size": 518393006,
-          "sha256": "cb1469662134513b9faaa8f517a4138538da807346e083b599968e8e836b9344",
-          "minOSVersion": "15.0"
         }
       ]
     }
