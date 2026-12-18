@@ -272,21 +272,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.6.0-mav.10",
-          "buildVersion": "10",
-          "date": "2026-12-17T20:24:29Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.10（Build 10）\n\n- **模型选择面板极简重构**：移除顶部「召唤缪斯」标题、说明文案与冗余模型摘要文字，仅保留顶部「全部模型」与「完成」操作胶囊，打开即直达二次元立绘与模型选项。\n- **Codex 风格思考等级动效横条**：在模型子选项下方新增支持点按与跟手横滑的思考等级横条，动态适配每个模型的真实档位（支持 2 档布尔开关、Opus 3 档 `Low→High`、Claude 4/5 档、GPT-6.2-Astra 6 档与 GPT-6.3-Astra 7 档 `Low→Max→Ultra→Persistent`），并针对窄屏多档自动防重叠排布。\n- **六位二次元娘专属动效主题**：拉得越靠右动效越华丽（含渐进触觉反馈），且每种角色专属定制——GPT「星轨星辰」、Claude「曦光金页」、Gemini「双子棱镜」、DeepSeek「深渊鲸汐」、Grok「猩红电弧」、Kimi「月影虹镜」；`Persistent` 档额外触发恒星超频压轴光环，系统「减弱动态效果」与静态模式自动退回静态色带。\n- **新建会话看板娘持续显示（含 Build 9 修复）**：修复新建 Session 后二次元看板娘在工作区/分支按钮加载后闪现消失的问题，使其稳定常驻输入框上方。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.10/MuseKit-2.6.0-mav.10-unsigned.ipa",
-          "size": 71073648,
+          "version": "2.6.0-mav.11",
+          "buildVersion": "11",
+          "date": "2026-12-18T04:32:52Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.11（Build 11）\n\n- 修复上翻长会话时，加载更早的消息或重新计算消息高度可能把阅读位置拉回底部的问题。回到最下方后继续自动跟随新回复。\n- 角色面板和「全部模型」共用本机的思考等级记录。切换模型后再切回来，会恢复该模型上次使用的档位。不同提供方实例和不同子模型分别保存，重启后仍保留。\n- 切换角色时优先选回上次使用的可用子模型。重复点击当前角色会保留本会话的选择。已下线的模型或不再支持的档位会回退到可用选项。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.11/MuseKit-2.6.0-mav.11-unsigned.ipa",
+          "size": 71074972,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.10",
-      "buildVersion": "10",
-      "versionDate": "2026-12-17T20:24:29Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.10（Build 10）\n\n- **模型选择面板极简重构**：移除顶部「召唤缪斯」标题、说明文案与冗余模型摘要文字，仅保留顶部「全部模型」与「完成」操作胶囊，打开即直达二次元立绘与模型选项。\n- **Codex 风格思考等级动效横条**：在模型子选项下方新增支持点按与跟手横滑的思考等级横条，动态适配每个模型的真实档位（支持 2 档布尔开关、Opus 3 档 `Low→High`、Claude 4/5 档、GPT-6.2-Astra 6 档与 GPT-6.3-Astra 7 档 `Low→Max→Ultra→Persistent`），并针对窄屏多档自动防重叠排布。\n- **六位二次元娘专属动效主题**：拉得越靠右动效越华丽（含渐进触觉反馈），且每种角色专属定制——GPT「星轨星辰」、Claude「曦光金页」、Gemini「双子棱镜」、DeepSeek「深渊鲸汐」、Grok「猩红电弧」、Kimi「月影虹镜」；`Persistent` 档额外触发恒星超频压轴光环，系统「减弱动态效果」与静态模式自动退回静态色带。\n- **新建会话看板娘持续显示（含 Build 9 修复）**：修复新建 Session 后二次元看板娘在工作区/分支按钮加载后闪现消失的问题，使其稳定常驻输入框上方。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.10/MuseKit-2.6.0-mav.10-unsigned.ipa",
-      "size": 71073648
+      "version": "2.6.0-mav.11",
+      "buildVersion": "11",
+      "versionDate": "2026-12-18T04:32:52Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.11（Build 11）\n\n- 修复上翻长会话时，加载更早的消息或重新计算消息高度可能把阅读位置拉回底部的问题。回到最下方后继续自动跟随新回复。\n- 角色面板和「全部模型」共用本机的思考等级记录。切换模型后再切回来，会恢复该模型上次使用的档位。不同提供方实例和不同子模型分别保存，重启后仍保留。\n- 切换角色时优先选回上次使用的可用子模型。重复点击当前角色会保留本会话的选择。已下线的模型或不再支持的档位会回退到可用选项。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.11/MuseKit-2.6.0-mav.11-unsigned.ipa",
+      "size": 71074972
     },
     {
       "name": "SideStore (Mav)",

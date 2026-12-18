@@ -83,11 +83,11 @@
     "updated_at": "2026-12-16T08:44:10Z",
     "version": "0.2.5"
   },
-  "RA_kwDOWTXsb841gXOc": {
-    "buildVersion": "10",
+  "RA_kwDOWTXsb841mvIM": {
+    "buildVersion": "11",
     "bundleIdentifier": "app.musekit.mobile",
     "minOSVersion": "18.0",
-    "updated_at": "2026-12-17T20:24:28Z",
-    "version": "2.6.0-mav.10"
+    "updated_at": "2026-12-18T04:32:44Z",
+    "version": "2.6.0-mav.11"
   }
 }
