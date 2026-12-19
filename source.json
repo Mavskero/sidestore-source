@@ -328,21 +328,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.2",
+          "version": "0.4.0-mav.3",
           "buildVersion": "1",
-          "date": "2026-12-19T11:11:05Z",
-          "localizedDescription": "Lun 0.4.0-mav.2（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- docs: notices for the bundled filter lists and Sailfish code\n- feat: Sail-level ad blocking, Android back, Safari wide layout, zh-Hans",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.2/Lun-0.4.0-mav.2-unsigned.ipa",
-          "size": 5041965,
+          "date": "2026-12-19T12:26:33Z",
+          "localizedDescription": "Lun 0.4.0-mav.3（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- fix: 普通卡片和大卡片独立记录位置，切换标签时逐帧展开\n- fix: 外屏常驻标签按钮并增加前进键，修复冷启动分段、内屏顶栏重叠和标签展开动画",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.3/Lun-0.4.0-mav.3-unsigned.ipa",
+          "size": 5070814,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.2",
+      "version": "0.4.0-mav.3",
       "buildVersion": "1",
-      "versionDate": "2026-12-19T11:11:05Z",
-      "versionDescription": "Lun 0.4.0-mav.2（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- docs: notices for the bundled filter lists and Sailfish code\n- feat: Sail-level ad blocking, Android back, Safari wide layout, zh-Hans",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.2/Lun-0.4.0-mav.2-unsigned.ipa",
-      "size": 5041965
+      "versionDate": "2026-12-19T12:26:33Z",
+      "versionDescription": "Lun 0.4.0-mav.3（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- fix: 普通卡片和大卡片独立记录位置，切换标签时逐帧展开\n- fix: 外屏常驻标签按钮并增加前进键，修复冷启动分段、内屏顶栏重叠和标签展开动画",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.3/Lun-0.4.0-mav.3-unsigned.ipa",
+      "size": 5070814
     },
     {
       "name": "Sail",
