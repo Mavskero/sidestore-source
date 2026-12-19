@@ -1,6 +1,6 @@
 # 安卓式侧滑返回：标准与实现参考
 
-本源里所有 fork（YTKACE、NeoFreeBird、LiLite、PureTieba、DouDuo，以及以后新加的 App）的侧滑返回都按这份标准做。
+本源里所有 fork（YTKACE、NeoFreeBird、LiLite、PureTieba、DouDuo、hupuX、Lun，以及以后新加的 App）的侧滑返回都按这份标准做。
 新 App 加侧滑时照着「新 App 接入清单」逐条实现；**以后侧滑有任何新优化，都要同步写进这份文档**（并更新 Claude 的项目记忆）。
 
 主要使用设备是 iPhone Duo（外屏 + 可展开的内屏），所以每条规则都要同时考虑内外屏和内屏的分栏布局。
@@ -43,6 +43,8 @@
 5. 返回上一页（页面跟手滑走）。分栏以外左右两侧都只退一级：帖子 → 评论 → 楼中楼要一级一级退回，不要让某一侧「一口气」跳回列表（NeoFreeBird 曾让左缘直接退出整串评论页，2026-12-09 撤掉）。
 6. 在其他标签页：回到第一个标签（首页）。
 7. 在首页根部：列表滚到顶并刷新，配一下更重的震动。
+   **浏览器（Lun）没有「首页时间线」**：第 5 步是网页历史后退；网页里新开的标签页（`opener`）退到第一页后，再滑一次关闭它并回到打开它的标签页（同 Android Chrome）；
+   都退到头时不刷新页面，第一滑只「待命」并显示 toast「再滑一次退出」，再滑一次退出（仍遵守第 8 步的「下一次触摸」规则）。
 8. 刷新后约 3 秒内再滑一次：退出 App（`UIApplication` 的 `suspend`）。期间显示 toast「再滑一次退出」。
    **不能只看时间**（2026-12-06 加入）：退出的那一滑必须是刷新之后的**下一次触摸**。窗口上挂一个不参与识别、只计数的触摸计数器
    （Swift `EdgeBackTouchCounter`，ObjC `NFBTouchCounter` / `YTKACETouchCounter`），刷新时记下当时的计数，再滑时计数必须正好 +1。
@@ -101,7 +103,7 @@
 
 ## 各 App 的实现位置
 
-触发距离的键：PureTieba / hupuX `edgeBack.trigger`，LiLite `gesture.backTrigger`（已加进备份与设置搜索），DouDuo `douyin_edge_back_trigger`，
+触发距离的键：PureTieba / hupuX / Lun `edgeBack.trigger`，LiLite `gesture.backTrigger`（已加进备份与设置搜索），DouDuo `douyin_edge_back_trigger`，
 YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDistance()`），NeoFreeBird `android_back_gesture_trigger`（`NFBBackGestureTriggerDistance()`）。
 
 | App | 手势 | 宽度 / 预览 | 设置界面 | 宽度键 | 基数 |
@@ -111,6 +113,7 @@ YTKACE `YTKACE.Preference.Gestures.EdgeBackTrigger`（`YTKACEEdgeBackTriggerDist
 | DouDuo | `DouDuo/DYEdgeBack.swift`（`DYEdgeBackStrip`，仅左缘）；私信页 `DYEdgeSwipeBack` 用「宽度 + 8」；评论 / 分享 / 更多面板两侧关闭用同文件的 `DYEdgeSwipeClose`（`.dyEdgeSwipeClose`，宽度 + 8，右侧用基数） | 同文件：`DYEdgeBackWidth` + 共享块 | `DYSettingsScreen.swift` →「侧滑返回」 | `douyin_edge_back_width_<outer\|inner>_left` | 22 |
 | YTKACE | `Tweak/Features/Gestures/EdgeBackGesture.mm` | `Tweak/Features/Gestures/EdgeBackWidth.mm` | `Tweak/Settings/YTKACESettingsPages.mm` → 手势 →「返回手势」 | `YTKACE.Preference.Gestures.EdgeBackWidth.<Outer\|Inner>.<Left\|Right>` | `…EdgeBackWidth`，24 |
 | NeoFreeBird | `src/Hooks/BackGesture/BackGesture.m` | `src/Hooks/BackGesture/BackGestureWidth.{h,m}` | `src/Settings/Pages/GeneralSettingsViewController.m`（`ModernSettingsSliderCell`），注册表在 `src/Core/BHTSettings.m` | `android_back_gesture_width_<outer\|inner>_<left\|right>` | `android_back_gesture_width`，24 |
+| Lun | `Sources/EdgeBack.swift`（从 hupuX 复制，去掉首页刷新 / 分栏）+ `Sources/LunBack.swift`（`Browser.backStep`：地址栏 → 页面菜单 / 标签菜单 / 查找 / 隐藏元素 / 预览链接 / 标签卡片 → 宽屏侧栏（手指在侧栏里）→ 阅读器 → 网页后退 → 关闭由网页打开的标签页回到来源；`SidebarSwipe`：宽屏布局下屏幕中间右滑开侧栏、左滑收起，网页能横向滚动时让给网页） | 同 hupuX 共享块 | `Settings.swift` →「侧滑返回」（`BackGestureSection`） | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
 | hupuX | `ios/HupuX/HupuX/Navigation/EdgeBack.swift`（`WindowEdgeBack`、`EdgeBackPolicy`；根部动作在 `RootView.swift` 的 `updateEdgeBackRoot`，首页刷新在 `HomeView.refreshSelectedFeed`） | 同文件（与 PureTieba 共享块相同）；`EdgeBackScroll` 滚回顶部 | `SettingsView.swift` →「侧滑返回」卡片 | `edgeBack.width.<outer\|inner>.<left\|right>` | `edgeBack.edgeWidth`，28 |
 
 Swift 四个 App（PureTieba / LiLite / DouDuo / hupuX）的共享块（`EdgeBackScreen` / `EdgeBackSide` / `EdgeBackWidths` / `EdgeWidthPreview` / `EdgeWidthSlider`）内容一致，可以直接从 PureTieba 的 `EdgeBack.swift` 末尾复制。ObjC 两个 tweak 的 `EdgeBackWidth.mm` / `BackGestureWidth.m` 也是同一份逻辑。
@@ -130,6 +133,8 @@ Swift 四个 App（PureTieba / LiLite / DouDuo / hupuX）的共享块（`EdgeBac
 9. 把这个 App 加进上面的「各 App 的实现位置」表。
 
 ## 变更记录
+
+- 2026-12-19：Lun 接入（0.4.0-mav.2，从 hupuX 的 `EdgeBack.swift` 复制）。浏览器版的返回顺序见第 2 节第 7 步说明；WKWebView 自带的前进 / 后退滑动在侧滑开启时关闭。宽屏（Duo 内屏 / iPad）Safari 式布局下，两侧边缘仍是侧滑返回，**屏幕中间**右滑打开侧栏、左滑收起（`SidebarSwipe`，只在网页区域内、网页不能再向左横滚时触发；网页的拖动手势等它先失败）。侧栏开着时，从侧栏里的左缘侧滑先收起侧栏。
 
 - 2026-12-09：NeoFreeBird 外屏（分栏以外）的评论 / 楼中楼左右两侧都逐级返回，撤掉「左缘一次退出整串评论页」（第 2 节第 5 步）。分栏里的规则不变。
 - 2026-12-03：统一四个 fork 的返回顺序、分栏规则、首页刷新与再滑退出、震动开关。
