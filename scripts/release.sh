@@ -218,18 +218,32 @@ case $app in
     rm -rf SideStore.xcarchive build
     ;;
   lun)
-    # Unsigned Release build of petterblaasmo/lun-ios (Search.xcodeproj -> Lun.app).
-    # Clear SWIFT_ACTIVE_COMPILATION_CONDITIONS so DEFAULT_BROWSER stays off: sideloaded
-    # builds lack Apple's com.apple.developer.web-browser entitlement.
+    # Keep the browser settings entry. SideStore's final signing profile
+    # determines whether iOS offers Lun as a default browser.
     derived="$dir/build/fork-release"
     xcodebuild -project Search.xcodeproj -scheme Search -configuration Release \
       -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
       CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= \
-      SWIFT_ACTIVE_COMPILATION_CONDITIONS= build > "$out/xcodebuild.log" 2>&1 \
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEFAULT_BROWSER SIDESTORE" build > "$out/xcodebuild.log" 2>&1 \
       || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
     staging=$(mktemp -d)
     mkdir "$staging/Payload"
     ditto "$derived/Build/Products/Release-iphoneos/Lun.app" "$staging/Payload/Lun.app"
+    # Carry only the browser request through to SideSign, without the
+    # upstream team's push or iCloud entitlements.
+    python3 - "$staging" <<'PY'
+import pathlib, plistlib, sys
+stage = pathlib.Path(sys.argv[1])
+info = plistlib.loads((stage / "Payload/Lun.app/Info.plist").read_bytes())
+schemes = {s for entry in info.get("CFBundleURLTypes", []) for s in entry.get("CFBundleURLSchemes", [])}
+key = "com.apple.developer.web-browser"
+requested = plistlib.loads(pathlib.Path("Sources/Search.entitlements").read_bytes())
+if not {"http", "https"} <= schemes or requested.get(key) is not True:
+    sys.exit("Lun must declare both web URL schemes and the default browser entitlement")
+(stage / "Lun.entitlements").write_bytes(plistlib.dumps({key: True}))
+PY
+    codesign --force --sign - --entitlements "$staging/Lun.entitlements" "$staging/Payload/Lun.app"
+    codesign --verify --strict "$staging/Payload/Lun.app"
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;
