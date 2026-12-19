@@ -321,7 +321,7 @@
       "bundleIdentifier": "com.lunbrowser.lun",
       "developerName": "petterblaasmo · fork by Mavskero",
       "subtitle": "极简安静的 iPhone 浏览器 · 个人构建",
-      "localizedDescription": "Lun（petterblaasmo/lun-ios）的个人未签名构建：基于系统 WebKit 的极简安静 iOS 浏览器（支持 iOS 18+ 与 iPhone Duo），底部单胶囊手势完成搜索、左右滑切标签、上滑卡片视图与长按菜单；内置广告与追踪器拦截（支持 uBlock Origin / EasyList 及 YouTube 广告拦截）、DuckDuckGo 自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定、链接清理与页面元素隐藏，零账号零遥测。侧载构建关闭默认浏览器权限提示与 iCloud 容器同步，版本号带 -mav.N 后缀。",
+      "localizedDescription": "Lun（petterblaasmo/lun-ios）的个人未签名构建：基于系统 WebKit 的极简安静 iOS 浏览器（支持 iOS 18+ 与 iPhone Duo），全界面简体中文。外屏底部单胶囊手势完成搜索、左右滑切标签、上滑卡片视图与长按菜单，地址栏收起按 Safari 实测曲线（先跟手 1/3 再弹簧收完）；Duo 内屏 / iPad 为 Safari 式顶部工具栏 + 标签条，屏幕中间右滑或点按钮打开侧栏。广告拦截对标 Sail：内置 EasyList、Fanboy Annoyances、EasyPrivacy、EasyList China、CJX Annoyance、AdGuard 中文与移动广告规则，加 Sail 的 PageShield（扩展 CSS、:has-text 程序化选择器、scriptlet）和自带的悬浮广告（飘窗）拦截，另可下载 uBlock Origin 列表；左右边缘安卓式侧滑返回（与源里其他 App 同一套）。DuckDuckGo 自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定、链接清理与页面元素隐藏，零账号零遥测。侧载构建关闭默认浏览器权限提示与 iCloud 容器同步，版本号带 -mav.N 后缀。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/lun.png",
       "tintColor": "#6B5E52",
       "category": "utilities",
