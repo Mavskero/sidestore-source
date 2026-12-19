@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|sidestore|lun|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|sidestore|lun|sail|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -230,6 +230,24 @@ case $app in
     staging=$(mktemp -d)
     mkdir "$staging/Payload"
     ditto "$derived/Build/Products/Release-iphoneos/Lun.app" "$staging/Payload/Lun.app"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
+    ;;
+  sail)
+    # Unsigned Release build of SailfishBrowser/iOS (XcodeGen iOS/project.yml -> SailBrowser.app).
+    # SAIL_DEFAULT_BROWSER=NO and SAIL_ICLOUD_SYNC=NO keep restricted entitlements off for sideloading.
+    command -v xcodegen >/dev/null 2>&1 || { echo "xcodegen required: brew install xcodegen" >&2; exit 1; }
+    (cd iOS && xcodegen generate --quiet) > "$out/xcodegen.log" 2>&1
+    derived="$dir/iOS/.build/fork-release"
+    build_num=$(TZ=UTC git show -s --format=%cd --date=format-local:%Y%m%d%H%M HEAD)
+    (cd iOS && xcodebuild -project SailBrowser.xcodeproj -scheme SailBrowser -configuration Release \
+      -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= \
+      SAIL_DEFAULT_BROWSER=NO SAIL_ICLOUD_SYNC=NO CURRENT_PROJECT_VERSION="$build_num" build) > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/SailBrowser.app" "$staging/Payload/SailBrowser.app"
     (cd "$staging" && zip -qry "$ipa" Payload)
     rm -rf "$staging"
     ;;

@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore / Lun 个人构建",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore / Lun / Sail 个人构建",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -292,6 +292,30 @@
       "localizedDescription": "Lun（petterblaasmo/lun-ios）的个人未签名构建：基于系统 WebKit 的极简安静 iOS 浏览器（支持 iOS 18+ 与 iPhone Duo），底部单胶囊手势完成搜索、左右滑切标签、上滑卡片视图与长按菜单；内置广告与追踪器拦截（支持 uBlock Origin / EasyList 及 YouTube 广告拦截）、DuckDuckGo 自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定、链接清理与页面元素隐藏，零账号零遥测。侧载构建关闭默认浏览器权限提示与 iCloud 容器同步，版本号带 -mav.N 后缀。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/lun.png",
       "tintColor": "#6B5E52",
+      "category": "utilities"
+    },
+    {
+      "id": "sail",
+      "dir": "forks/Sail",
+      "fork": "Mavskero/SailfishBrowser-iOS",
+      "upstream": "SailfishBrowser/iOS",
+      "releaseBranch": "main",
+      "upstreamBranch": "main",
+      "versionBase": "upstream-tag",
+      "versionKind": "xcodegen",
+      "versionFiles": [
+        "iOS/project.yml"
+      ],
+      "build": "local",
+      "assetPattern": "^Sail-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "Sail",
+      "bundleIdentifier": "com.haladir.arcmobile",
+      "developerName": "SailfishBrowser · fork by Mavskero",
+      "subtitle": "开源 Arc Search 替代 iOS 浏览器 · 个人构建",
+      "localizedDescription": "Sail（SailfishBrowser/iOS）的个人未签名构建：面向 iOS 26+ 的开源 Arc 风格极简浏览器，支持底部栏横滑切标签、上滑切回上一页、双指捏合展开标签卡片网格；内置置顶标签、隐私标签、12 小时至 30 天自动归档、阅读模式、网页翻译、页内查找、页面缩放、桌面版切换与广告/追踪器/Cookie 弹窗拦截，并支持导入 Arc 导出的标签列表。侧载构建已屏蔽无 iCloud 容器权限时的 CloudKit 启动崩溃（关闭 Mac 标签云同步与默认浏览器权限提示），版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/sail.png",
+      "tintColor": "#1586C8",
       "category": "utilities"
     }
   ],

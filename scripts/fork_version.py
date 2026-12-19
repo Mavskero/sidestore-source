@@ -81,6 +81,14 @@ def upstream_base(app: dict, fetch: bool = True) -> str:
             return str(app["baseVersion"])
         return re.sub(r"-[A-Za-z0-9_]+\.\d+$", "", current_version(app))
     branch = app["upstreamBranch"]
+    if app.get("versionBase") == "upstream-tag":
+        if fetch:
+            subprocess.run(["git", "-C", str(ROOT / app["dir"]), "fetch", "-q", "upstream", "--tags"], check=True)
+        for tag in git(app, "tag", "--list", "v*", "--sort=-v:refname").splitlines():
+            m = re.fullmatch(r"v(\d+(?:\.\d+)+)", tag.strip())
+            if m:
+                return m.group(1)
+        raise ValueError(f"{app['id']}: no matching upstream version tag")
     if fetch:
         subprocess.run(["git", "-C", str(ROOT / app["dir"]), "fetch", "-q", "upstream", branch], check=True)
     text = git(app, "show", f"upstream/{branch}:{app['versionFiles'][0]}")
