@@ -2,7 +2,7 @@
   "source": {
     "name": "Mavskero Forks",
     "identifier": "io.github.mavskero.forks",
-    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
+    "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore / Lun 个人构建",
     "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
     "website": "https://github.com/Mavskero/sidestore-source",
     "sourceURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/source.json",
@@ -269,6 +269,29 @@
       "localizedDescription": "SideStore（develop 0.7.0）的个人 fork：修复通配符描述文件（Wildcard * / prefix.*）签名全链路——使用付费开发者证书的通配符描述文件签装或原地更新时，保留 App 与扩展的原版 CFBundleIdentifier（不再被覆盖为 *），并在 SideSign 中将通配符 application-identifier 具象化为 <Prefix>.<BundleID>、按模式过滤 keychain-access-groups，同时修复元数据缓存命名、刷新扩展匹配与切换描述文件时重复记录问题。配合 Settings → Advanced → Profiles Management 导入通配符描述文件与 User Customizations → Customize Provisioning Profile，即可在 SideStore 内保留 YouTube / X / TikTok 等原版 Bundle ID 安装与自动更新。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "#8E5AF7",
+      "category": "utilities"
+    },
+    {
+      "id": "lun",
+      "dir": "forks/Lun",
+      "fork": "Mavskero/lun-ios",
+      "upstream": "petterblaasmo/lun-ios",
+      "releaseBranch": "main",
+      "upstreamBranch": "main",
+      "versionKind": "xcodegen",
+      "versionFiles": [
+        "Search.xcodeproj/project.pbxproj"
+      ],
+      "build": "local",
+      "assetPattern": "^Lun-.+\\.ipa$",
+      "versionSource": "ipa",
+      "name": "Lun",
+      "bundleIdentifier": "com.lunbrowser.lun",
+      "developerName": "petterblaasmo · fork by Mavskero",
+      "subtitle": "极简安静的 iPhone 浏览器 · 个人构建",
+      "localizedDescription": "Lun（petterblaasmo/lun-ios）的个人未签名构建：基于系统 WebKit 的极简安静 iOS 浏览器（支持 iOS 18+ 与 iPhone Duo），底部单胶囊手势完成搜索、左右滑切标签、上滑卡片视图与长按菜单；内置广告与追踪器拦截（支持 uBlock Origin / EasyList 及 YouTube 广告拦截）、DuckDuckGo 自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定、链接清理与页面元素隐藏，零账号零遥测。侧载构建关闭默认浏览器权限提示与 iCloud 容器同步，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/lun.png",
+      "tintColor": "#6B5E52",
       "category": "utilities"
     }
   ],

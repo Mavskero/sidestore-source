@@ -1,7 +1,7 @@
 {
   "name": "Mavskero Forks",
   "identifier": "io.github.mavskero.forks",
-  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore 个人构建",
+  "subtitle": "LiLite / DouDuo / YTKACE / NeoFreeBird / TiebaPure / hupuX / 方寸 / Kazumi / DuoDeck / MuseKit / SideStore / Lun 个人构建",
   "description": "Mavskero 维护的 fork 构建。版本号 = 上游主分支版本号 + -mav.N 后缀，每次 fork 发布新 Release 后自动更新本源。安装包为未签名 IPA，由 SideStore 签名安装。",
   "iconURL": "https://raw.githubusercontent.com/Mavskero/LiLite/main/Resources/Brand/icon.png",
   "website": "https://github.com/Mavskero/sidestore-source",
@@ -315,6 +315,34 @@
       "versionDescription": "SideStore (Mav) 0.7.0-mav.5（build 0700）\n\n基于上游 SideStore/SideStore 0.7.0。\n\n**Changes**\n- OTA: confirm installs by LaunchServices stamp and short version",
       "downloadURL": "https://github.com/Mavskero/SideStore/releases/download/v0.7.0-mav.5/SideStore-0.7.0-mav.5-unsigned.ipa",
       "size": 31378422
+    },
+    {
+      "name": "Lun",
+      "bundleIdentifier": "com.lunbrowser.lun",
+      "developerName": "petterblaasmo · fork by Mavskero",
+      "subtitle": "极简安静的 iPhone 浏览器 · 个人构建",
+      "localizedDescription": "Lun（petterblaasmo/lun-ios）的个人未签名构建：基于系统 WebKit 的极简安静 iOS 浏览器（支持 iOS 18+ 与 iPhone Duo），底部单胶囊手势完成搜索、左右滑切标签、上滑卡片视图与长按菜单；内置广告与追踪器拦截（支持 uBlock Origin / EasyList 及 YouTube 广告拦截）、DuckDuckGo 自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定、链接清理与页面元素隐藏，零账号零遥测。侧载构建关闭默认浏览器权限提示与 iCloud 容器同步，版本号带 -mav.N 后缀。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/lun.png",
+      "tintColor": "#6B5E52",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.4.0-mav.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T07:04:31Z",
+          "localizedDescription": "Lun 0.4.0-mav.1（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- fix: keep the Tabs menu's row highlight inside its rounded corners\n- feat: hold Tabs on a page for a menu with New tab\n- fix: remember searches and offer them again while typing\n- chore: version 0.4.0\n- fix: sort recorded frames by number in the motion checker\n- feat: offer to save a sent form's name and address to Your Info\n- feat: fill a form's name, email and address from Your Info\n- feat: keep your name, email, phone and address for forms\n- chore: version 0.3.0\n- feat: turn on default browser by default\n- chore: version 0.2.0\n- feat: a private tab from a long press, on Tabs or on New tab\n- fix: the field comes down when the keyboard is put away by its own key\n- fix: let the copier see upstream's pull requests\n- fix: copy every upstream issue and PR, whatever its state\n- feat: Settings reaches Appearance through one row showing the colour worn\n- feat: Appearance as a page of its own, with named tiles and the switch in its preview\n- feat: the page's menu wears the colour chosen in Appearance\n- revert: drop the -turn debug launch argument\n- feat: say iPad, not iPhone, in the words an iPad shows\n- fix: give ⌘W and ⌘F to Close Tab and Find in the iPad's menu bar\n- chore: turn an iPad on its side from a debug launch argument\n- test: cover the iPad's layout sizes\n- feat: put the keyboard shortcuts in an iPad's menu bar\n- feat: answer an iPad's pointer on the pill, the tabs and the sidebar\n- feat: keep the top buttons clear of an iPad window's own\n- fix: put the bar width caps where they were meant to go\n- feat: stop the pill and the field growing past 640 points on iPad\n- fix: keep Lun to one window on an iPad\n- chore: debug launch args for This site, its dark switch and Settings\n- feat: run as an iPad app, not a scaled iPhone one\n- test: cover dark pages' site choices and page measure\n- feat: turn dark pages on in Settings › Appearance\n- feat: darken light pages while Lun is dark, switchable per site\n- feat: port the Mac's dark pages and their colour twins\n- docs: stronger ad blocking in the README\n- test: filter lines become the right content rules\n- feat: stronger ad blocking with uBlock Origin's lists, off until turned on\n- feat: a custom engine can be given a suggestions address\n- fix: a site's bottom bar is up before the pill opens into it",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.1/Lun-0.4.0-mav.1-unsigned.ipa",
+          "size": 2018353,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.4.0-mav.1",
+      "buildVersion": "1",
+      "versionDate": "2026-12-19T07:04:31Z",
+      "versionDescription": "Lun 0.4.0-mav.1（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- fix: keep the Tabs menu's row highlight inside its rounded corners\n- feat: hold Tabs on a page for a menu with New tab\n- fix: remember searches and offer them again while typing\n- chore: version 0.4.0\n- fix: sort recorded frames by number in the motion checker\n- feat: offer to save a sent form's name and address to Your Info\n- feat: fill a form's name, email and address from Your Info\n- feat: keep your name, email, phone and address for forms\n- chore: version 0.3.0\n- feat: turn on default browser by default\n- chore: version 0.2.0\n- feat: a private tab from a long press, on Tabs or on New tab\n- fix: the field comes down when the keyboard is put away by its own key\n- fix: let the copier see upstream's pull requests\n- fix: copy every upstream issue and PR, whatever its state\n- feat: Settings reaches Appearance through one row showing the colour worn\n- feat: Appearance as a page of its own, with named tiles and the switch in its preview\n- feat: the page's menu wears the colour chosen in Appearance\n- revert: drop the -turn debug launch argument\n- feat: say iPad, not iPhone, in the words an iPad shows\n- fix: give ⌘W and ⌘F to Close Tab and Find in the iPad's menu bar\n- chore: turn an iPad on its side from a debug launch argument\n- test: cover the iPad's layout sizes\n- feat: put the keyboard shortcuts in an iPad's menu bar\n- feat: answer an iPad's pointer on the pill, the tabs and the sidebar\n- feat: keep the top buttons clear of an iPad window's own\n- fix: put the bar width caps where they were meant to go\n- feat: stop the pill and the field growing past 640 points on iPad\n- fix: keep Lun to one window on an iPad\n- chore: debug launch args for This site, its dark switch and Settings\n- feat: run as an iPad app, not a scaled iPhone one\n- test: cover dark pages' site choices and page measure\n- feat: turn dark pages on in Settings › Appearance\n- feat: darken light pages while Lun is dark, switchable per site\n- feat: port the Mac's dark pages and their colour twins\n- docs: stronger ad blocking in the README\n- test: filter lines become the right content rules\n- feat: stronger ad blocking with uBlock Origin's lists, off until turned on\n- feat: a custom engine can be given a suggestions address\n- fix: a site's bottom bar is up before the pill opens into it",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.1/Lun-0.4.0-mav.1-unsigned.ipa",
+      "size": 2018353
     },
     {
       "name": "PicaX",

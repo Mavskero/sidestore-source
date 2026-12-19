@@ -2,7 +2,7 @@
 # Build a fork's unsigned IPA and publish it as a GitHub release of the fork, then ask the
 # sidestore-source workflow to refresh source.json.
 #
-#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|sidestore|ytkace|neofreebird> [--no-publish]
+#   scripts/release.sh <lilite|douduo|tiebapure|snapswitch|hupux|fangcun|kazumi|duodeck|sidestore|lun|ytkace|neofreebird> [--no-publish]
 #
 # Preconditions (checked): the fork checkout is on its release branch, has no tracked changes,
 # is pushed (HEAD == origin/<branch>), and its version (<upstream>-mav.N, see fork_version.py)
@@ -216,6 +216,22 @@ case $app in
       || { tail -20 "$out/build.log" >&2; echo "ipa packaging failed, log: $out/build.log" >&2; exit 1; }
     mv SideStore.ipa "$ipa"
     rm -rf SideStore.xcarchive build
+    ;;
+  lun)
+    # Unsigned Release build of petterblaasmo/lun-ios (Search.xcodeproj -> Lun.app).
+    # Clear SWIFT_ACTIVE_COMPILATION_CONDITIONS so DEFAULT_BROWSER stays off: sideloaded
+    # builds lack Apple's com.apple.developer.web-browser entitlement.
+    derived="$dir/build/fork-release"
+    xcodebuild -project Search.xcodeproj -scheme Search -configuration Release \
+      -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$derived" \
+      CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= \
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS= build > "$out/xcodebuild.log" 2>&1 \
+      || { grep -E ': error:' "$out/xcodebuild.log" | sort -u | head -20 >&2; tail -20 "$out/xcodebuild.log" >&2; echo "build failed, log: $out/xcodebuild.log" >&2; exit 1; }
+    staging=$(mktemp -d)
+    mkdir "$staging/Payload"
+    ditto "$derived/Build/Products/Release-iphoneos/Lun.app" "$staging/Payload/Lun.app"
+    (cd "$staging" && zip -qry "$ipa" Payload)
+    rm -rf "$staging"
     ;;
   *) echo "no local build recipe for $app" >&2; exit 2 ;;
 esac

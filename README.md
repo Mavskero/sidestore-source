@@ -18,6 +18,7 @@ TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或�
 | Kazumi | [Mavskero/Kazumi-Swift](https://github.com/Mavskero/Kazumi-Swift) | LinkPass888/Kazumi-Swift | 本机 `scripts/release.sh kazumi` |
 | MuseKit | [Mavskero/musekit-ios](https://github.com/Mavskero/musekit-ios) | pingdotgg/t3code（独立改版） | 本机 Xcode Release 构建 |
 | SideStore | [Mavskero/SideStore](https://github.com/Mavskero/SideStore) | SideStore/SideStore（`develop` 分支） | 本机 `scripts/release.sh sidestore` |
+| Lun | [Mavskero/lun-ios](https://github.com/Mavskero/lun-ios) | petterblaasmo/lun-ios | 本机 `scripts/release.sh lun` |
 
 **源地址（在 SideStore → Sources → + 里添加）：**
 
