@@ -438,14 +438,30 @@
       "versions": [
         {
           "version": "2.3.0",
-          "buildVersion": null,
+          "buildVersion": "294",
           "date": "2026-12-17",
           "localizedDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。",
-          "downloadURL": "https://fastsign.dev/d/pb75pqza/sa1y0miii/17699-%E2%80%8E%20Leica%20LUX_v2.3.0_tg@Sa1y0miii.ipa",
-          "size": 230162432,
-          "minOSVersion": "26.0"
+          "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/leica-lux-2.3.0/Leica-LUX-2.3.0-294.ipa",
+          "size": 230170939,
+          "minOSVersion": "26.0",
+          "sha256": "90efd0cdca9f9684d51cd9603c3482e39ea571da95e15c700e3b31a6088bfb4e"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Allow access to Bluetooth to take photos with the Camera grip.",
+          "NSBluetoothPeripheralUsageDescription": "Allow access to Bluetooth to take photos with the Camera grip.",
+          "NSCameraUsageDescription": "Please allow access to the camera to take photos with Leica LUX.",
+          "NSLocalNetworkUsageDescription": "Atlantis would use Bonjour Service to discover Proxyman app from your local network.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow access to location to embed gps coordinates into the photo’s metadata, so you can see it on a map later.",
+          "NSLocationWhenInUseUsageDescription": "Allow access to location to embed gps coordinates into the photo’s metadata, so you can see it on a map later.",
+          "NSPhotoLibraryAddUsageDescription": "Allow access to photos to save photos taken with Leica LUX.",
+          "NSPhotoLibraryUsageDescription": "Allow access to photos to view you your photos directly in Leica LUX.",
+          "NSUserTrackingMarkdownUsageDescription": "Leica uses your activity and device identifiers to understand whether marketing campaigns on other companies’ services lead to app installs and subscriptions.\\n\\nIf you allow tracking, we may:\\n\\n- Measure campaign performance with Meta-SDK.\\n- Attribute installs and subscriptions using RevenueCat.\\n\\nWe do not use this permission to show ads in the app.",
+          "NSUserTrackingUsageDescription": "Allows us to track your app activity to measure which marketing campaigns lead to installs and subscriptions."
+        }
+      }
     }
   ]
 }
