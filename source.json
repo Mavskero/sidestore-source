@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.4",
+          "version": "0.4.0-mav.5",
           "buildVersion": "1",
-          "date": "2026-12-19T16:29:20Z",
-          "localizedDescription": "Lun 0.4.0-mav.4（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- feat: 加载时首次侧滑只停止加载，支持 Dark Reader Dynamic 和全屏视频按百分比拖动，恢复默认浏览器入口（需签名授权）",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.4/Lun-0.4.0-mav.4-unsigned.ipa",
-          "size": 5182298,
+          "date": "2026-12-21T01:45:10Z",
+          "localizedDescription": "Lun 0.4.0-mav.5（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- feat: 网页输入框自动避让键盘，新增下载管理、起始页自选书签和网页内视频拖动，调整外屏导航与标签切换",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.5/Lun-0.4.0-mav.5-unsigned.ipa",
+          "size": 5391632,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.4",
+      "version": "0.4.0-mav.5",
       "buildVersion": "1",
-      "versionDate": "2026-12-19T16:29:20Z",
-      "versionDescription": "Lun 0.4.0-mav.4（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- feat: 加载时首次侧滑只停止加载，支持 Dark Reader Dynamic 和全屏视频按百分比拖动，恢复默认浏览器入口（需签名授权）",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.4/Lun-0.4.0-mav.4-unsigned.ipa",
-      "size": 5182298
+      "versionDate": "2026-12-21T01:45:10Z",
+      "versionDescription": "Lun 0.4.0-mav.5（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- feat: 网页输入框自动避让键盘，新增下载管理、起始页自选书签和网页内视频拖动，调整外屏导航与标签切换",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.5/Lun-0.4.0-mav.5-unsigned.ipa",
+      "size": 5391632
     },
     {
       "name": "PicaX",
