@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.26",
+          "version": "1.8.19-mav.27",
           "buildVersion": "32",
-          "date": "2026-12-21T13:13:00Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.26（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 补全回帖记录、楼中楼、消息与编辑器中的引用，点击表情包两侧空白均可进入楼中楼",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.26/hupuX-1.8.19-mav.26-unsigned.ipa",
-          "size": 7961344,
+          "date": "2026-12-21T13:48:55Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.27（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 在「我的」新增本机浏览历史，分账号保存最近 300 个帖子，支持继续阅读、单条删除和清空",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.27/hupuX-1.8.19-mav.27-unsigned.ipa",
+          "size": 8041976,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.26",
+      "version": "1.8.19-mav.27",
       "buildVersion": "32",
-      "versionDate": "2026-12-21T13:13:00Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.26（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 补全回帖记录、楼中楼、消息与编辑器中的引用，点击表情包两侧空白均可进入楼中楼",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.26/hupuX-1.8.19-mav.26-unsigned.ipa",
-      "size": 7961344
+      "versionDate": "2026-12-21T13:48:55Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.27（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 在「我的」新增本机浏览历史，分账号保存最近 300 个帖子，支持继续阅读、单条删除和清空",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.27/hupuX-1.8.19-mav.27-unsigned.ipa",
+      "size": 8041976
     },
     {
       "name": "方寸 Fangcun",
