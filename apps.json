@@ -289,7 +289,7 @@
       "bundleIdentifier": "com.lunbrowser.lun",
       "developerName": "petterblaasmo · fork by Mavskero",
       "subtitle": "极简安静的 iPhone 浏览器 · 个人构建",
-      "localizedDescription": "Lun 是基于系统 WebKit 的轻量浏览器，支持 iOS 18 及以上版本、iPhone Duo 和 iPad，界面已汉化。外屏右下角常驻标签页按钮，内屏采用 Safari 式顶栏和标签条，在屏幕中间向右滑可展开侧栏。左右边缘均可侧滑返回，网页加载时第一次侧滑只停止加载。全屏视频可左右拖动，按视频总时长的百分比快进或快退。网页自适应深色模式可选 Lun 或 Dark Reader Dynamic。内置 EasyList、EasyPrivacy、EasyList China、CJX Annoyance、Fanboy Annoyances、AdGuard 中文与移动广告规则和 Sail 的 PageShield，支持飘窗拦截、自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定与页面元素隐藏。可从设置进入系统默认浏览器选项。只有重签使用的描述文件包含 Apple 授予的默认浏览器权限，系统才会将 Lun 列为候选。侧载版未启用 iCloud 容器同步。",
+      "localizedDescription": "Lun 是基于系统 WebKit 的轻量浏览器，支持 iOS 18 及以上版本、iPhone Duo 和 iPad，界面已汉化。外屏右下角常驻标签页按钮，内屏采用 Safari 式顶栏和标签条，在屏幕中间向右滑可展开侧栏。左右边缘均可侧滑返回，网页加载时第一次侧滑只停止加载。外屏标签页可在普通、无痕和书签之间切换。起始页只展示自己选定的书签，最多 8 个。网页内和全屏视频均可横拖，按总时长的百分比快进或快退。下载项可查看进度、取消任务、预览、分享和删除已下载文件。网页输入框自动避让键盘。网页自适应深色模式可选 Lun 或 Dark Reader Dynamic。内置 EasyList、EasyPrivacy、EasyList China、CJX Annoyance、Fanboy Annoyances、AdGuard 中文与移动广告规则和 Sail 的 PageShield，支持飘窗拦截、自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定与页面元素隐藏。可从设置进入系统默认浏览器选项。只有重签使用的描述文件包含 Apple 授予的默认浏览器权限，系统才会将 Lun 列为候选。侧载版未启用 iCloud 容器同步。",
       "appPermissions": {
         "entitlements": [
           "com.apple.developer.web-browser"
