@@ -188,21 +188,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.19",
-          "buildVersion": "19",
-          "date": "2026-12-21T18:38:05Z",
-          "localizedDescription": "「MuseKit 看板娘」的人物缩小到原来的 95%，头顶不再贴着组件上边。12 张贴纸都从原图重新抠图生成，画质不变；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.19（build 19）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 19；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.19/Fangcun-1.0-mav.19-unsigned.ipa",
-          "size": 492164681,
+          "version": "1.0-mav.20",
+          "buildVersion": "20",
+          "date": "2026-12-21T18:55:44Z",
+          "localizedDescription": "「MuseKit 看板娘」的人物调整为原图的 97.5%（1.0-mav.19 为 95%），头顶仍留出约 2.5% 不贴边。12 张贴纸都从原图重新抠图生成；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.20（build 20）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 20；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.20/Fangcun-1.0-mav.20-unsigned.ipa",
+          "size": 492595935,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.19",
-      "buildVersion": "19",
-      "versionDate": "2026-12-21T18:38:05Z",
-      "versionDescription": "「MuseKit 看板娘」的人物缩小到原来的 95%，头顶不再贴着组件上边。12 张贴纸都从原图重新抠图生成，画质不变；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.19（build 19）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 19；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.19/Fangcun-1.0-mav.19-unsigned.ipa",
-      "size": 492164681
+      "version": "1.0-mav.20",
+      "buildVersion": "20",
+      "versionDate": "2026-12-21T18:55:44Z",
+      "versionDescription": "「MuseKit 看板娘」的人物调整为原图的 97.5%（1.0-mav.19 为 95%），头顶仍留出约 2.5% 不贴边。12 张贴纸都从原图重新抠图生成；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.20（build 20）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 20；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.20/Fangcun-1.0-mav.20-unsigned.ipa",
+      "size": 492595935
     },
     {
       "name": "Kazumi (Mav)",
