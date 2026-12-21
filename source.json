@@ -244,21 +244,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.32",
+          "version": "1.0-mav.33",
           "buildVersion": "1",
-          "date": "2026-12-21T04:29:41Z",
-          "localizedDescription": "Cadre 1.0-mav.32（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: rebrand to Cadre with a Lock Screen cold-start splash",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.32/DuoDeck-1.0-mav.32-unsigned.ipa",
-          "size": 7019488,
+          "date": "2026-12-21T04:41:03Z",
+          "localizedDescription": "Cadre 1.0-mav.33（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix(lock): black curtain on deactivation and drop the logo at the camera-page move",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.33/DuoDeck-1.0-mav.33-unsigned.ipa",
+          "size": 7019934,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.32",
+      "version": "1.0-mav.33",
       "buildVersion": "1",
-      "versionDate": "2026-12-21T04:29:41Z",
-      "versionDescription": "Cadre 1.0-mav.32（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat: rebrand to Cadre with a Lock Screen cold-start splash",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.32/DuoDeck-1.0-mav.32-unsigned.ipa",
-      "size": 7019488
+      "versionDate": "2026-12-21T04:41:03Z",
+      "versionDescription": "Cadre 1.0-mav.33（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- fix(lock): black curtain on deactivation and drop the logo at the camera-page move",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.33/DuoDeck-1.0-mav.33-unsigned.ipa",
+      "size": 7019934
     },
     {
       "name": "MuseKit",
