@@ -509,19 +509,19 @@
           "version": "2.3.0",
           "buildVersion": "294",
           "date": "2026-12-17",
-          "localizedDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。",
-          "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/leica-lux-2.3.0/Leica-LUX-2.3.0-294.ipa",
-          "size": 230170939,
+          "localizedDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。已移除锁屏相机扩展（SideStore 无法重签，会导致安装卡住），锁屏快速启动相机不可用。",
+          "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/leica-lux-2.3.0/Leica-LUX-2.3.0-294-noLCC.ipa",
+          "size": 228011692,
           "minOSVersion": "26.0",
-          "sha256": "90efd0cdca9f9684d51cd9603c3482e39ea571da95e15c700e3b31a6088bfb4e"
+          "sha256": "3466d492606b579b55f41baa5ff8ad54f59d7fb7bca1fa6dbc177ffe5397220c"
         }
       ],
       "version": "2.3.0",
       "buildVersion": "294",
       "versionDate": "2026-12-17",
-      "versionDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。",
-      "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/leica-lux-2.3.0/Leica-LUX-2.3.0-294.ipa",
-      "size": 230170939
+      "versionDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。已移除锁屏相机扩展（SideStore 无法重签，会导致安装卡住），锁屏快速启动相机不可用。",
+      "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/leica-lux-2.3.0/Leica-LUX-2.3.0-294-noLCC.ipa",
+      "size": 228011692
     }
   ],
   "news": []
