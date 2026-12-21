@@ -272,21 +272,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.6.0-mav.12",
-          "buildVersion": "12",
-          "date": "2026-12-18T08:49:35Z",
-          "localizedDescription": "MuseKit iOS 2.6.0-mav.12（Build 12）\n\n- 修复部分会话上翻时，长消息突然覆盖当前内容、短暂白屏并跳回底部的问题。\n- 长消息进入屏幕前就按折叠后的高度占位。短消息仍完整显示，长消息仍可手动展开和收起。",
-          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.12/MuseKit-2.6.0-mav.12-unsigned.ipa",
-          "size": 71077388,
+          "version": "2.6.0-mav.13",
+          "buildVersion": "13",
+          "date": "2026-12-21T04:20:58Z",
+          "localizedDescription": "MuseKit iOS 2.6.0-mav.13（Build 13）\n\n- **新建对话默认隐藏输入框二次元娘**：新建对话（含常规草稿与长按「无项目新建」）在未输入内容前不再显示输入框上方角色（无初始闪现、不遮挡底部控件），输入有效文字、附件或语音内容后以 Plan A 果冻动画平滑弹出，清空后平滑收回；同时修复隐藏期间切换模型后首次弹出旧角色的问题。\n- **全新「奶油云朵」实底 App Icon（放大主体版）**：应用暖调奶油杏粉→薰衣草实底歪头模切贴纸图标，大幅放大气泡与 `MuseKit` 字标主体比例，并完整适配 iOS 26 / 27 Liquid Glass 多层渲染（默认 / 深色 / 清透 / 着色）及 SideStore 源图标。",
+          "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.13/MuseKit-2.6.0-mav.13-unsigned.ipa",
+          "size": 71031563,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.6.0-mav.12",
-      "buildVersion": "12",
-      "versionDate": "2026-12-18T08:49:35Z",
-      "versionDescription": "MuseKit iOS 2.6.0-mav.12（Build 12）\n\n- 修复部分会话上翻时，长消息突然覆盖当前内容、短暂白屏并跳回底部的问题。\n- 长消息进入屏幕前就按折叠后的高度占位。短消息仍完整显示，长消息仍可手动展开和收起。",
-      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.12/MuseKit-2.6.0-mav.12-unsigned.ipa",
-      "size": 71077388
+      "version": "2.6.0-mav.13",
+      "buildVersion": "13",
+      "versionDate": "2026-12-21T04:20:58Z",
+      "versionDescription": "MuseKit iOS 2.6.0-mav.13（Build 13）\n\n- **新建对话默认隐藏输入框二次元娘**：新建对话（含常规草稿与长按「无项目新建」）在未输入内容前不再显示输入框上方角色（无初始闪现、不遮挡底部控件），输入有效文字、附件或语音内容后以 Plan A 果冻动画平滑弹出，清空后平滑收回；同时修复隐藏期间切换模型后首次弹出旧角色的问题。\n- **全新「奶油云朵」实底 App Icon（放大主体版）**：应用暖调奶油杏粉→薰衣草实底歪头模切贴纸图标，大幅放大气泡与 `MuseKit` 字标主体比例，并完整适配 iOS 26 / 27 Liquid Glass 多层渲染（默认 / 深色 / 清透 / 着色）及 SideStore 源图标。",
+      "downloadURL": "https://github.com/Mavskero/musekit-ios/releases/download/v2.6.0-mav.13/MuseKit-2.6.0-mav.13-unsigned.ipa",
+      "size": 71031563
     },
     {
       "name": "SideStore (Mav)",
