@@ -244,21 +244,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.29",
+          "version": "1.0-mav.30",
           "buildVersion": "1",
-          "date": "2026-12-21T02:18:48Z",
-          "localizedDescription": "DuoDeck 1.0-mav.29（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(sidebar): mechanical lens-cover iris on the round viewfinder",
-          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.29/DuoDeck-1.0-mav.29-unsigned.ipa",
-          "size": 6990893,
+          "date": "2026-12-21T02:21:55Z",
+          "localizedDescription": "DuoDeck 1.0-mav.30（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(lock): pause the idle Lock Screen viewfinder after 15 s instead of 45 s",
+          "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.30/DuoDeck-1.0-mav.30-unsigned.ipa",
+          "size": 6990953,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.29",
+      "version": "1.0-mav.30",
       "buildVersion": "1",
-      "versionDate": "2026-12-21T02:18:48Z",
-      "versionDescription": "DuoDeck 1.0-mav.29（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(sidebar): mechanical lens-cover iris on the round viewfinder",
-      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.29/DuoDeck-1.0-mav.29-unsigned.ipa",
-      "size": 6990893
+      "versionDate": "2026-12-21T02:21:55Z",
+      "versionDescription": "DuoDeck 1.0-mav.30（build 1）\n\niOS 个人构建（未签名 IPA，供 SideStore 签名安装）。\n\n**Changes**\n- feat(lock): pause the idle Lock Screen viewfinder after 15 s instead of 45 s",
+      "downloadURL": "https://github.com/Mavskero/duodeck-ios/releases/download/v1.0-mav.30/DuoDeck-1.0-mav.30-unsigned.ipa",
+      "size": 6990953
     },
     {
       "name": "MuseKit",
