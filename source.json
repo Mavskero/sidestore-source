@@ -508,6 +508,32 @@
       "versionDescription": "加入 TikTokDuoFullscreen v5，支持 iPhone Duo 内屏全屏显示。保留 TikTok 48.0.0 和 InfiniTok 1.0.1。",
       "downloadURL": "https://github.com/Mavskero/sidestore-source/releases/download/tiktok-48.0.0.1-duo-v5/TikTok-48.0.0.1-InfiniTok-1.0.1-DuoFullscreen-v5.ipa",
       "size": 548392538
+    },
+    {
+      "name": "Leica LUX",
+      "bundleIdentifier": "com.leica-camera.camera",
+      "developerName": "Leica Camera AG · @Sa1y0miii",
+      "subtitle": "徕卡手动相机 · 第三方修改版",
+      "localizedDescription": "Leica LUX 手动相机，来自 FastSign 收录的 Alan’s Gigantic Repo，由 @Sa1y0miii 修改。需要 iOS 26.0 或更高版本。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/2c/65/f92c655a-d19a-429d-c6ee-bababe011ee0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": null,
+          "date": "2026-12-17",
+          "localizedDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。",
+          "downloadURL": "https://fastsign.dev/d/pb75pqza/sa1y0miii/17699-%E2%80%8E%20Leica%20LUX_v2.3.0_tg@Sa1y0miii.ipa",
+          "size": 230162432,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.3.0",
+      "buildVersion": null,
+      "versionDate": "2026-12-17",
+      "versionDescription": "FastSign 收录的 Leica LUX 2.3.0 第三方修改版。",
+      "downloadURL": "https://fastsign.dev/d/pb75pqza/sa1y0miii/17699-%E2%80%8E%20Leica%20LUX_v2.3.0_tg@Sa1y0miii.ipa",
+      "size": 230162432
     }
   ],
   "news": []
