@@ -90,11 +90,11 @@
     "updated_at": "2026-12-18T08:49:13Z",
     "version": "2.6.0-mav.12"
   },
-  "RA_kwDOWZVQjM42ckyH": {
+  "RA_kwDOWZVQjM42dMc7": {
     "buildVersion": "1",
     "bundleIdentifier": "com.lunbrowser.lun",
     "minOSVersion": "18.0",
-    "updated_at": "2026-12-21T01:45:09Z",
-    "version": "0.4.0-mav.5"
+    "updated_at": "2026-12-21T02:32:52Z",
+    "version": "0.4.0-mav.6"
   }
 }
