@@ -343,7 +343,7 @@
           "version": "0.4.0-mav.6",
           "buildVersion": "1",
           "date": "2026-12-21T02:32:53Z",
-          "localizedDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 新增按日期分组的历史页，支持搜索和多选删除，排除无痕访问与自动恢复",
+          "localizedDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n- 外屏起始页的渐变延伸至时钟和按钮下方。空白页隐藏前进、后退，保留右下角的标签页总览。右侧按钮组可新建普通或无痕标签页，也可直接打开书签和历史记录。\n- 标签页总览新增历史记录。按日期查看访问时间、网页标题和域名，支持搜索、筛选同一网站、单条删除、多选删除和按时间范围清除。\n- 无痕标签页及其打开的子窗口不写入历史。重启时自动恢复原网页也不会重复记录。\n\n旧版只保存每个网址最后一次访问的时间，升级后从可确认的记录开始展示。",
           "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.6/Lun-0.4.0-mav.6-unsigned.ipa",
           "size": 5509094,
           "minOSVersion": "18.0"
@@ -352,7 +352,7 @@
       "version": "0.4.0-mav.6",
       "buildVersion": "1",
       "versionDate": "2026-12-21T02:32:53Z",
-      "versionDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 新增按日期分组的历史页，支持搜索和多选删除，排除无痕访问与自动恢复",
+      "versionDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n- 外屏起始页的渐变延伸至时钟和按钮下方。空白页隐藏前进、后退，保留右下角的标签页总览。右侧按钮组可新建普通或无痕标签页，也可直接打开书签和历史记录。\n- 标签页总览新增历史记录。按日期查看访问时间、网页标题和域名，支持搜索、筛选同一网站、单条删除、多选删除和按时间范围清除。\n- 无痕标签页及其打开的子窗口不写入历史。重启时自动恢复原网页也不会重复记录。\n\n旧版只保存每个网址最后一次访问的时间，升级后从可确认的记录开始展示。",
       "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.6/Lun-0.4.0-mav.6-unsigned.ipa",
       "size": 5509094
     },
