@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.6",
+          "version": "0.4.0-mav.7",
           "buildVersion": "1",
-          "date": "2026-12-21T02:32:53Z",
-          "localizedDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n- 外屏起始页的渐变延伸至时钟和按钮下方。空白页隐藏前进、后退，保留右下角的标签页总览。右侧按钮组可新建普通或无痕标签页，也可直接打开书签和历史记录。\n- 标签页总览新增历史记录。按日期查看访问时间、网页标题和域名，支持搜索、筛选同一网站、单条删除、多选删除和按时间范围清除。\n- 无痕标签页及其打开的子窗口不写入历史。重启时自动恢复原网页也不会重复记录。\n\n旧版只保存每个网址最后一次访问的时间，升级后从可确认的记录开始展示。",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.6/Lun-0.4.0-mav.6-unsigned.ipa",
-          "size": 5509094,
+          "date": "2026-12-21T05:27:26Z",
+          "localizedDescription": "Lun 0.4.0-mav.7（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 支持从相册或文件自定义主页背景，可在内外屏预览中拖动调整位置、淡化、模糊或恢复主题\n- 修复关闭所有标签页后，收起键盘或点左侧书签标题未恢复外屏快捷按钮和标签页总览的问题",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.7/Lun-0.4.0-mav.7-unsigned.ipa",
+          "size": 5574615,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.6",
+      "version": "0.4.0-mav.7",
       "buildVersion": "1",
-      "versionDate": "2026-12-21T02:32:53Z",
-      "versionDescription": "Lun 0.4.0-mav.6（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n- 外屏起始页的渐变延伸至时钟和按钮下方。空白页隐藏前进、后退，保留右下角的标签页总览。右侧按钮组可新建普通或无痕标签页，也可直接打开书签和历史记录。\n- 标签页总览新增历史记录。按日期查看访问时间、网页标题和域名，支持搜索、筛选同一网站、单条删除、多选删除和按时间范围清除。\n- 无痕标签页及其打开的子窗口不写入历史。重启时自动恢复原网页也不会重复记录。\n\n旧版只保存每个网址最后一次访问的时间，升级后从可确认的记录开始展示。",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.6/Lun-0.4.0-mav.6-unsigned.ipa",
-      "size": 5509094
+      "versionDate": "2026-12-21T05:27:26Z",
+      "versionDescription": "Lun 0.4.0-mav.7（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 支持从相册或文件自定义主页背景，可在内外屏预览中拖动调整位置、淡化、模糊或恢复主题\n- 修复关闭所有标签页后，收起键盘或点左侧书签标题未恢复外屏快捷按钮和标签页总览的问题",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.7/Lun-0.4.0-mav.7-unsigned.ipa",
+      "size": 5574615
     },
     {
       "name": "PicaX",
