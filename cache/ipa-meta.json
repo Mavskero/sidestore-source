@@ -62,12 +62,12 @@
     "updated_at": "2026-12-05T15:16:15Z",
     "version": "3.1.6-mav.1"
   },
-  "RA_kwDOWK8rS842cJY5": {
+  "RA_kwDOWK8rS842cbus": {
     "buildVersion": "1",
     "bundleIdentifier": "com.duodeck.app",
     "minOSVersion": "18.0",
-    "updated_at": "2026-12-21T01:11:27Z",
-    "version": "1.0-mav.27"
+    "updated_at": "2026-12-21T01:34:11Z",
+    "version": "1.0-mav.28"
   },
   "RA_kwDOWL-hIc42AIoV": {
     "buildVersion": "0700",
