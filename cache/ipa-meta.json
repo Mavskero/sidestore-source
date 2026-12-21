@@ -96,12 +96,5 @@
     "minOSVersion": "18.0",
     "updated_at": "2026-12-19T16:29:19Z",
     "version": "0.4.0-mav.4"
-  },
-  "RA_kwDOWZVwSc417zF4": {
-    "buildVersion": "202612190714",
-    "bundleIdentifier": "com.haladir.arcmobile",
-    "minOSVersion": "26.0",
-    "updated_at": "2026-12-19T07:15:36Z",
-    "version": "1.0.5-mav.1"
   }
 }
