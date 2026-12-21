@@ -188,21 +188,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.18",
-          "buildVersion": "18",
-          "date": "2026-12-21T16:03:07Z",
-          "localizedDescription": "新增 2×2 组件「MuseKit 看板娘」（玻璃系列 · 摆件）：\n- 透明底的 AI 娘表情贴纸，共 12 张，整点和半点随机换一张，一轮内不重复。\n- 第一次点按切换成 MuseKit Logo，3 秒内没有再点就恢复；3 秒内再点一次，组件直接按 Bundle 打开 MuseKit（不经过方寸），同时恢复成贴纸。\n- 简易编辑「背景」页新增「点按切换动画」：淡入淡出（默认）、弹跳缩放、上浮切换。毛绒贴纸和澄境画廊也可以选。\n- 可以换成自己的图片并自动抠图，换图后不再轮换；「恢复默认轮换贴纸」可恢复。\n\n贴纸素材：形象设计 ZipZipPipe，Claude 表情来自 Hidcote，Gemini 与 GPT 表情参考 Hidcote 和 Astraumbra 的作品生成，按 CC BY-NC-SA 4.0 许可非商业使用。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.18（build 18）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 18；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 64 项专项测试：63 项通过，1 项可选联网地图测试跳过。覆盖轮换顺序、透明底渲染、两次点按打开 `musekit://`、SideStore 团队后缀候选 ID，以及三种过渡样式的起止状态。模拟器主屏不播放组件动画。 | 未验证：主屏过渡动画、30 分钟换图时刻、直接打开 MuseKit。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.18/Fangcun-1.0-mav.18-unsigned.ipa",
-          "size": 493035640,
+          "version": "1.0-mav.19",
+          "buildVersion": "19",
+          "date": "2026-12-21T18:38:05Z",
+          "localizedDescription": "「MuseKit 看板娘」的人物缩小到原来的 95%，头顶不再贴着组件上边。12 张贴纸都从原图重新抠图生成，画质不变；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.19（build 19）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 19；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.19/Fangcun-1.0-mav.19-unsigned.ipa",
+          "size": 492164681,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.18",
-      "buildVersion": "18",
-      "versionDate": "2026-12-21T16:03:07Z",
-      "versionDescription": "新增 2×2 组件「MuseKit 看板娘」（玻璃系列 · 摆件）：\n- 透明底的 AI 娘表情贴纸，共 12 张，整点和半点随机换一张，一轮内不重复。\n- 第一次点按切换成 MuseKit Logo，3 秒内没有再点就恢复；3 秒内再点一次，组件直接按 Bundle 打开 MuseKit（不经过方寸），同时恢复成贴纸。\n- 简易编辑「背景」页新增「点按切换动画」：淡入淡出（默认）、弹跳缩放、上浮切换。毛绒贴纸和澄境画廊也可以选。\n- 可以换成自己的图片并自动抠图，换图后不再轮换；「恢复默认轮换贴纸」可恢复。\n\n贴纸素材：形象设计 ZipZipPipe，Claude 表情来自 Hidcote，Gemini 与 GPT 表情参考 Hidcote 和 Astraumbra 的作品生成，按 CC BY-NC-SA 4.0 许可非商业使用。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.18（build 18）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 18；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 64 项专项测试：63 项通过，1 项可选联网地图测试跳过。覆盖轮换顺序、透明底渲染、两次点按打开 `musekit://`、SideStore 团队后缀候选 ID，以及三种过渡样式的起止状态。模拟器主屏不播放组件动画。 | 未验证：主屏过渡动画、30 分钟换图时刻、直接打开 MuseKit。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.18/Fangcun-1.0-mav.18-unsigned.ipa",
-      "size": 493035640
+      "version": "1.0-mav.19",
+      "buildVersion": "19",
+      "versionDate": "2026-12-21T18:38:05Z",
+      "versionDescription": "「MuseKit 看板娘」的人物缩小到原来的 95%，头顶不再贴着组件上边。12 张贴纸都从原图重新抠图生成，画质不变；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.19（build 19）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 19；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.19/Fangcun-1.0-mav.19-unsigned.ipa",
+      "size": 492164681
     },
     {
       "name": "Kazumi (Mav)",
