@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.25",
+          "version": "1.8.19-mav.26",
           "buildVersion": "32",
-          "date": "2026-12-21T05:45:24Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.25（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 恢复虎扑帖子搜索，支持综合、最新、最热排序和翻页，新增昵称搜索、热搜及关键词高亮\n- 点击评论图片右侧空白可展开子回复，点击图片仍可查看大图",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.25/hupuX-1.8.19-mav.25-unsigned.ipa",
-          "size": 7948367,
+          "date": "2026-12-21T13:13:00Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.26（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 补全回帖记录、楼中楼、消息与编辑器中的引用，点击表情包两侧空白均可进入楼中楼",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.26/hupuX-1.8.19-mav.26-unsigned.ipa",
+          "size": 7961344,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.25",
+      "version": "1.8.19-mav.26",
       "buildVersion": "32",
-      "versionDate": "2026-12-21T05:45:24Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.25（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 恢复虎扑帖子搜索，支持综合、最新、最热排序和翻页，新增昵称搜索、热搜及关键词高亮\n- 点击评论图片右侧空白可展开子回复，点击图片仍可查看大图",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.25/hupuX-1.8.19-mav.25-unsigned.ipa",
-      "size": 7948367
+      "versionDate": "2026-12-21T13:13:00Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.26（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 补全回帖记录、楼中楼、消息与编辑器中的引用，点击表情包两侧空白均可进入楼中楼",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.26/hupuX-1.8.19-mav.26-unsigned.ipa",
+      "size": 7961344
     },
     {
       "name": "方寸 Fangcun",
