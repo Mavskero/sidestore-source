@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.27",
+          "version": "1.8.19-mav.28",
           "buildVersion": "32",
-          "date": "2026-12-21T13:48:55Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.27（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 在「我的」新增本机浏览历史，分账号保存最近 300 个帖子，支持继续阅读、单条删除和清空",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.27/hupuX-1.8.19-mav.27-unsigned.ipa",
-          "size": 8041976,
+          "date": "2026-12-21T16:29:12Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.28（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 为首页、专区和评分页补齐 43 个赛事分区的赛程与榜单，支持按日期、轮次、赛段和分组切换",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.28/hupuX-1.8.19-mav.28-unsigned.ipa",
+          "size": 8249295,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.27",
+      "version": "1.8.19-mav.28",
       "buildVersion": "32",
-      "versionDate": "2026-12-21T13:48:55Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.27（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 在「我的」新增本机浏览历史，分账号保存最近 300 个帖子，支持继续阅读、单条删除和清空",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.27/hupuX-1.8.19-mav.27-unsigned.ipa",
-      "size": 8041976
+      "versionDate": "2026-12-21T16:29:12Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.28（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 为首页、专区和评分页补齐 43 个赛事分区的赛程与榜单，支持按日期、轮次、赛段和分组切换",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.28/hupuX-1.8.19-mav.28-unsigned.ipa",
+      "size": 8249295
     },
     {
       "name": "方寸 Fangcun",
