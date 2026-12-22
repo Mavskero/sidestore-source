@@ -20,21 +20,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.26-mav.20",
+          "version": "1.0.26-mav.21",
           "buildVersion": "43",
-          "date": "2026-12-22T02:14:51Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.20（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复文章内的动态卡片无法展开和查看详情的问题，支持点图放大、翻页并保留返回时的阅读位置",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.20/LiLite-1.0.26-mav.20-unsigned.ipa",
-          "size": 23694610,
+          "date": "2026-12-22T16:09:44Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.21（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复从视频返回后，首页推荐和热门里的视频封面偶尔全部点不开的问题",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.21/LiLite-1.0.26-mav.21-unsigned.ipa",
+          "size": 23695515,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.20",
+      "version": "1.0.26-mav.21",
       "buildVersion": "43",
-      "versionDate": "2026-12-22T02:14:51Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.20（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复文章内的动态卡片无法展开和查看详情的问题，支持点图放大、翻页并保留返回时的阅读位置",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.20/LiLite-1.0.26-mav.20-unsigned.ipa",
-      "size": 23694610
+      "versionDate": "2026-12-22T16:09:44Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.21（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复从视频返回后，首页推荐和热门里的视频封面偶尔全部点不开的问题",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.21/LiLite-1.0.26-mav.21-unsigned.ipa",
+      "size": 23695515
     },
     {
       "name": "抖音",
