@@ -188,21 +188,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.20",
-          "buildVersion": "20",
-          "date": "2026-12-21T18:55:44Z",
-          "localizedDescription": "「MuseKit 看板娘」的人物调整为原图的 97.5%（1.0-mav.19 为 95%），头顶仍留出约 2.5% 不贴边。12 张贴纸都从原图重新抠图生成；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.20（build 20）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 20；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.20/Fangcun-1.0-mav.20-unsigned.ipa",
-          "size": 492595935,
+          "version": "1.0-mav.21",
+          "buildVersion": "21",
+          "date": "2026-12-22T10:41:47Z",
+          "localizedDescription": "新增 2×2 组件「图钉相框」（玻璃系列 · 摆件）：透明背景上一块浅色底板，用绿色图钉别着两层相纸，中间展示你选的照片。\n- 在简易编辑的「照片」页从相册一次多选，最多 20 张，不需要专业编辑器。可以逐张移除、继续添加，或恢复示例照片。\n- 每 30 分钟随机换一张；点一下组件马上换下一张，并重新计时。\n- 切换动画可选淡入淡出（默认）、弹跳缩放、上浮切换，在编辑页点按预览就能试看。\n- 可以关掉浅色底板，只留相纸、照片和图钉。\n\n相框作品重新打开时，PRO 用户也会先进简易编辑，方便改照片。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.21（build 21）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 21，包内含图钉、示例照片和换图操作。 | iPhone 17 / iOS 27.2 上运行 153 项单元测试：137 项通过，15 项可选测试跳过，1 项失败。失败的是原有的高亮渐变采样测试，单独重跑时过时不过，它测的代码本次未改。另用界面测试走通选图、试看、保存和重新打开。模拟器主屏的组件配置页无法加载（1.0-mav.20 同样如此），没有测到主屏点按。 | 未验证：主屏点按换图、切换动画和 30 分钟轮换。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.21/Fangcun-1.0-mav.21-unsigned.ipa",
+          "size": 495777726,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.20",
-      "buildVersion": "20",
-      "versionDate": "2026-12-21T18:55:44Z",
-      "versionDescription": "「MuseKit 看板娘」的人物调整为原图的 97.5%（1.0-mav.19 为 95%），头顶仍留出约 2.5% 不贴边。12 张贴纸都从原图重新抠图生成；点按后显示的 MuseKit Logo 大小和位置不变。其他行为与 1.0-mav.18 相同。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.20（build 20）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 20；包内的 12 张贴纸和 Logo 与仓库文件逐字节一致。 | iPhone 17 / iOS 27.2 上运行 MuseKit、图库目录和图片切换共 17 项测试，全部通过；12 张贴纸逐张检查过头顶留白。模拟器主屏不播放组件动画。 | 未验证。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.20/Fangcun-1.0-mav.20-unsigned.ipa",
-      "size": 492595935
+      "version": "1.0-mav.21",
+      "buildVersion": "21",
+      "versionDate": "2026-12-22T10:41:47Z",
+      "versionDescription": "新增 2×2 组件「图钉相框」（玻璃系列 · 摆件）：透明背景上一块浅色底板，用绿色图钉别着两层相纸，中间展示你选的照片。\n- 在简易编辑的「照片」页从相册一次多选，最多 20 张，不需要专业编辑器。可以逐张移除、继续添加，或恢复示例照片。\n- 每 30 分钟随机换一张；点一下组件马上换下一张，并重新计时。\n- 切换动画可选淡入淡出（默认）、弹跳缩放、上浮切换，在编辑页点按预览就能试看。\n- 可以关掉浅色底板，只留相纸、照片和图钉。\n\n相框作品重新打开时，PRO 用户也会先进简易编辑，方便改照片。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.21（build 21）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 21，包内含图钉、示例照片和换图操作。 | iPhone 17 / iOS 27.2 上运行 153 项单元测试：137 项通过，15 项可选测试跳过，1 项失败。失败的是原有的高亮渐变采样测试，单独重跑时过时不过，它测的代码本次未改。另用界面测试走通选图、试看、保存和重新打开。模拟器主屏的组件配置页无法加载（1.0-mav.20 同样如此），没有测到主屏点按。 | 未验证：主屏点按换图、切换动画和 30 分钟轮换。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.21/Fangcun-1.0-mav.21-unsigned.ipa",
+      "size": 495777726
     },
     {
       "name": "Kazumi (Mav)",
