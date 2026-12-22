@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.29",
+          "version": "1.8.19-mav.30",
           "buildVersion": "32",
-          "date": "2026-12-22T02:25:30Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.29（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 赛程和榜单只看本专区的赛事；NBA、CBA 榜单并入「数据」，球员单项显示前 10 名",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.29/hupuX-1.8.19-mav.29-unsigned.ipa",
-          "size": 8263353,
+          "date": "2026-12-22T02:49:56Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.30（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 所有赛事的「赛程」和「数据」分开：赛程不含榜单，数据包含榜单和球员单项前 10 名",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.30/hupuX-1.8.19-mav.30-unsigned.ipa",
+          "size": 8284612,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.29",
+      "version": "1.8.19-mav.30",
       "buildVersion": "32",
-      "versionDate": "2026-12-22T02:25:30Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.29（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 赛程和榜单只看本专区的赛事；NBA、CBA 榜单并入「数据」，球员单项显示前 10 名",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.29/hupuX-1.8.19-mav.29-unsigned.ipa",
-      "size": 8263353
+      "versionDate": "2026-12-22T02:49:56Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.30（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 所有赛事的「赛程」和「数据」分开：赛程不含榜单，数据包含榜单和球员单项前 10 名",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.30/hupuX-1.8.19-mav.30-unsigned.ipa",
+      "size": 8284612
     },
     {
       "name": "方寸 Fangcun",
