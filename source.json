@@ -321,7 +321,7 @@
       "bundleIdentifier": "com.lunbrowser.lun",
       "developerName": "petterblaasmo · fork by Mavskero",
       "subtitle": "极简安静的 iPhone 浏览器 · 个人构建",
-      "localizedDescription": "Lun 是基于系统 WebKit 的轻量浏览器，支持 iOS 18 及以上版本、iPhone Duo 和 iPad，界面已汉化。外屏右下角常驻标签页按钮，内屏采用 Safari 式顶栏和标签条，在屏幕中间向右滑可展开侧栏。左右边缘均可侧滑返回，网页加载时第一次侧滑只停止加载。可从相册或“文件”自选主页背景，在内外屏预览中拖动调整位置，也可淡化或模糊图片。外屏起始页的背景铺满全屏，收起键盘后，右侧可新建普通或无痕标签页，也可打开书签和历史记录。历史记录按日期分组，支持搜索、单条和批量删除，不记录无痕浏览。起始页只展示自己选定的书签，最多 8 个。网页内和全屏视频均可横拖，按总时长的百分比快进或快退。下载项可查看进度、取消任务、预览、分享和删除已下载文件。网页输入框自动避让键盘。网页自适应深色模式可选 Lun 或 Dark Reader Dynamic。内置 EasyList、EasyPrivacy、EasyList China、CJX Annoyance、Fanboy Annoyances、AdGuard 中文与移动广告规则和 Sail 的 PageShield，支持飘窗拦截、自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定与页面元素隐藏。可从设置进入系统默认浏览器选项。只有重签使用的描述文件包含 Apple 授予的默认浏览器权限，系统才会将 Lun 列为候选。侧载版未启用 iCloud 容器同步。",
+      "localizedDescription": "Lun 是基于系统 WebKit 的轻量浏览器，支持 iOS 18 及以上版本、iPhone Duo 和 iPad，界面已汉化。外屏右下角常驻标签页按钮，内屏采用 Safari 式顶栏和标签条，在屏幕中间向右滑可展开侧栏。左右边缘均可侧滑返回，网页加载时第一次侧滑只停止加载。可从相册或“文件”自选主页背景，在内外屏预览中拖动调整位置，也可淡化或模糊图片。外屏起始页的背景铺满全屏，收起键盘后，右侧可新建普通或无痕标签页，也可打开书签和历史记录。历史记录按日期分组，支持搜索、单条和批量删除，不记录无痕浏览。起始页只展示自己选定的书签，最多 8 个。网页内和全屏视频都能左右滑动快进或快退，长按以 3 倍速播放，松手恢复原速。在视频左侧上下滑动调亮度，右侧调音量，默认滑动半屏改变 30%，可在设置中分别调整灵敏度。下载项可查看进度、取消任务、预览、分享和删除已下载文件。网页输入框自动避让键盘。自适应深色模式在显示网页前判断页面背景，保留网站原生深色主题，支持 Lun 和 Dark Reader Dynamic 两种引擎。内置 EasyList、EasyPrivacy、EasyList China、CJX Annoyance、Fanboy Annoyances、AdGuard 中文与移动广告规则和 Sail 的 PageShield，支持飘窗拦截、自动拒绝 Cookie 弹窗、阅读模式、隐私标签 Face ID 锁定与页面元素隐藏。可从设置进入系统默认浏览器选项。只有重签使用的描述文件包含 Apple 授予的默认浏览器权限，系统才会将 Lun 列为候选。侧载版未启用 iCloud 容器同步。",
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/lun.png",
       "tintColor": "#6B5E52",
       "category": "utilities",
@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.7",
+          "version": "0.4.0-mav.8",
           "buildVersion": "1",
-          "date": "2026-12-21T05:27:26Z",
-          "localizedDescription": "Lun 0.4.0-mav.7（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 支持从相册或文件自定义主页背景，可在内外屏预览中拖动调整位置、淡化、模糊或恢复主题\n- 修复关闭所有标签页后，收起键盘或点左侧书签标题未恢复外屏快捷按钮和标签页总览的问题",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.7/Lun-0.4.0-mav.7-unsigned.ipa",
-          "size": 5574615,
+          "date": "2026-12-22T02:37:49Z",
+          "localizedDescription": "Lun 0.4.0-mav.8（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频长按临时 3 倍速，左右分区竖滑调亮度和音量，可分别设置滑动半屏时的变化量\n- 自适应深色模式在网页显示前识别主题，避免 Lun 和 Dark Reader 加载时闪白",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.8/Lun-0.4.0-mav.8-unsigned.ipa",
+          "size": 5600064,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.7",
+      "version": "0.4.0-mav.8",
       "buildVersion": "1",
-      "versionDate": "2026-12-21T05:27:26Z",
-      "versionDescription": "Lun 0.4.0-mav.7（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 支持从相册或文件自定义主页背景，可在内外屏预览中拖动调整位置、淡化、模糊或恢复主题\n- 修复关闭所有标签页后，收起键盘或点左侧书签标题未恢复外屏快捷按钮和标签页总览的问题",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.7/Lun-0.4.0-mav.7-unsigned.ipa",
-      "size": 5574615
+      "versionDate": "2026-12-22T02:37:49Z",
+      "versionDescription": "Lun 0.4.0-mav.8（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频长按临时 3 倍速，左右分区竖滑调亮度和音量，可分别设置滑动半屏时的变化量\n- 自适应深色模式在网页显示前识别主题，避免 Lun 和 Dark Reader 加载时闪白",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.8/Lun-0.4.0-mav.8-unsigned.ipa",
+      "size": 5600064
     },
     {
       "name": "PicaX",
