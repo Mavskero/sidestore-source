@@ -413,6 +413,40 @@
       "size": 2621336
     },
     {
+      "name": "ForceDuo",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "34306",
+      "subtitle": "iPhone Duo 内屏布局适配工具 · 上游自动同步",
+      "localizedDescription": "Force Duo 可让部分尚未适配 iPhone Duo 的应用在展开内屏时使用自适应布局。它利用 iOS 沙盒漏洞修改所选应用的布局兼容性设置，效果取决于系统版本和应用，部分应用可能显示异常。",
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/forceduo.png",
+      "tintColor": "#087F97",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "3",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "version": "2.1",
+      "buildVersion": "3",
+      "versionDate": "2026-12-13T17:56:08Z",
+      "versionDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
+      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724
+    },
+    {
       "name": "TikTok (InfiniTok)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "Mod4 · IPA Vault",

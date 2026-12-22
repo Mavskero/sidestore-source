@@ -1,6 +1,8 @@
 # Mavskero SideStore Source
 
-SideStore / AltStore 软件源分发个人构建和上游发行版（每个 App 仅保留最新版）。上游自动同步 [PicaX](https://github.com/youshen2/PicaX) 与 [Facet](https://github.com/huami1314/Facet) 正式版未签名 iOS IPA（每 15 分钟随 `update-source.yml` 自动检测新版本）；源中固定提供 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的基础 IPA 由 IPA Vault 提供。
+SideStore / AltStore 软件源分发个人构建和上游发行版，每个 App 仅保留最新版。[`update-source.yml`](.github/workflows/update-source.yml) 每 15 分钟检查 [PicaX](https://github.com/youshen2/PicaX)、[Facet](https://github.com/huami1314/Facet) 和 [ForceDuo](https://github.com/34306/ForceDuoApp) 的正式版，自动同步上游未签名的 iOS IPA。
+
+源中固定提供 [TikTok 48.0.0（480032）+ InfiniTok 1.0.1](https://repo.ipavault.app)，TikTok 的基础 IPA 由 IPA Vault 提供。
 
 TikTok 的 Duo 全屏构建内置 TikTokDuoFullscreen v5，需要 iOS 27.1 或更高版本。SideStore 显示为 `48.0.0.1`，基础版本为 48.0.0。 [Duo 全屏构建](https://github.com/Mavskero/sidestore-source/releases/tag/tiktok-48.0.0.1-duo-v5)
 

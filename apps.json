@@ -337,6 +337,27 @@
       "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/facet.png",
       "tintColor": "#2DD4A8",
       "category": "utilities"
+    },
+    {
+      "id": "forceduo",
+      "repo": "34306/ForceDuoApp",
+      "tagPattern": "^v?\\d+(?:\\.\\d+)+$",
+      "assetPattern": "^ForceDuo(?:-v?\\d+(?:\\.\\d+)+)?-unsigned\\.ipa$",
+      "versionSource": "ipa",
+      "name": "ForceDuo",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "34306",
+      "subtitle": "iPhone Duo 内屏布局适配工具 · 上游自动同步",
+      "localizedDescription": "Force Duo 可让部分尚未适配 iPhone Duo 的应用在展开内屏时使用自适应布局。它利用 iOS 沙盒漏洞修改所选应用的布局兼容性设置，效果取决于系统版本和应用，部分应用可能显示异常。",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "iconURL": "https://raw.githubusercontent.com/Mavskero/sidestore-source/main/icons/forceduo.png",
+      "tintColor": "#087F97",
+      "category": "utilities"
     }
   ],
   "pinnedApps": [
