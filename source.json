@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.9",
+          "version": "0.4.0-mav.10",
           "buildVersion": "1",
-          "date": "2026-12-22T19:36:14Z",
-          "localizedDescription": "Lun 0.4.0-mav.9（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 长按新增标签页直接开无痕页，内屏在顶栏地址栏内直接输入，修复桌面版网站仍被识别为手机",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.9/Lun-0.4.0-mav.9-unsigned.ipa",
-          "size": 5618975,
+          "date": "2026-12-22T21:31:02Z",
+          "localizedDescription": "Lun 0.4.0-mav.10（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频右侧竖滑改为调节 iPhone 系统音量，不再退回网页播放器音量",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.10/Lun-0.4.0-mav.10-unsigned.ipa",
+          "size": 5617972,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.9",
+      "version": "0.4.0-mav.10",
       "buildVersion": "1",
-      "versionDate": "2026-12-22T19:36:14Z",
-      "versionDescription": "Lun 0.4.0-mav.9（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 长按新增标签页直接开无痕页，内屏在顶栏地址栏内直接输入，修复桌面版网站仍被识别为手机",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.9/Lun-0.4.0-mav.9-unsigned.ipa",
-      "size": 5618975
+      "versionDate": "2026-12-22T21:31:02Z",
+      "versionDescription": "Lun 0.4.0-mav.10（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频右侧竖滑改为调节 iPhone 系统音量，不再退回网页播放器音量",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.10/Lun-0.4.0-mav.10-unsigned.ipa",
+      "size": 5617972
     },
     {
       "name": "PicaX",
