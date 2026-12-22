@@ -20,21 +20,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.26-mav.21",
+          "version": "1.0.26-mav.22",
           "buildVersion": "43",
-          "date": "2026-12-22T16:09:44Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.21（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复从视频返回后，首页推荐和热门里的视频封面偶尔全部点不开的问题",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.21/LiLite-1.0.26-mav.21-unsigned.ipa",
-          "size": 23695515,
+          "date": "2026-12-22T21:47:32Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.22（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 UP 主空间横滑残留和关注列表跳转，边缘返回改为达到设定距离后松手触发",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.22/LiLite-1.0.26-mav.22-unsigned.ipa",
+          "size": 23695603,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.21",
+      "version": "1.0.26-mav.22",
       "buildVersion": "43",
-      "versionDate": "2026-12-22T16:09:44Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.21（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复从视频返回后，首页推荐和热门里的视频封面偶尔全部点不开的问题",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.21/LiLite-1.0.26-mav.21-unsigned.ipa",
-      "size": 23695515
+      "versionDate": "2026-12-22T21:47:32Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.22（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 UP 主空间横滑残留和关注列表跳转，边缘返回改为达到设定距离后松手触发",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.22/LiLite-1.0.26-mav.22-unsigned.ipa",
+      "size": 23695603
     },
     {
       "name": "抖音",
