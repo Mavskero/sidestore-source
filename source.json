@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.8",
+          "version": "0.4.0-mav.9",
           "buildVersion": "1",
-          "date": "2026-12-22T02:37:49Z",
-          "localizedDescription": "Lun 0.4.0-mav.8（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频长按临时 3 倍速，左右分区竖滑调亮度和音量，可分别设置滑动半屏时的变化量\n- 自适应深色模式在网页显示前识别主题，避免 Lun 和 Dark Reader 加载时闪白",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.8/Lun-0.4.0-mav.8-unsigned.ipa",
-          "size": 5600064,
+          "date": "2026-12-22T19:36:14Z",
+          "localizedDescription": "Lun 0.4.0-mav.9（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 长按新增标签页直接开无痕页，内屏在顶栏地址栏内直接输入，修复桌面版网站仍被识别为手机",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.9/Lun-0.4.0-mav.9-unsigned.ipa",
+          "size": 5618975,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.8",
+      "version": "0.4.0-mav.9",
       "buildVersion": "1",
-      "versionDate": "2026-12-22T02:37:49Z",
-      "versionDescription": "Lun 0.4.0-mav.8（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频长按临时 3 倍速，左右分区竖滑调亮度和音量，可分别设置滑动半屏时的变化量\n- 自适应深色模式在网页显示前识别主题，避免 Lun 和 Dark Reader 加载时闪白",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.8/Lun-0.4.0-mav.8-unsigned.ipa",
-      "size": 5600064
+      "versionDate": "2026-12-22T19:36:14Z",
+      "versionDescription": "Lun 0.4.0-mav.9（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 长按新增标签页直接开无痕页，内屏在顶栏地址栏内直接输入，修复桌面版网站仍被识别为手机",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.9/Lun-0.4.0-mav.9-unsigned.ipa",
+      "size": 5618975
     },
     {
       "name": "PicaX",
