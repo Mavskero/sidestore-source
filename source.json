@@ -188,21 +188,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.23",
-          "buildVersion": "23",
-          "date": "2026-12-23T00:08:29Z",
-          "localizedDescription": "新增 2×2 组件「AI 娘简笔画」（玻璃系列 · 摆件）：九张抠去背景的简笔画头像，放在系统的 Liquid Glass 卡片上。\n- 每 30 分钟随机换一张，一轮内不重复；点一下立即换下一张，并重新计时。\n- 简易编辑的「图片」页可以选哪几张参与轮换（至少留一张），也可以统一调整图片大小（50%–120%）和切换动画。\n\n重做 2×4 天气组件（`LG-WE-24-A`）：字体、图标和排版按原件重新对齐，长天气词会缩小显示，不再出现省略号。英文的 Partly cloudy 改为 Sunbreak，中文仍为「晴间多云」。没在 PRO 里改过布局的旧卡片会自动换成新版。\n\n「澄境画廊」点按后的开盖画面改为与默认画面同一色调。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.23（build 23）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 23。 | iPhone 17 / iOS 27.2。合并后跑了相关的 67 项单元测试：65 项通过，2 项需要专门环境的跳过，没有跑全量回归。合并前，简笔画的编辑页流程通过；主屏测试未通过，组件停在占位画面，原因未确定。 | 未验证：简笔画在主屏的显示、点按换图、切换动画和 30 分钟轮换，天气卡的玻璃底与描边，画廊的点按效果。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.23/Fangcun-1.0-mav.23-unsigned.ipa",
-          "size": 503778019,
+          "version": "1.0-mav.24",
+          "buildVersion": "24",
+          "date": "2026-12-23T08:06:57Z",
+          "localizedDescription": "桌面天气组件可以自行更新：系统刷新小组件时，扩展直接用 Apple WeatherKit 读取天气，不需要打开方寸或使用快捷指令。\n- 读数满 14 分钟后，系统下次刷新时重新读取，实际间隔由 iOS 安排。取不到新数据时保留旧读数，6 小时后显示「—」。\n- 允许小组件定位时跟随当前位置，否则使用上次的地点。\n- 「设置 → 数据来源 → 天气」新增「桌面自动更新」，显示最近一次结果和失败原因。\n- 需要付费开发者账号，并在后台为主 App 和以 `.widgets` 结尾的小组件 App ID 都开通 WeatherKit（Capabilities 与 App Services 两处），再重新签名安装。\n\n**安装包不再包含从鸿蒙迁移的主题**，只保留玻璃系列 9 款组件。用旧主题制作的已有作品仍会保留，但可能缺少字体、图标或简易编辑选项；主屏上直接选用旧主题示例的组件需要重新选择。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.24（build 24）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 24，目录均为 9 款。 | iPhone Duo / iOS 27.2。天气、数据、点按与作品库相关的 59 项单元测试通过；按 9 款目录冷启动正常。没有跑全量回归。 | 未验证：小组件内的 WeatherKit 请求、定位询问与实际刷新间隔，以及旧主题作品更新后的显示。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.24/Fangcun-1.0-mav.24-unsigned.ipa",
+          "size": 125005829,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.23",
-      "buildVersion": "23",
-      "versionDate": "2026-12-23T00:08:29Z",
-      "versionDescription": "新增 2×2 组件「AI 娘简笔画」（玻璃系列 · 摆件）：九张抠去背景的简笔画头像，放在系统的 Liquid Glass 卡片上。\n- 每 30 分钟随机换一张，一轮内不重复；点一下立即换下一张，并重新计时。\n- 简易编辑的「图片」页可以选哪几张参与轮换（至少留一张），也可以统一调整图片大小（50%–120%）和切换动画。\n\n重做 2×4 天气组件（`LG-WE-24-A`）：字体、图标和排版按原件重新对齐，长天气词会缩小显示，不再出现省略号。英文的 Partly cloudy 改为 Sunbreak，中文仍为「晴间多云」。没在 PRO 里改过布局的旧卡片会自动换成新版。\n\n「澄境画廊」点按后的开盖画面改为与默认画面同一色调。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源，直接覆盖更新至 1.0-mav.23（build 23）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 23。 | iPhone 17 / iOS 27.2。合并后跑了相关的 67 项单元测试：65 项通过，2 项需要专门环境的跳过，没有跑全量回归。合并前，简笔画的编辑页流程通过；主屏测试未通过，组件停在占位画面，原因未确定。 | 未验证：简笔画在主屏的显示、点按换图、切换动画和 30 分钟轮换，天气卡的玻璃底与描边，画廊的点按效果。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.23/Fangcun-1.0-mav.23-unsigned.ipa",
-      "size": 503778019
+      "version": "1.0-mav.24",
+      "buildVersion": "24",
+      "versionDate": "2026-12-23T08:06:57Z",
+      "versionDescription": "桌面天气组件可以自行更新：系统刷新小组件时，扩展直接用 Apple WeatherKit 读取天气，不需要打开方寸或使用快捷指令。\n- 读数满 14 分钟后，系统下次刷新时重新读取，实际间隔由 iOS 安排。取不到新数据时保留旧读数，6 小时后显示「—」。\n- 允许小组件定位时跟随当前位置，否则使用上次的地点。\n- 「设置 → 数据来源 → 天气」新增「桌面自动更新」，显示最近一次结果和失败原因。\n- 需要付费开发者账号，并在后台为主 App 和以 `.widgets` 结尾的小组件 App ID 都开通 WeatherKit（Capabilities 与 App Services 两处），再重新签名安装。\n\n**安装包不再包含从鸿蒙迁移的主题**，只保留玻璃系列 9 款组件。用旧主题制作的已有作品仍会保留，但可能缺少字体、图标或简易编辑选项；主屏上直接选用旧主题示例的组件需要重新选择。\n\n本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.24（build 24）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 24，目录均为 9 款。 | iPhone Duo / iOS 27.2。天气、数据、点按与作品库相关的 59 项单元测试通过；按 9 款目录冷启动正常。没有跑全量回归。 | 未验证：小组件内的 WeatherKit 请求、定位询问与实际刷新间隔，以及旧主题作品更新后的显示。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.24/Fangcun-1.0-mav.24-unsigned.ipa",
+      "size": 125005829
     },
     {
       "name": "Kazumi (Mav)",
