@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.32",
-          "buildVersion": "32",
-          "date": "2026-12-23T07:42:00Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.32（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 首页切换只重置离开的列表，保留新频道的页头和顶部留白\n- 切换首页频道、球队专区、比赛和球员详情标签时从顶部显示，保留当前页面的阅读位置",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.32/hupuX-1.8.19-mav.32-unsigned.ipa",
-          "size": 8284691,
+          "version": "1.8.19-mav.33",
+          "buildVersion": "33",
+          "date": "2026-12-23T10:02:13Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.33（构建号 33）\n\n- 帖子正文下方新增红框热评区。按点赞数从高到低展示最多 10 条，只收录超过 10 赞的回复。没有符合条件的回复时隐藏。\n- 全部评论默认按回复时间从早到晚排列，热评在原楼层再次出现。修复翻页重复，加载失败可点按重试。\n- 比赛详情可在比分卡、标签栏或普通内容区左右滑动，切换「统计」「虎扑评分」「战报」。点按和横滑切页都从顶部显示。走势图保留左右拖动选回合。\n- 侧滑返回成功后增加震动反馈，可在「我的 → 设置 → 侧滑返回」单独关闭。\n\n未签名 IPA，供 SideStore 签名安装。",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.33/hupuX-1.8.19-mav.33-unsigned.ipa",
+          "size": 8328678,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.32",
-      "buildVersion": "32",
-      "versionDate": "2026-12-23T07:42:00Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.32（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 首页切换只重置离开的列表，保留新频道的页头和顶部留白\n- 切换首页频道、球队专区、比赛和球员详情标签时从顶部显示，保留当前页面的阅读位置",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.32/hupuX-1.8.19-mav.32-unsigned.ipa",
-      "size": 8284691
+      "version": "1.8.19-mav.33",
+      "buildVersion": "33",
+      "versionDate": "2026-12-23T10:02:13Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.33（构建号 33）\n\n- 帖子正文下方新增红框热评区。按点赞数从高到低展示最多 10 条，只收录超过 10 赞的回复。没有符合条件的回复时隐藏。\n- 全部评论默认按回复时间从早到晚排列，热评在原楼层再次出现。修复翻页重复，加载失败可点按重试。\n- 比赛详情可在比分卡、标签栏或普通内容区左右滑动，切换「统计」「虎扑评分」「战报」。点按和横滑切页都从顶部显示。走势图保留左右拖动选回合。\n- 侧滑返回成功后增加震动反馈，可在「我的 → 设置 → 侧滑返回」单独关闭。\n\n未签名 IPA，供 SideStore 签名安装。",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.33/hupuX-1.8.19-mav.33-unsigned.ipa",
+      "size": 8328678
     },
     {
       "name": "方寸 Fangcun",
