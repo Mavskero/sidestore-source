@@ -188,21 +188,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0-mav.25",
-          "buildVersion": "25",
-          "date": "2026-12-23T08:28:18Z",
-          "localizedDescription": "天气组件「澄境天气」（`LG-WE-24-A`）：\n- 第三栏改为显示下一次日出或日落，图标随之切换：日出前显示当天日出，白天显示当天日落，日落后显示次日日出。小组件会提前排好切换的画面，已有卡片更新后自动生效；自己换过这一栏图标或文字的保持原样。\n- 主屏卡片右下角不再显示 Apple Weather 标识。天气数据仍来自 Apple Weather，来源标识保留在天气设置页和编辑页。\n\n安装包只包含玻璃系列 9 款组件。本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.25（build 25）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 25。 | iPhone Duo / iOS 27.2。相关的 64 项单元测试：62 项通过，1 项跳过，1 项失败（点按高亮动画的计时测试；电脑高负载时运行，原因未确定，本次没有改动动画代码）。没有跑全量回归。 | 未验证：主屏上日出、日落时刻的切换。 |",
-          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.25/Fangcun-1.0-mav.25-unsigned.ipa",
-          "size": 125028381,
+          "version": "1.0-mav.26",
+          "buildVersion": "26",
+          "date": "2026-12-23T09:05:45Z",
+          "localizedDescription": "天气组件「澄境天气」（`LG-WE-24-A`）：点一下卡片直接打开系统「天气」，不再经过方寸或快捷指令。已有卡片更新后自动生效；在 PRO 里改过点击动作或双击设置的保持原样。\n\n安装包只包含玻璃系列 9 款组件。本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.26（build 26）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 26。 | iPhone Duo / iOS 27.2。相关的 54 项单元测试：53 项通过，1 项跳过。没有跑全量回归，也没有在模拟器主屏上实际点按。 | 未验证：主屏点按直达系统「天气」。 |",
+          "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.26/Fangcun-1.0-mav.26-unsigned.ipa",
+          "size": 125030795,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "1.0-mav.25",
-      "buildVersion": "25",
-      "versionDate": "2026-12-23T08:28:18Z",
-      "versionDescription": "天气组件「澄境天气」（`LG-WE-24-A`）：\n- 第三栏改为显示下一次日出或日落，图标随之切换：日出前显示当天日出，白天显示当天日落，日落后显示次日日出。小组件会提前排好切换的画面，已有卡片更新后自动生效；自己换过这一栏图标或文字的保持原样。\n- 主屏卡片右下角不再显示 Apple Weather 标识。天气数据仍来自 Apple Weather，来源标识保留在天气设置页和编辑页。\n\n安装包只包含玻璃系列 9 款组件。本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.25（build 25）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 25。 | iPhone Duo / iOS 27.2。相关的 64 项单元测试：62 项通过，1 项跳过，1 项失败（点按高亮动画的计时测试；电脑高负载时运行，原因未确定，本次没有改动动画代码）。没有跑全量回归。 | 未验证：主屏上日出、日落时刻的切换。 |",
-      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.25/Fangcun-1.0-mav.25-unsigned.ipa",
-      "size": 125028381
+      "version": "1.0-mav.26",
+      "buildVersion": "26",
+      "versionDate": "2026-12-23T09:05:45Z",
+      "versionDescription": "天气组件「澄境天气」（`LG-WE-24-A`）：点一下卡片直接打开系统「天气」，不再经过方寸或快捷指令。已有卡片更新后自动生效；在 PRO 里改过点击动作或双击设置的保持原样。\n\n安装包只包含玻璃系列 9 款组件。本次只更新完整版，Lite 版保持 1.0-mav.17。在 SideStore 刷新源后覆盖更新至 1.0-mav.26（build 26）。\n\n| 源码构建 | iOS 模拟器 | 真机 |\n| --- | --- | --- |\n| iOS 18+ arm64 IPA 已构建，主 App 与组件扩展均为 build 26。 | iPhone Duo / iOS 27.2。相关的 54 项单元测试：53 项通过，1 项跳过。没有跑全量回归，也没有在模拟器主屏上实际点按。 | 未验证：主屏点按直达系统「天气」。 |",
+      "downloadURL": "https://github.com/Mavskero/fangcun-ios/releases/download/v1.0-mav.26/Fangcun-1.0-mav.26-unsigned.ipa",
+      "size": 125030795
     },
     {
       "name": "Kazumi (Mav)",
