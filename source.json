@@ -160,21 +160,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.8.19-mav.31",
+          "version": "1.8.19-mav.32",
           "buildVersion": "32",
-          "date": "2026-12-23T01:52:44Z",
-          "localizedDescription": "hupuX (Mav) 1.8.19-mav.31（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 侧滑返回时页面保持静止，松手达到设定距离才返回，避免图片和编辑弹窗抢占边缘手势",
-          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.31/hupuX-1.8.19-mav.31-unsigned.ipa",
-          "size": 8280693,
+          "date": "2026-12-23T07:42:00Z",
+          "localizedDescription": "hupuX (Mav) 1.8.19-mav.32（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 首页切换只重置离开的列表，保留新频道的页头和顶部留白\n- 切换首页频道、球队专区、比赛和球员详情标签时从顶部显示，保留当前页面的阅读位置",
+          "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.32/hupuX-1.8.19-mav.32-unsigned.ipa",
+          "size": 8284691,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "1.8.19-mav.31",
+      "version": "1.8.19-mav.32",
       "buildVersion": "32",
-      "versionDate": "2026-12-23T01:52:44Z",
-      "versionDescription": "hupuX (Mav) 1.8.19-mav.31（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 侧滑返回时页面保持静止，松手达到设定距离才返回，避免图片和编辑弹窗抢占边缘手势",
-      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.31/hupuX-1.8.19-mav.31-unsigned.ipa",
-      "size": 8280693
+      "versionDate": "2026-12-23T07:42:00Z",
+      "versionDescription": "hupuX (Mav) 1.8.19-mav.32（build 32）\n\n基于上游 bidabrain/hupuX 1.8.19。\n\n**Changes**\n- 首页切换只重置离开的列表，保留新频道的页头和顶部留白\n- 切换首页频道、球队专区、比赛和球员详情标签时从顶部显示，保留当前页面的阅读位置",
+      "downloadURL": "https://github.com/Mavskero/hupuX/releases/download/v1.8.19-mav.32/hupuX-1.8.19-mav.32-unsigned.ipa",
+      "size": 8284691
     },
     {
       "name": "方寸 Fangcun",
