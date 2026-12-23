@@ -13,12 +13,12 @@
     "updated_at": "2026-12-13T17:56:06Z",
     "version": "2.1"
   },
-  "RA_kwDOWC-5WM43FNsO": {
+  "RA_kwDOWC-5WM43RaNP": {
     "buildVersion": "43",
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "minOSVersion": "17.0",
-    "updated_at": "2026-12-22T21:47:31Z",
-    "version": "1.0.26-mav.22"
+    "updated_at": "2026-12-23T10:24:18Z",
+    "version": "1.0.26-mav.23"
   },
   "RA_kwDOWCI7sc43RAE5": {
     "buildVersion": "33",

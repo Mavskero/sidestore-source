@@ -20,21 +20,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.26-mav.22",
+          "version": "1.0.26-mav.23",
           "buildVersion": "43",
-          "date": "2026-12-22T21:47:32Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.22（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 UP 主空间横滑残留和关注列表跳转，边缘返回改为达到设定距离后松手触发",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.22/LiLite-1.0.26-mav.22-unsigned.ipa",
-          "size": 23695603,
+          "date": "2026-12-23T10:24:20Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.23（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复图文动态中的视频卡片，保留分 P 和起播时间，补齐引用评论、投票、UP 主卡片、转载来源及文末信息，图文链接直接打开正文",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.23/LiLite-1.0.26-mav.23-unsigned.ipa",
+          "size": 23719712,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.22",
+      "version": "1.0.26-mav.23",
       "buildVersion": "43",
-      "versionDate": "2026-12-22T21:47:32Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.22（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 UP 主空间横滑残留和关注列表跳转，边缘返回改为达到设定距离后松手触发",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.22/LiLite-1.0.26-mav.22-unsigned.ipa",
-      "size": 23695603
+      "versionDate": "2026-12-23T10:24:20Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.23（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复图文动态中的视频卡片，保留分 P 和起播时间，补齐引用评论、投票、UP 主卡片、转载来源及文末信息，图文链接直接打开正文",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.23/LiLite-1.0.26-mav.23-unsigned.ipa",
+      "size": 23719712
     },
     {
       "name": "抖音",
