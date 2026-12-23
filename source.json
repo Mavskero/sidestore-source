@@ -340,21 +340,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.4.0-mav.10",
+          "version": "0.4.0-mav.11",
           "buildVersion": "1",
-          "date": "2026-12-22T21:31:02Z",
-          "localizedDescription": "Lun 0.4.0-mav.10（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频右侧竖滑改为调节 iPhone 系统音量，不再退回网页播放器音量",
-          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.10/Lun-0.4.0-mav.10-unsigned.ipa",
-          "size": 5617972,
+          "date": "2026-12-23T01:54:55Z",
+          "localizedDescription": "Lun 0.4.0-mav.11（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 修复网页播放器全屏黑屏，视频竖滑只认两侧边缘，手指微滑也能点开地址栏",
+          "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.11/Lun-0.4.0-mav.11-unsigned.ipa",
+          "size": 5627177,
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4.0-mav.10",
+      "version": "0.4.0-mav.11",
       "buildVersion": "1",
-      "versionDate": "2026-12-22T21:31:02Z",
-      "versionDescription": "Lun 0.4.0-mav.10（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 视频右侧竖滑改为调节 iPhone 系统音量，不再退回网页播放器音量",
-      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.10/Lun-0.4.0-mav.10-unsigned.ipa",
-      "size": 5617972
+      "versionDate": "2026-12-23T01:54:55Z",
+      "versionDescription": "Lun 0.4.0-mav.11（build 1）\n\n基于上游 petterblaasmo/lun-ios 0.4.0。\n\n**Changes**\n- 修复网页播放器全屏黑屏，视频竖滑只认两侧边缘，手指微滑也能点开地址栏",
+      "downloadURL": "https://github.com/Mavskero/lun-ios/releases/download/v0.4.0-mav.11/Lun-0.4.0-mav.11-unsigned.ipa",
+      "size": 5627177
     },
     {
       "name": "PicaX",
