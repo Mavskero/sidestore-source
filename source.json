@@ -20,21 +20,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.26-mav.23",
+          "version": "1.0.26-mav.24",
           "buildVersion": "43",
-          "date": "2026-12-23T10:24:20Z",
-          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.23（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复图文动态中的视频卡片，保留分 P 和起播时间，补齐引用评论、投票、UP 主卡片、转载来源及文末信息，图文链接直接打开正文",
-          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.23/LiLite-1.0.26-mav.23-unsigned.ipa",
-          "size": 23719712,
+          "date": "2026-12-30T13:44:38Z",
+          "localizedDescription": "轻哩 LiLite (Mav) 1.0.26-mav.24（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 Duo 在外屏全屏播放后展开内屏时，设为仅横屏却无法在左右横屏之间自动旋转的问题",
+          "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.24/LiLite-1.0.26-mav.24-unsigned.ipa",
+          "size": 23730729,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.26-mav.23",
+      "version": "1.0.26-mav.24",
       "buildVersion": "43",
-      "versionDate": "2026-12-23T10:24:20Z",
-      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.23（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复图文动态中的视频卡片，保留分 P 和起播时间，补齐引用评论、投票、UP 主卡片、转载来源及文末信息，图文链接直接打开正文",
-      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.23/LiLite-1.0.26-mav.23-unsigned.ipa",
-      "size": 23719712
+      "versionDate": "2026-12-30T13:44:38Z",
+      "versionDescription": "轻哩 LiLite (Mav) 1.0.26-mav.24（build 43）\n\n基于上游 liuliuya2333/LiLite 1.0.26。\n\n**Changes**\n- 修复 Duo 在外屏全屏播放后展开内屏时，设为仅横屏却无法在左右横屏之间自动旋转的问题",
+      "downloadURL": "https://github.com/Mavskero/LiLite/releases/download/v1.0.26-mav.24/LiLite-1.0.26-mav.24-unsigned.ipa",
+      "size": 23730729
     },
     {
       "name": "抖音",
