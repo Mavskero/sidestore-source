@@ -83,19 +83,19 @@
     "updated_at": "2026-12-19T13:01:17Z",
     "version": "0.7.0-mav.6"
   },
-  "RA_kwDOWQoekc46C2Bt": {
-    "buildVersion": "9",
+  "RA_kwDOWQoekc46Jqji": {
+    "buildVersion": "10",
     "bundleIdentifier": "com.huami.facet",
     "minOSVersion": "16.0",
-    "updated_at": "2026-12-30T20:09:15Z",
-    "version": "0.4.8"
+    "updated_at": "2026-12-31T03:08:19Z",
+    "version": "0.4.9"
   },
-  "RA_kwDOWTXsb842efmh": {
-    "buildVersion": "13",
+  "RA_kwDOWTXsb846K93V": {
+    "buildVersion": "14",
     "bundleIdentifier": "app.musekit.mobile",
     "minOSVersion": "18.0",
-    "updated_at": "2026-12-21T04:20:57Z",
-    "version": "2.6.0-mav.13"
+    "updated_at": "2026-12-31T04:35:10Z",
+    "version": "2.6.0-mav.14"
   },
   "RA_kwDOWZVQjM43JGYZ": {
     "buildVersion": "1",
